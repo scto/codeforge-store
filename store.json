@@ -3604,6 +3604,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.java-language-server.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "java",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "java-language-server (Java) (Language Server)",
+        "en": "java-language-server (Java) (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet java-language-server (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download java-language-server 0.2.49 aus scto/codeforge-tools, JDK 17).",
+        "en": "Bindet java-language-server (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download java-language-server 0.2.49 aus scto/codeforge-tools, JDK 17)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.java-language-server.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.java-language-server.lsp.zip",
+      "sha256": "3f8d29290d8ee376be4e28a0ee381bbf4028978a34eb6603382db44031cdb375",
+      "size": 951,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
       "id": "com.codeforge.plugin.jdtls.lsp",
       "category": "lsp",
       "categories": [
@@ -5551,17 +5582,17 @@
         "de": "Alle Language Server von CodeForge als Bundle. Die Programme selbst müssen installiert werden.",
         "en": "Alle Language Server von CodeForge als Bundle. Die Programme selbst müssen installiert werden."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-lsp-servers.bundle-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-lsp-servers.bundle-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.all-lsp-servers.bundle.zip",
-      "sha256": "2f750d2bd314c8ec6bba17889bd10aa6e3131b9a31b8b480d61a4160658bbc8a",
-      "size": 694,
+      "sha256": "aebc2f850271072d8e7d5c8f8828f42c86c0ab7d392ebe2376ab7b1b7328d436",
+      "size": 698,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-11-30"
     },
     {
       "id": "com.codeforge.plugin.all-snippets.bundle",
@@ -5796,20 +5827,60 @@
         "en": "Kotlin und Java (Bundle)"
       },
       "summary": {
-        "de": "Kotlin Language Server, Eclipse JDT LS (Java), LemMinX für Android-XML sowie ktfmt und google-java-format.",
-        "en": "Kotlin Language Server, Eclipse JDT LS (Java), LemMinX für Android-XML sowie ktfmt und google-java-format."
+        "de": "Kotlin- und Java-Unterstützung mit ktfmt und google-java-format. Bei der Installation wählst du den Java-Sprachserver (Eclipse JDT LS oder java-language-server), den Kotlin-Sprachserver (Kotlin Language Server von fwcd oder kmp-lsp) und ob LemMinX für Android-XML dazukommt.",
+        "en": "Kotlin- und Java-Unterstützung mit ktfmt und google-java-format. Bei der Installation wählst du den Java-Sprachserver (Eclipse JDT LS oder java-language-server), den Kotlin-Sprachserver (Kotlin Language Server von fwcd oder kmp-lsp) und ob LemMinX für Android-XML dazukommt."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.jvm-pack.bundle-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.jvm-pack.bundle-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.jvm-pack.bundle.zip",
-      "sha256": "280f432fdcf6b29fdc9772bcece0382b2ccf5890902763b19eae5e3ba409fb32",
-      "size": 645,
+      "sha256": "c3fec6072368eabf1862b1d8e1bc1f6332fed78aa0d55180b71b0fef8a732fc4",
+      "size": 905,
       "published": "2026-11-20",
-      "updated": "2026-11-27"
+      "updated": "2026-11-30",
+      "packChoices": [
+        {
+          "id": "java",
+          "label": {
+            "de": "Java-Sprachserver",
+            "en": "Java language server"
+          },
+          "options": [
+            "com.codeforge.plugin.jdtls.lsp",
+            "com.codeforge.plugin.java-language-server.lsp"
+          ],
+          "default": "com.codeforge.plugin.jdtls.lsp",
+          "optional": true
+        },
+        {
+          "id": "kotlin",
+          "label": {
+            "de": "Kotlin-Sprachserver",
+            "en": "Kotlin language server"
+          },
+          "options": [
+            "com.codeforge.plugin.kotlin-language-server.lsp",
+            "com.codeforge.plugin.kmp-lsp.lsp"
+          ],
+          "default": "com.codeforge.plugin.kotlin-language-server.lsp",
+          "optional": true
+        },
+        {
+          "id": "xml",
+          "label": {
+            "de": "XML-Sprachserver (LemMinX) für Android-XML",
+            "en": "XML language server (LemMinX) for Android XML"
+          },
+          "options": [
+            "com.codeforge.plugin.lemminx.lsp"
+          ],
+          "default": "com.codeforge.plugin.lemminx.lsp",
+          "optional": true
+        }
+      ]
     },
     {
       "id": "com.codeforge.plugin.python-pack.bundle",

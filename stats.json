@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-27T21:27:44Z",
+ "updated": "2026-11-30T11:22:07Z",
  "totals": {
   "downloads": 485,
   "ratings": 0
@@ -416,6 +416,27 @@
   },
   "com.codeforge.plugin.compose-podcast.template": {
    "downloads": 6
+  },
+  "com.codeforge.plugin.flutter-auth-flow.template": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.flutter-banking-wallet.template": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.flutter-counter.template": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.flutter-food-delivery.template": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.flutter-retail-pos.template": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.flutter-team-chat.template": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.flutter-widget-catalog.template": {
+   "downloads": 0
   },
   "com.codeforge.plugin.jvm-cli.template": {
    "downloads": 3

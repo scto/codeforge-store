@@ -5822,6 +5822,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.flutter-full.bundle",
+      "category": "bundle",
+      "categories": [
+        "bundles",
+        "bundles/collections"
+      ],
+      "tags": [
+        "bundle"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter Full (Bundle)",
+        "en": "Flutter Full (Bundle)"
+      },
+      "summary": {
+        "de": "Alles für Flutter in einem Schritt: Flutter SDK (Flutter 3.47.8 + Dart), Dart Analysis Server, Dart-Grammatik und -Snippets sowie 7 Flutter-Projektvorlagen (Zähler, Login, Banking, Essenslieferung, Kasse, Team-Chat, Widget-Katalog mit rund 250 Screens).",
+        "en": "Alles für Flutter in einem Schritt: Flutter SDK (Flutter 3.47.8 + Dart), Dart Analysis Server, Dart-Grammatik und -Snippets sowie 7 Flutter-Projektvorlagen (Zähler, Login, Banking, Essenslieferung, Kasse, Team-Chat, Widget-Katalog mit rund 250 Screens)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-full.bundle-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-full.bundle.zip",
+      "sha256": "299a3091d108f2c7b37e19334784972512831217fc038533ada5ed678fb25c8e",
+      "size": 805,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
       "id": "com.codeforge.plugin.go-pack.bundle",
       "category": "bundle",
       "categories": [
@@ -5926,24 +5957,24 @@
       ],
       "kind": "declarative",
       "name": {
-        "de": "Rust (Bundle)",
-        "en": "Rust (Bundle)"
+        "de": "Rust Full (Bundle)",
+        "en": "Rust Full (Bundle)"
       },
       "summary": {
-        "de": "Rust-Unterstützung: rust-analyzer, rustfmt und Taplo für Cargo.toml.",
-        "en": "Rust-Unterstützung: rust-analyzer, rustfmt und Taplo für Cargo.toml."
+        "de": "Alles für Rust: Rust-Toolchain 1.99.1 (rustc, cargo, rustfmt, rust-analyzer, clang als Linker), rust-analyzer, rustfmt und Taplo für Cargo.toml.",
+        "en": "Alles für Rust: Rust-Toolchain 1.99.1 (rustc, cargo, rustfmt, rust-analyzer, clang als Linker), rust-analyzer, rustfmt und Taplo für Cargo.toml."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-pack.bundle-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-pack.bundle-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rust-pack.bundle.zip",
-      "sha256": "f12c93182f2ef95b78725d4a2df2e61a06d12cd50db740f98cb8e11d81391424",
-      "size": 588,
+      "sha256": "2f1cb4e6a8eda27656aea6fb9fc03ea78ebe6ad63d0b51d1f7ef37b66a33e34d",
+      "size": 637,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-11-30"
     },
     {
       "id": "com.codeforge.plugin.shell-pack.bundle",
@@ -6148,6 +6179,39 @@
       "updated": "2026-11-26"
     },
     {
+      "id": "com.codeforge.plugin.flutter-sdk.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter SDK",
+        "en": "Flutter SDK"
+      },
+      "summary": {
+        "de": "Installiert Flutter 3.47.8 mit Dart für Android-arm64 (nullij/flutter-sdk-android-arm64, gespiegelt in scto/codeforge-tools, rund 340 MB) samt git und trägt das Android-SDK ein. Der grüne Start-Knopf baut Flutter-Projekte dann mit `flutter build apk`. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Installiert Flutter 3.47.8 mit Dart für Android-arm64 (nullij/flutter-sdk-android-arm64, gespiegelt in scto/codeforge-tools, rund 340 MB) samt git und trägt das Android-SDK ein. Der grüne Start-Knopf baut Flutter-Projekte dann mit `flutter build apk`. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-sdk.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-sdk.tool.zip",
+      "sha256": "6b7e23a40456a3e886a1460ffc6acfa0de929fc5caab394f7a1eae04bb4dd7eb",
+      "size": 1110,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
       "id": "com.codeforge.plugin.format-all.tool",
       "category": "tool",
       "categories": [
@@ -6312,6 +6376,39 @@
       "size": 3610,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.rust-toolchain.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Rust-Toolchain",
+        "en": "Rust-Toolchain"
+      },
+      "summary": {
+        "de": "Installiert Rust 1.99.1 nativ für Android (nullij/android-rust-toolchain, gespiegelt in scto/codeforge-tools): rustc, cargo, rustdoc, rustfmt, rust-analyzer und rust-src, dazu clang als Linker; setzt RUST_ROOT und PATH für Terminals. Ersetzt das fehlende Paket `rust`. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Installiert Rust 1.99.1 nativ für Android (nullij/android-rust-toolchain, gespiegelt in scto/codeforge-tools): rustc, cargo, rustdoc, rustfmt, rust-analyzer und rust-src, dazu clang als Linker; setzt RUST_ROOT und PATH für Terminals. Ersetzt das fehlende Paket `rust`. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-toolchain.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rust-toolchain.tool.zip",
+      "sha256": "308360c31c2964b2f6f41b689d21472cb4d148bd64d352c317ce8ae261906f95",
+      "size": 1216,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
     },
     {
       "id": "com.codeforge.plugin.unused-resources.tool",

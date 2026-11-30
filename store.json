@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "categories": [
     {
       "id": "plugin",
@@ -4532,6 +4532,237 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.flutter-auth-flow.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Login-Ablauf (Projektvorlage)",
+        "en": "Flutter · Login-Ablauf (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Anmelden, Registrieren, E-Mail-Bestätigung, Passwort zurücksetzen, Einstellungen.",
+        "en": "Flutter-Projektvorlage: Anmelden, Registrieren, E-Mail-Bestätigung, Passwort zurücksetzen, Einstellungen."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-auth-flow.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-auth-flow.template.zip",
+      "sha256": "a38c21b7d9e065deebe3ab2a23bda0e6d191bba817918ebb6502edd43ce01098",
+      "size": 64404,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.flutter-banking-wallet.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Banking-Wallet (Projektvorlage)",
+        "en": "Flutter · Banking-Wallet (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Konten, Karten, Überweisungen, Verlauf.",
+        "en": "Flutter-Projektvorlage: Konten, Karten, Überweisungen, Verlauf."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-banking-wallet.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-banking-wallet.template.zip",
+      "sha256": "8d52a7b87d420112dae6507610d43baddc30794a525d680df74e2d314e747922",
+      "size": 87637,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.flutter-counter.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Zähler-App (Projektvorlage)",
+        "en": "Flutter · Zähler-App (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Einfache Flutter-App (Material 3) mit Widget-Test.",
+        "en": "Flutter-Projektvorlage: Einfache Flutter-App (Material 3) mit Widget-Test."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-counter.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-counter.template.zip",
+      "sha256": "ca005a9a36649a415d7b49cb79fb697ee9703907063ce00db2dca386b2ea3294",
+      "size": 10935,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.flutter-food-delivery.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Essenslieferung (Projektvorlage)",
+        "en": "Flutter · Essenslieferung (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Restaurants, Menü, Warenkorb, Bestellung verfolgen.",
+        "en": "Flutter-Projektvorlage: Restaurants, Menü, Warenkorb, Bestellung verfolgen."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-food-delivery.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-food-delivery.template.zip",
+      "sha256": "fcce0f2829a1d70706a1d2a6e09c47e045eaeba60bc1de7af2e81f4e6e9bba4f",
+      "size": 73307,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.flutter-retail-pos.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Kassensystem (Projektvorlage)",
+        "en": "Flutter · Kassensystem (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Produkte, Warenkorb, Kasse, Belege.",
+        "en": "Flutter-Projektvorlage: Produkte, Warenkorb, Kasse, Belege."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-retail-pos.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-retail-pos.template.zip",
+      "sha256": "a96357890a866ed932e0223823aab0d878e65812274485985fd16ee89f433ed9",
+      "size": 81852,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.flutter-team-chat.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Team-Chat (Projektvorlage)",
+        "en": "Flutter · Team-Chat (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Kanäle, Direktnachrichten, Threads.",
+        "en": "Flutter-Projektvorlage: Kanäle, Direktnachrichten, Threads."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-team-chat.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-team-chat.template.zip",
+      "sha256": "317d008663634457a4b79116cec2e870bbe4ba8dec71441f70137094758daa95",
+      "size": 71620,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.flutter-widget-catalog.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Flutter · Widget-Katalog (Projektvorlage)",
+        "en": "Flutter · Widget-Katalog (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Flutter-Projektvorlage: Rund 250 Screens und Widgets in 38 Kategorien zum Ausprobieren und Übernehmen.",
+        "en": "Flutter-Projektvorlage: Rund 250 Screens und Widgets in 38 Kategorien zum Ausprobieren und Übernehmen."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-widget-catalog.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-widget-catalog.template.zip",
+      "sha256": "358411963cc73e06a2bf9e9c485df1a988ec79c11b2d30052481d423587a0161",
+      "size": 737002,
+      "published": "2026-11-30",
+      "updated": "2026-11-30"
+    },
+    {
       "id": "com.codeforge.plugin.jvm-cli.template",
       "category": "template",
       "categories": [
@@ -6893,6 +7124,13 @@
       "title": {
         "de": "JVM",
         "en": "JVM"
+      }
+    },
+    {
+      "id": "templates/flutter",
+      "title": {
+        "de": "Flutter",
+        "en": "Flutter"
       }
     },
     {

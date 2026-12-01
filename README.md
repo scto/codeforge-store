@@ -15,4 +15,8 @@ Die App (Einstellungen → Store) lädt `store.json` von
 - Ein höheres `schema` als das von der App unterstützte zeigt in der App den Hinweis zum App-Update.
 - Offline zeigt die App die zuletzt geladene Fassung.
 
-Hinweis: Die App öffnet Download und Homepage im Browser. Eine direkte Installation aus dem Store ist noch nicht eingebaut.
+Installation: Die App installiert Pakete direkt aus dem Store (Einstellungen → Store oder Seitenleiste → Plugins):
+Themes, Icons, Sprachen, Grammatiken, Snippets, Sprachserver, Formatierer, Bundles, Projektvorlagen, Tools und
+Sandbox-Plugins – Voraussetzung HTTPS-`downloadUrl` und `sha256`; Sprachserver-Programme und `requires` werden
+gleich mitinstalliert. Nur Code-Plugins ohne Sandbox (`category: plugin`, `kind: code`) gibt es weiterhin als
+Download im Browser und per Sideload (Plugins → „+“).

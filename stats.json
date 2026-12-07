@@ -1,382 +1,382 @@
 {
  "schema": 1,
- "updated": "2026-12-06T03:56:15Z",
+ "updated": "2026-12-07T04:15:59Z",
  "totals": {
-  "downloads": 1879,
+  "downloads": 2045,
   "ratings": 0
  },
  "items": {
   "com.codeforge.plugin.ayu-dark.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.ayu.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.catppuccin-mocha.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.catppuccin.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.cyberpunk-neon.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.darcula.theme": {
-   "downloads": 18
-  },
-  "com.codeforge.plugin.dracula.terminal": {
-   "downloads": 18
-  },
-  "com.codeforge.plugin.dracula.theme": {
    "downloads": 19
   },
+  "com.codeforge.plugin.dracula.terminal": {
+   "downloads": 19
+  },
+  "com.codeforge.plugin.dracula.theme": {
+   "downloads": 20
+  },
   "com.codeforge.plugin.eclipse.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.everforest.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.forest.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.github-light.terminal": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.github-light.theme": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.github.theme": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.gruvbox-dark.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.gruvbox.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.kanagawa.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.material.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.monochrome.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.monokai.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.monokai.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.night-owl.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.nord.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.nord.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.notepad-plus-plus.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.ocean.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.one-dark.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.one.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.quiet-light.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.rose-pine.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.solarized-dark.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.solarized-dark.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.solarized-light.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.solarized.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.sunset.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.tokyo-night.terminal": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.tokyo-night.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.tomorrow.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.violet.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.vscode-dark-plus.theme": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.aurora.icons": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.coral.icons": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.ember.icons": {
-   "downloads": 20
+   "downloads": 21
   },
   "com.codeforge.plugin.frost.icons": {
-   "downloads": 20
+   "downloads": 21
   },
   "com.codeforge.plugin.lagoon.icons": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.meadow.icons": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.neon.icons": {
-   "downloads": 20
+   "downloads": 21
   },
   "com.codeforge.plugin.obsidian.icons": {
-   "downloads": 20
+   "downloads": 21
   },
   "com.codeforge.plugin.paper.icons": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.sky.icons": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.slate.icons": {
-   "downloads": 20
+   "downloads": 21
   },
   "com.codeforge.plugin.lang-cs.language": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.lang-da.language": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.lang-es.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-fi.language": {
-   "downloads": 5
-  },
-  "com.codeforge.plugin.lang-fr.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-hu.language": {
-   "downloads": 5
-  },
-  "com.codeforge.plugin.lang-it.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-ja.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-ko.language": {
-   "downloads": 5
-  },
-  "com.codeforge.plugin.lang-nb.language": {
-   "downloads": 5
-  },
-  "com.codeforge.plugin.lang-nl.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-pl.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-pt-br.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-ru.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-sv.language": {
-   "downloads": 5
-  },
-  "com.codeforge.plugin.lang-tr.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.lang-uk.language": {
-   "downloads": 5
-  },
-  "com.codeforge.plugin.lang-zh-cn.language": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.c.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.cmake.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.cpp.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.css.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.dart.grammar": {
-   "downloads": 13
-  },
-  "com.codeforge.plugin.dockerfile.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.go.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.groovy.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.html.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.javascript.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.lua.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.makefile.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.markdown.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.php.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.properties.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.protobuf.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.python.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.ruby.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.rust.grammar": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.shellscript.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.sql.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.swift.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.toml.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.typescript.grammar": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.yaml.grammar": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.c.snippets": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.compose.snippets": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.cpp.snippets": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.dart.snippets": {
-   "downloads": 12
-  },
-  "com.codeforge.plugin.go.snippets": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.java.snippets": {
-   "downloads": 11
-  },
-  "com.codeforge.plugin.javascript.snippets": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.kotlin.snippets": {
-   "downloads": 11
-  },
-  "com.codeforge.plugin.python.snippets": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.rust.snippets": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.shellscript.snippets": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.typescript.snippets": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.xml.snippets": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.bash-language-server.lsp": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.clangd.lsp": {
-   "downloads": 15
-  },
-  "com.codeforge.plugin.dart.lsp": {
-   "downloads": 11
-  },
-  "com.codeforge.plugin.gopls.lsp": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.java-language-server.lsp": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.jdtls.lsp": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.kmp-lsp.lsp": {
-   "downloads": 20
-  },
-  "com.codeforge.plugin.kotlin-language-server.lsp": {
-   "downloads": 11
-  },
-  "com.codeforge.plugin.lemminx.lsp": {
-   "downloads": 14
-  },
-  "com.codeforge.plugin.neocmakelsp.lsp": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.pyright.lsp": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.ruff.lsp": {
-   "downloads": 8
-  },
-  "com.codeforge.plugin.rust-analyzer.lsp": {
-   "downloads": 12
-  },
-  "com.codeforge.plugin.taplo.lsp": {
-   "downloads": 10
-  },
-  "com.codeforge.plugin.typescript-language-server.lsp": {
-   "downloads": 6
-  },
-  "com.codeforge.plugin.web-langservers.lsp": {
    "downloads": 7
   },
-  "com.codeforge.plugin.yaml-language-server.lsp": {
+  "com.codeforge.plugin.lang-fi.language": {
+   "downloads": 6
+  },
+  "com.codeforge.plugin.lang-fr.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-hu.language": {
+   "downloads": 6
+  },
+  "com.codeforge.plugin.lang-it.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-ja.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-ko.language": {
+   "downloads": 6
+  },
+  "com.codeforge.plugin.lang-nb.language": {
+   "downloads": 6
+  },
+  "com.codeforge.plugin.lang-nl.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-pl.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-pt-br.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-ru.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-sv.language": {
+   "downloads": 6
+  },
+  "com.codeforge.plugin.lang-tr.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.lang-uk.language": {
+   "downloads": 6
+  },
+  "com.codeforge.plugin.lang-zh-cn.language": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.c.grammar": {
    "downloads": 9
+  },
+  "com.codeforge.plugin.cmake.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.cpp.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.css.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.dart.grammar": {
+   "downloads": 14
+  },
+  "com.codeforge.plugin.dockerfile.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.go.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.groovy.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.html.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.javascript.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.lua.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.makefile.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.markdown.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.php.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.properties.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.protobuf.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.python.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.ruby.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.rust.grammar": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.shellscript.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.sql.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.swift.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.toml.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.typescript.grammar": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.yaml.grammar": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.c.snippets": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.compose.snippets": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.cpp.snippets": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.dart.snippets": {
+   "downloads": 13
+  },
+  "com.codeforge.plugin.go.snippets": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.java.snippets": {
+   "downloads": 12
+  },
+  "com.codeforge.plugin.javascript.snippets": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.kotlin.snippets": {
+   "downloads": 12
+  },
+  "com.codeforge.plugin.python.snippets": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.rust.snippets": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.shellscript.snippets": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.typescript.snippets": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.xml.snippets": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.bash-language-server.lsp": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.clangd.lsp": {
+   "downloads": 16
+  },
+  "com.codeforge.plugin.dart.lsp": {
+   "downloads": 12
+  },
+  "com.codeforge.plugin.gopls.lsp": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.java-language-server.lsp": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.jdtls.lsp": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.kmp-lsp.lsp": {
+   "downloads": 21
+  },
+  "com.codeforge.plugin.kotlin-language-server.lsp": {
+   "downloads": 12
+  },
+  "com.codeforge.plugin.lemminx.lsp": {
+   "downloads": 15
+  },
+  "com.codeforge.plugin.neocmakelsp.lsp": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.pyright.lsp": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.ruff.lsp": {
+   "downloads": 9
+  },
+  "com.codeforge.plugin.rust-analyzer.lsp": {
+   "downloads": 13
+  },
+  "com.codeforge.plugin.taplo.lsp": {
+   "downloads": 11
+  },
+  "com.codeforge.plugin.typescript-language-server.lsp": {
+   "downloads": 7
+  },
+  "com.codeforge.plugin.web-langservers.lsp": {
+   "downloads": 8
+  },
+  "com.codeforge.plugin.yaml-language-server.lsp": {
+   "downloads": 10
   },
   "com.codeforge.plugin.android-basic-activity.template": {
    "downloads": 4
@@ -421,25 +421,25 @@
    "downloads": 11
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.flutter-banking-wallet.template": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.flutter-counter.template": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.flutter-food-delivery.template": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.flutter-retail-pos.template": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.flutter-team-chat.template": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.flutter-widget-catalog.template": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.jvm-cli.template": {
    "downloads": 6
@@ -487,52 +487,52 @@
    "downloads": 8
   },
   "com.codeforge.plugin.gofmt.formatter": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.google-java-format.formatter": {
-   "downloads": 12
-  },
-  "com.codeforge.plugin.ktfmt.formatter": {
-   "downloads": 12
-  },
-  "com.codeforge.plugin.prettier.formatter": {
-   "downloads": 12
-  },
-  "com.codeforge.plugin.ruff-format.formatter": {
    "downloads": 13
   },
-  "com.codeforge.plugin.rustfmt.formatter": {
+  "com.codeforge.plugin.ktfmt.formatter": {
+   "downloads": 13
+  },
+  "com.codeforge.plugin.prettier.formatter": {
+   "downloads": 13
+  },
+  "com.codeforge.plugin.ruff-format.formatter": {
    "downloads": 14
   },
+  "com.codeforge.plugin.rustfmt.formatter": {
+   "downloads": 15
+  },
   "com.codeforge.plugin.shfmt.formatter": {
-   "downloads": 12
+   "downloads": 13
   },
   "com.codeforge.plugin.taplo-format.formatter": {
-   "downloads": 12
+   "downloads": 13
   },
   "com.codeforge.plugin.all-formatters.bundle": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.all-grammars.bundle": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.all-icons.bundle": {
-   "downloads": 11
-  },
-  "com.codeforge.plugin.all-languages.bundle": {
-   "downloads": 7
-  },
-  "com.codeforge.plugin.all-lsp-servers.bundle": {
-   "downloads": 7
-  },
-  "com.codeforge.plugin.all-snippets.bundle": {
-   "downloads": 9
-  },
-  "com.codeforge.plugin.all-terminal-themes.bundle": {
    "downloads": 10
   },
+  "com.codeforge.plugin.all-icons.bundle": {
+   "downloads": 12
+  },
+  "com.codeforge.plugin.all-languages.bundle": {
+   "downloads": 8
+  },
+  "com.codeforge.plugin.all-lsp-servers.bundle": {
+   "downloads": 8
+  },
+  "com.codeforge.plugin.all-snippets.bundle": {
+   "downloads": 10
+  },
+  "com.codeforge.plugin.all-terminal-themes.bundle": {
+   "downloads": 11
+  },
   "com.codeforge.plugin.all-themes.bundle": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.config-pack.bundle": {
    "downloads": 6
@@ -541,19 +541,19 @@
    "downloads": 9
   },
   "com.codeforge.plugin.flutter-full.bundle": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.go-pack.bundle": {
    "downloads": 3
   },
   "com.codeforge.plugin.jvm-pack.bundle": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.python-pack.bundle": {
    "downloads": 5
   },
   "com.codeforge.plugin.rust-pack.bundle": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.shell-pack.bundle": {
    "downloads": 5
@@ -562,22 +562,22 @@
    "downloads": 2
   },
   "com.codeforge.plugin.agp9-migrate.tool": {
-   "downloads": 11
+   "downloads": 13
   },
   "com.codeforge.plugin.androidx-migrate.tool": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.catalog-migrate.tool": {
    "downloads": 8
   },
   "com.codeforge.plugin.debugger.feature": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-sdk.tool": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.format-all.tool": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.gitignore.tool": {
    "downloads": 7
@@ -586,28 +586,28 @@
    "downloads": 7
   },
   "com.codeforge.plugin.project-clean.tool": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.readme.tool": {
    "downloads": 9
   },
   "com.codeforge.plugin.rust-toolchain.tool": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.unused-resources.tool": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.vscode-import.tool": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.data-viewer.code": {
    "downloads": 10
   },
   "com.codeforge.plugin.gradle-tasks.code": {
-   "downloads": 23
+   "downloads": 24
   },
   "com.codeforge.plugin.ide-showcase.code": {
-   "downloads": 20
+   "downloads": 21
   },
   "com.codeforge.plugin.markdown-preview.code": {
    "downloads": 10
@@ -622,16 +622,16 @@
    "downloads": 7
   },
   "com.codeforge.plugin.session-stats.code": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.sqlite-viewer.code": {
    "downloads": 6
   },
   "com.codeforge.plugin.string-editor.code": {
-   "downloads": 18
+   "downloads": 19
   },
   "com.codeforge.plugin.text-tools.code": {
-   "downloads": 16
+   "downloads": 17
   }
  }
 }

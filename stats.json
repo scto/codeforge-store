@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-08T08:11:32Z",
+ "updated": "2026-12-09T07:40:29Z",
  "totals": {
-  "downloads": 2046,
+  "downloads": 2081,
   "ratings": 0
  },
  "items": {
@@ -13,7 +13,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.catppuccin-mocha.terminal": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.catppuccin.theme": {
    "downloads": 9
@@ -226,7 +226,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.dart.grammar": {
-   "downloads": 14
+   "downloads": 16
   },
   "com.codeforge.plugin.dockerfile.grammar": {
    "downloads": 9
@@ -298,7 +298,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.dart.snippets": {
-   "downloads": 13
+   "downloads": 16
   },
   "com.codeforge.plugin.go.snippets": {
    "downloads": 9
@@ -334,7 +334,7 @@
    "downloads": 16
   },
   "com.codeforge.plugin.dart.lsp": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.gopls.lsp": {
    "downloads": 7
@@ -409,37 +409,37 @@
    "downloads": 8
   },
   "com.codeforge.plugin.compose-clean.template": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.compose-drawer.template": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.compose-notes.template": {
-   "downloads": 10
+   "downloads": 12
   },
   "com.codeforge.plugin.compose-podcast.template": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
-   "downloads": 11
+   "downloads": 13
   },
   "com.codeforge.plugin.flutter-banking-wallet.template": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-counter.template": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-food-delivery.template": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-retail-pos.template": {
-   "downloads": 11
+   "downloads": 13
   },
   "com.codeforge.plugin.flutter-team-chat.template": {
-   "downloads": 11
+   "downloads": 13
   },
   "com.codeforge.plugin.flutter-widget-catalog.template": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.jvm-cli.template": {
    "downloads": 6
@@ -490,10 +490,10 @@
    "downloads": 12
   },
   "com.codeforge.plugin.google-java-format.formatter": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.ktfmt.formatter": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.prettier.formatter": {
    "downloads": 13
@@ -541,7 +541,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.flutter-full.bundle": {
-   "downloads": 11
+   "downloads": 13
   },
   "com.codeforge.plugin.go-pack.bundle": {
    "downloads": 3
@@ -565,7 +565,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.androidx-migrate.tool": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.catalog-migrate.tool": {
    "downloads": 8
@@ -574,7 +574,7 @@
    "downloads": 14
   },
   "com.codeforge.plugin.flutter-sdk.tool": {
-   "downloads": 11
+   "downloads": 13
   },
   "com.codeforge.plugin.format-all.tool": {
    "downloads": 9
@@ -628,7 +628,7 @@
    "downloads": 6
   },
   "com.codeforge.plugin.string-editor.code": {
-   "downloads": 19
+   "downloads": 20
   },
   "com.codeforge.plugin.text-tools.code": {
    "downloads": 17

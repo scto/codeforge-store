@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-13T06:43:34Z",
+ "updated": "2026-12-13T09:59:10Z",
  "totals": {
-  "downloads": 2246,
+  "downloads": 2258,
   "ratings": 0
  },
  "items": {
@@ -574,7 +574,7 @@
    "downloads": 16
   },
   "com.codeforge.plugin.aidl-suite": {
-   "downloads": 0
+   "downloads": 2
   },
   "com.codeforge.plugin.androidx-migrate.tool": {
    "downloads": 13
@@ -586,7 +586,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.cpp-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.dart-suite": {
    "downloads": 0
@@ -607,22 +607,22 @@
    "downloads": 10
   },
   "com.codeforge.plugin.java-suite": {
-   "downloads": 0
+   "downloads": 2
   },
   "com.codeforge.plugin.json-suite": {
-   "downloads": 0
+   "downloads": 2
   },
   "com.codeforge.plugin.kotlin-suite": {
-   "downloads": 0
+   "downloads": 2
   },
   "com.codeforge.plugin.license.tool": {
    "downloads": 10
   },
   "com.codeforge.plugin.log-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.lua-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.project-clean.tool": {
    "downloads": 12
@@ -658,7 +658,7 @@
    "downloads": 16
   },
   "com.codeforge.plugin.xml-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.yaml-suite": {
    "downloads": 0

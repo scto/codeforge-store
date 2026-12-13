@@ -6451,6 +6451,472 @@
       "size": 9545,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.data-viewer.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/previews/data"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "data",
+        "csv",
+        "tsv",
+        "json",
+        "table",
+        "viewer"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Daten-Betrachter (CSV, TSV, JSON)",
+        "en": "Daten-Betrachter (CSV, TSV, JSON)"
+      },
+      "summary": {
+        "de": "Zeigt CSV/TSV als sortierbare Tabelle und JSON als aufklappbaren Baum – direkt aus dem Editor-Inhalt.",
+        "en": "Zeigt CSV/TSV als sortierbare Tabelle und JSON als aufklappbaren Baum – direkt aus dem Editor-Inhalt."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "ui"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.data-viewer.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.data-viewer.code.zip",
+      "sha256": "ba47fe19037c14bee1f0331ea5caecc41982c87b7231624f71e863f8b727f3ae",
+      "size": 27058,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.gradle-tasks.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/build/gradle"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "kotlin",
+        "gradle",
+        "android",
+        "build",
+        "tasks"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Gradle-Aufgaben",
+        "en": "Gradle-Aufgaben"
+      },
+      "summary": {
+        "de": "Bereich mit allen Modulen des Projekts und ihren üblichen Gradle-Aufgaben (assemble, test, lint, clean, dependencies) plus freier Eingabe; zeigt die Ausgabe live und den Stand des letzten Gradle-Builds.",
+        "en": "Bereich mit allen Modulen des Projekts und ihren üblichen Gradle-Aufgaben (assemble, test, lint, clean, dependencies) plus freier Eingabe; zeigt die Ausgabe live und den Stand des letzten Gradle-Builds."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "ui",
+        "project",
+        "build"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gradle-tasks.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gradle-tasks.code.zip",
+      "sha256": "dfc1f768a9eb73dac845cc4984710496854aa478ec4f764073bf28091880fa40",
+      "size": 22403,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.ide-showcase.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/samples"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "api",
+        "sample",
+        "tree",
+        "git",
+        "commands",
+        "events",
+        "settings",
+        "statusbar",
+        "keybindings"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "IDE-Werkzeugkasten (API 5)",
+        "en": "IDE-Werkzeugkasten (API 5)"
+      },
+      "summary": {
+        "de": "Referenz-Plugin für die komplette Plugin-API 5: Projektbaum mit Git-Status als Werkzeugfenster, Übersicht als eigener Bildschirm (Editor, Git, Befehle, Ereignisse, App-Einstellungen, Navigation), eigene Einstellungsseite, Statusleiste, Befehle mit Menüs, Tastenkürzeln und when-Bedingungen. Läuft im App-Prozess (nur Sideload).",
+        "en": "Referenz-Plugin für die komplette Plugin-API 5: Projektbaum mit Git-Status als Werkzeugfenster, Übersicht als eigener Bildschirm (Editor, Git, Befehle, Ereignisse, App-Einstellungen, Navigation), eigene Einstellungsseite, Statusleiste, Befehle mit Menüs, Tastenkürzeln und when-Bedingungen. Läuft im App-Prozess (nur Sideload)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "commands.execute",
+        "events",
+        "settings.read",
+        "settings.write",
+        "editor",
+        "files.read",
+        "files.write",
+        "git.read",
+        "git.write",
+        "notifications"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ide-showcase.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ide-showcase.code.zip",
+      "sha256": "e23ddce283f32eb1d364c5ecb7f7eb27fc51a90aac3be52618fe2d87baf0de47",
+      "size": 72099,
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    {
+      "id": "com.codeforge.plugin.markdown-preview.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/previews/markdown"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "markup",
+        "markdown",
+        "preview",
+        "readme",
+        "docs"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Markdown-Vorschau",
+        "en": "Markdown-Vorschau"
+      },
+      "summary": {
+        "de": "Vorschau für Markdown-Dateien (Überschriften, Listen, Aufgaben, Code, Zitate, Tabellen, Links) direkt aus dem Editor-Inhalt.",
+        "en": "Vorschau für Markdown-Dateien (Überschriften, Listen, Aufgaben, Code, Zitate, Tabellen, Links) direkt aus dem Editor-Inhalt."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "ui"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-preview.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdown-preview.code.zip",
+      "sha256": "cc0688365b7efc11249a006abf42d49bcd7b79dc26bd89a9622708897bfad6d2",
+      "size": 26553,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.python-tests.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/testing/python"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "python",
+        "pytest",
+        "testing"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Python-Tests (pytest)",
+        "en": "Python-Tests (pytest)"
+      },
+      "summary": {
+        "de": "Erkennt pytest-Tests (test_*-Funktionen, Test*-Klassen) in test_*.py und *_test.py, zeigt Start-Knöpfe an jeder Testzeile und meldet bestandene/fehlgeschlagene Tests.",
+        "en": "Erkennt pytest-Tests (test_*-Funktionen, Test*-Klassen) in test_*.py und *_test.py, zeigt Start-Knöpfe an jeder Testzeile und meldet bestandene/fehlgeschlagene Tests."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "run",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.python-tests.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.python-tests.code.zip",
+      "sha256": "137785154810f278b0d6b60e28f0d5edce7d5cb7e5e6b377b306187eaebd152b",
+      "size": 8966,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.rest-client.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/http"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "web",
+        "http",
+        "rest",
+        "api",
+        "curl",
+        "json"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "REST-Client (.http)",
+        "en": "REST-Client (.http)"
+      },
+      "summary": {
+        "de": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert).",
+        "en": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "ui",
+        "network"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rest-client.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rest-client.code.zip",
+      "sha256": "e5765df1b1cc03f5a568ff8088740cc846a5afbcff30b50bc068dc490bb1714c",
+      "size": 24997,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.script-tasks.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/build/tasks"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "web",
+        "rust",
+        "go",
+        "npm",
+        "make",
+        "cargo",
+        "just",
+        "tasks",
+        "run"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Projekt-Skripte (npm, Make, Cargo, Go, just)",
+        "en": "Projekt-Skripte (npm, Make, Cargo, Go, just)"
+      },
+      "summary": {
+        "de": "Findet Aufgaben im geöffneten Projekt – npm/pnpm/yarn-Skripte aus package.json, Makefile-Ziele, Cargo, Go-Module und justfile-Rezepte – und bietet sie unter „Ausführen: …“ in der Befehlspalette an.",
+        "en": "Findet Aufgaben im geöffneten Projekt – npm/pnpm/yarn-Skripte aus package.json, Makefile-Ziele, Cargo, Go-Module und justfile-Rezepte – und bietet sie unter „Ausführen: …“ in der Befehlspalette an."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "run",
+        "shell",
+        "project",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.script-tasks.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.script-tasks.code.zip",
+      "sha256": "e9f24924404765a1d06c40a7888674b518c60971a0b0ffd675c446f8115dbb5d",
+      "size": 12617,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.session-stats.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/productivity"
+      ],
+      "tags": [
+        "code-plugin",
+        "sandbox",
+        "statistics",
+        "statusbar",
+        "commands",
+        "events",
+        "keybindings",
+        "sample"
+      ],
+      "kind": "sandbox",
+      "name": {
+        "de": "Sitzungsstatistik (Sandbox)",
+        "en": "Sitzungsstatistik (Sandbox)"
+      },
+      "summary": {
+        "de": "Zählt in der Statusleiste, wie oft du in dieser Sitzung gespeichert, Dateien geöffnet, gebaut und committet hast. Beispiel für API 5 in der Sandbox: eigene Befehle, Ereignisse, Statusleiste, Menüs (Editor, Dateibaum, Palette), Tastenkürzel, when-Bedingungen und Einstellungen. Läuft im isolierten Prozess ohne Zugriff auf Dateien, Netz oder Programme.",
+        "en": "Zählt in der Statusleiste, wie oft du in dieser Sitzung gespeichert, Dateien geöffnet, gebaut und committet hast. Beispiel für API 5 in der Sandbox: eigene Befehle, Ereignisse, Statusleiste, Menüs (Editor, Dateibaum, Palette), Tastenkürzel, when-Bedingungen und Einstellungen. Läuft im isolierten Prozess ohne Zugriff auf Dateien, Netz oder Programme."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "editor",
+        "commands",
+        "events",
+        "ui"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.session-stats.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.session-stats.code.zip",
+      "sha256": "dd48610ccaf194f8cd05f78a0b0c57613e5958e9fcea50d0db0dba1cb86092cd",
+      "size": 8527,
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    {
+      "id": "com.codeforge.plugin.sqlite-viewer.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/database"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "sqlite",
+        "database",
+        "sql",
+        "room",
+        "viewer"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "SQLite-Betrachter",
+        "en": "SQLite-Betrachter"
+      },
+      "summary": {
+        "de": "Findet SQLite-Datenbanken im Projekt (.db, .sqlite, .sqlite3), zeigt Tabellen, Schema und Zeilen und führt lesende Abfragen aus (SELECT, PRAGMA, EXPLAIN, WITH).",
+        "en": "Findet SQLite-Datenbanken im Projekt (.db, .sqlite, .sqlite3), zeigt Tabellen, Schema und Zeilen und führt lesende Abfragen aus (SELECT, PRAGMA, EXPLAIN, WITH)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "ui"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.sqlite-viewer.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.sqlite-viewer.code.zip",
+      "sha256": "e5871a29d25bf907ce84447772870edd4fab9614c762c48f3cac7bd661cd277b",
+      "size": 25888,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.string-editor.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/android"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "xml",
+        "strings",
+        "resources",
+        "translation",
+        "i18n",
+        "android",
+        "editor"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "String-Editor",
+        "en": "String-Editor"
+      },
+      "summary": {
+        "de": "Visueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose.",
+        "en": "Visueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "files.read",
+        "files.write",
+        "editor",
+        "commands",
+        "events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.string-editor.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.string-editor.code.zip",
+      "sha256": "f94966eb0a32b44156ed786f874a603ec289f0a8dbffffcd97f2938985037ab9",
+      "size": 84375,
+      "published": "2026-11-27",
+      "updated": "2026-11-27"
+    },
+    {
+      "id": "com.codeforge.plugin.text-tools.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/text"
+      ],
+      "tags": [
+        "code-plugin",
+        "sandbox",
+        "text",
+        "case",
+        "sort",
+        "base64",
+        "url"
+      ],
+      "kind": "sandbox",
+      "name": {
+        "de": "Text-Werkzeuge (Sandbox)",
+        "en": "Text-Werkzeuge (Sandbox)"
+      },
+      "summary": {
+        "de": "Schreibweisen umwandeln (camelCase, snake_case, kebab-case, PascalCase, KONSTANTE, Groß/klein), Zeilen sortieren/umkehren/entdoppeln/zählen, Base64 und URL kodieren/dekodieren. Läuft in der Sandbox – ohne Zugriff auf Dateien, Netz oder Programme.",
+        "en": "Schreibweisen umwandeln (camelCase, snake_case, kebab-case, PascalCase, KONSTANTE, Groß/klein), Zeilen sortieren/umkehren/entdoppeln/zählen, Base64 und URL kodieren/dekodieren. Läuft in der Sandbox – ohne Zugriff auf Dateien, Netz oder Programme."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.text-tools.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.text-tools.code.zip",
+      "sha256": "5837fad6abe21230be48c573c4f7bfe519c54af9de18dafa16ec296b6ac00e9f",
+      "size": 11392,
+      "published": "2026-11-20",
+      "updated": "2026-11-20"
     }
   ],
   "tree": [

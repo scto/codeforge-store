@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-13T09:59:10Z",
+ "updated": "2026-12-13T17:38:45Z",
  "totals": {
-  "downloads": 2258,
+  "downloads": 2263,
   "ratings": 0
  },
  "items": {
@@ -586,7 +586,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.cpp-suite": {
-   "downloads": 1
+   "downloads": 2
   },
   "com.codeforge.plugin.dart-suite": {
    "downloads": 0
@@ -607,13 +607,13 @@
    "downloads": 10
   },
   "com.codeforge.plugin.java-suite": {
-   "downloads": 2
+   "downloads": 3
   },
   "com.codeforge.plugin.json-suite": {
    "downloads": 2
   },
   "com.codeforge.plugin.kotlin-suite": {
-   "downloads": 2
+   "downloads": 3
   },
   "com.codeforge.plugin.license.tool": {
    "downloads": 10
@@ -658,7 +658,7 @@
    "downloads": 16
   },
   "com.codeforge.plugin.xml-suite": {
-   "downloads": 1
+   "downloads": 2
   },
   "com.codeforge.plugin.yaml-suite": {
    "downloads": 0
@@ -700,7 +700,7 @@
    "downloads": 19
   },
   "com.codeforge.plugin.web-preview.code": {
-   "downloads": 0
+   "downloads": 1
   }
  }
 }

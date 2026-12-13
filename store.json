@@ -7829,6 +7829,39 @@
       "size": 33784,
       "published": "2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.kmp-compose-app.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/android"
+      ],
+      "tags": [
+        "kotlin",
+        "template",
+        "compose"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Kotlin Multiplatform · Compose (Projektvorlage)",
+        "en": "Kotlin Multiplatform · Compose (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Projektvorlage nach dem KMP-Assistenten von Android Studio (AGP 9): :shared mit gemeinsamer Compose-Multiplatform-Oberfläche und ViewModel (Android, JVM, iOS, JS, Wasm), :androidApp, :desktopApp (Hot Reload), :webApp, iosApp (SwiftUI); Version Catalog, Kotlin 2.3, Compose Multiplatform 1.13.",
+        "en": "Projektvorlage nach dem KMP-Assistenten von Android Studio (AGP 9): :shared mit gemeinsamer Compose-Multiplatform-Oberfläche und ViewModel (Android, JVM, iOS, JS, Wasm), :androidApp, :desktopApp (Hot Reload), :webApp, iosApp (SwiftUI); Version Catalog, Kotlin 2.3, Compose Multiplatform 1.13."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kmp-compose-app.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kmp-compose-app.template.zip",
+      "sha256": "83137eac5729f90906afbd170548a699cf6b4709ab2332eb13bf590b1ef015a5",
+      "size": 25706,
+      "published": "2026-12-13",
+      "updated": "2026-12-13"
     }
   ],
   "tree": [

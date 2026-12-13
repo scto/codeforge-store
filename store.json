@@ -4032,17 +4032,17 @@
         "de": "Eingebaute Projektvorlage: Toolbar, FAB und Inhaltsbereich.",
         "en": "Eingebaute Projektvorlage: Toolbar, FAB und Inhaltsbereich."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-basic-activity.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-basic-activity.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-basic-activity.template.zip",
-      "sha256": "41016e7c82dce9f5559a4764a878fe44b9177b69c863ace565afad9f1ac8f312",
-      "size": 65155,
+      "sha256": "effa33aca026eb16290941d6c08c29436468ad91e4587415e2df6918c3fe0c0d",
+      "size": 65154,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-bottom-navigation.template",
@@ -4065,17 +4065,17 @@
         "de": "Eingebaute Projektvorlage: Untere Navigationsleiste mit drei Zielen.",
         "en": "Eingebaute Projektvorlage: Untere Navigationsleiste mit drei Zielen."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-bottom-navigation.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-bottom-navigation.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-bottom-navigation.template.zip",
-      "sha256": "5f62a4a10169357639c2bb6aeb513d1cfe18de3802380545751e129b1f467278",
-      "size": 76022,
+      "sha256": "3ad8bf1a4440e7530321a1ffb3f512fa7b98986927476875de4b9c3d6266fd49",
+      "size": 76021,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-compose-empty.template",
@@ -4098,17 +4098,17 @@
         "de": "Eingebaute Projektvorlage: Leere Compose-Activity mit Material 3.",
         "en": "Eingebaute Projektvorlage: Leere Compose-Activity mit Material 3."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-compose-empty.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-compose-empty.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-compose-empty.template.zip",
-      "sha256": "4339182fb917a5df457b0b2d8c9cbe1bd5c73b99b844cd38794347af44cf7475",
-      "size": 87096,
+      "sha256": "8c2898db80477d92285318b104f1eb094907a1415ae80213d6574265e444e8e8",
+      "size": 87095,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-empty-activity.template",
@@ -4131,17 +4131,17 @@
         "de": "Eingebaute Projektvorlage: Eine Activity mit einfachem Layout.",
         "en": "Eingebaute Projektvorlage: Eine Activity mit einfachem Layout."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-empty-activity.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-empty-activity.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-empty-activity.template.zip",
-      "sha256": "e52238ce1b39a08e2c15d8a4b5461770806cfb94491f8140287f4adcf142868c",
-      "size": 64266,
+      "sha256": "c55d6f3b568dcd85854e4ae5eb976065e9ff2e7350f94b0825dbd207472f221d",
+      "size": 64265,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-native-cpp.template",
@@ -4164,17 +4164,17 @@
         "de": "Eingebaute Projektvorlage: Activity mit JNI-Anbindung an C++.",
         "en": "Eingebaute Projektvorlage: Activity mit JNI-Anbindung an C++."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-native-cpp.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-native-cpp.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-native-cpp.template.zip",
-      "sha256": "78c8a43de5e7ca3e2c7664c988ff45d7749f3901660b9c5ff5b0948ad1ccd809",
-      "size": 77766,
+      "sha256": "fed32a0f0b6979dcdc17e678184c7c09b6837f26b9388369cd198ce14bf4b321",
+      "size": 77765,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-navigation-drawer.template",
@@ -4197,17 +4197,17 @@
         "de": "Eingebaute Projektvorlage: Seitenmenü mit Fragmenten und Navigation.",
         "en": "Eingebaute Projektvorlage: Seitenmenü mit Fragmenten und Navigation."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-navigation-drawer.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-navigation-drawer.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-navigation-drawer.template.zip",
-      "sha256": "c22205f2eeb1be703c88706346b01b06800b3b1c4a4250832b85a20bf71eb1cb",
-      "size": 81386,
+      "sha256": "5f741888eb2303a24a8e006cbc89a3dc49173d741bbfab403b3b834614cb0c16",
+      "size": 81385,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-no-activity.template",
@@ -4230,17 +4230,17 @@
         "de": "Eingebaute Projektvorlage: Nur Gradle-Grundgerüst ohne Quellcode.",
         "en": "Eingebaute Projektvorlage: Nur Gradle-Grundgerüst ohne Quellcode."
       },
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-no-activity.template-1.0.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-no-activity.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-no-activity.template.zip",
-      "sha256": "659f5c3cfa16a95997dbd852e34d3ad5fc9fe68f65dceacfa09d96b5480fdb16",
+      "sha256": "81ac2f19f7f06e6c4c3f5d3e609abeaf44c0cd22d0a9d89ba3d8ff2dec7d4371",
       "size": 47854,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-no-androidx.template",
@@ -4263,17 +4263,17 @@
         "de": "Eingebaute Projektvorlage: Klassische Activity ohne AndroidX.",
         "en": "Eingebaute Projektvorlage: Klassische Activity ohne AndroidX."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-no-androidx.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-no-androidx.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-no-androidx.template.zip",
-      "sha256": "220afd192c94ac7a42e12067ebde1ffc03e9c65195677471d75bd9519fcdbd19",
-      "size": 54822,
+      "sha256": "62fa7020f64a9346223b21e9da2faa3b65e5344de848f98dca348fe4171d7134",
+      "size": 54821,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-tabs.template",
@@ -4296,17 +4296,17 @@
         "de": "Eingebaute Projektvorlage: Tabs mit ViewPager und Fragmenten.",
         "en": "Eingebaute Projektvorlage: Tabs mit ViewPager und Fragmenten."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-tabs.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-tabs.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-tabs.template.zip",
-      "sha256": "8be7816170c3a6670ecb55bed028e6f4068301179f8ae6e2dfb911e60d244524",
-      "size": 71277,
+      "sha256": "e32a36c16addcd55eefeaa8bbf6eb874570e6d66d79606b02f172b732e88e751",
+      "size": 71276,
       "published": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.compose-bottomnav.template",
@@ -4329,17 +4329,17 @@
         "de": "Projektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
         "en": "Projektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-bottomnav.template-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-bottomnav.template-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-bottomnav.template.zip",
-      "sha256": "54ce0509c096a9fca9186261c30b50d04818eb89c39eeb212c050f81c86958d7",
-      "size": 50943,
+      "sha256": "d54bf3b3a3c79c4d70de53902577e6e3d5965eeac677827b1953933693352ca0",
+      "size": 50944,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.compose-clean.template",
@@ -4362,17 +4362,17 @@
         "de": "Projektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
         "en": "Projektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-clean.template-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-clean.template-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-clean.template.zip",
-      "sha256": "f2340ffbb98cd5efc6519dede1cf9359c8e3188a9f3bb22f7d6c29e254e62bab",
-      "size": 34284,
+      "sha256": "d5f944893480bcf0c4a7f1ddc235e36170789b5b6c86d1308069877d5b9cfb69",
+      "size": 34285,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.compose-drawer.template",
@@ -4395,17 +4395,17 @@
         "de": "Projektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
         "en": "Projektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-drawer.template-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-drawer.template-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-drawer.template.zip",
-      "sha256": "080cb9b21c31de354afd36d310926f9e4704353a1831d2d01fa3a2c77cf396f6",
-      "size": 49130,
+      "sha256": "c40f6d3208f5087a2701fad9b0b6e3967ee96553f10f23d7d73282f73140b825",
+      "size": 49131,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.compose-notes.template",
@@ -4428,17 +4428,17 @@
         "de": "Projektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
         "en": "Projektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-notes.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-notes.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-notes.template.zip",
-      "sha256": "a90f8b8f3f93b9b22c9e35c347a266312f48157d4b5ccde90b124d4d5308295d",
-      "size": 61876,
+      "sha256": "f745605645370559627aa8fcdfd8285ad2d6f69d721442f9945fb322bbafb7b7",
+      "size": 61877,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.compose-podcast.template",
@@ -4461,17 +4461,17 @@
         "de": "Projektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
         "en": "Projektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-podcast.template-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-podcast.template-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-podcast.template.zip",
-      "sha256": "2f0cf0c99b65f91e889e672f114e877c79e4deb73a431f15777a87d39b9fea7e",
-      "size": 75376,
+      "sha256": "f5985528c9ac048fc4e7c687f899d68f9a58282ab6b969a81af14f42f62e15fa",
+      "size": 75377,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.flutter-auth-flow.template",
@@ -4725,17 +4725,17 @@
         "de": "Projektvorlage: Konsolenprogramm für die JVM in Kotlin oder Java, Gradle mit Kotlin- oder Groovy-DSL, application-Plugin und JUnit-Test; build-logic mit Convention-Plugins, bei Kotlin zusätzlich detekt und ktlint.",
         "en": "Projektvorlage: Konsolenprogramm für die JVM in Kotlin oder Java, Gradle mit Kotlin- oder Groovy-DSL, application-Plugin und JUnit-Test; build-logic mit Convention-Plugins, bei Kotlin zusätzlich detekt und ktlint."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.jvm-cli.template-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.jvm-cli.template-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.jvm-cli.template.zip",
-      "sha256": "dcc10a0f9cefb6d327928351da08c025ff9f40cc8f90b5b70925037beef51747",
+      "sha256": "49ecd8fa2c2dc926dc034f5001407cab7d62e3eff249148e0aeca5798659ffe5",
       "size": 16326,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-agent-tool.template",
@@ -6449,472 +6449,6 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.vscode-import.tool.zip",
       "sha256": "8341fe2ab60ec3bf2a71e1380df6fcb0950fbab0555ba47e10316e2d393a8c2a",
       "size": 9545,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.data-viewer.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/previews/data"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "data",
-        "csv",
-        "tsv",
-        "json",
-        "table",
-        "viewer"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "Daten-Betrachter (CSV, TSV, JSON)",
-        "en": "Daten-Betrachter (CSV, TSV, JSON)"
-      },
-      "summary": {
-        "de": "Zeigt CSV/TSV als sortierbare Tabelle und JSON als aufklappbaren Baum – direkt aus dem Editor-Inhalt.",
-        "en": "Zeigt CSV/TSV als sortierbare Tabelle und JSON als aufklappbaren Baum – direkt aus dem Editor-Inhalt."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "ui"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.data-viewer.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.data-viewer.code.zip",
-      "sha256": "ba47fe19037c14bee1f0331ea5caecc41982c87b7231624f71e863f8b727f3ae",
-      "size": 27058,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.gradle-tasks.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/build/gradle"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "kotlin",
-        "gradle",
-        "android",
-        "build",
-        "tasks"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "Gradle-Aufgaben",
-        "en": "Gradle-Aufgaben"
-      },
-      "summary": {
-        "de": "Bereich mit allen Modulen des Projekts und ihren üblichen Gradle-Aufgaben (assemble, test, lint, clean, dependencies) plus freier Eingabe; zeigt die Ausgabe live und den Stand des letzten Gradle-Builds.",
-        "en": "Bereich mit allen Modulen des Projekts und ihren üblichen Gradle-Aufgaben (assemble, test, lint, clean, dependencies) plus freier Eingabe; zeigt die Ausgabe live und den Stand des letzten Gradle-Builds."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "ui",
-        "project",
-        "build"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gradle-tasks.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gradle-tasks.code.zip",
-      "sha256": "dfc1f768a9eb73dac845cc4984710496854aa478ec4f764073bf28091880fa40",
-      "size": 22403,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.ide-showcase.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/samples"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "api",
-        "sample",
-        "tree",
-        "git",
-        "commands",
-        "events",
-        "settings",
-        "statusbar",
-        "keybindings"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "IDE-Werkzeugkasten (API 5)",
-        "en": "IDE-Werkzeugkasten (API 5)"
-      },
-      "summary": {
-        "de": "Referenz-Plugin für die komplette Plugin-API 5: Projektbaum mit Git-Status als Werkzeugfenster, Übersicht als eigener Bildschirm (Editor, Git, Befehle, Ereignisse, App-Einstellungen, Navigation), eigene Einstellungsseite, Statusleiste, Befehle mit Menüs, Tastenkürzeln und when-Bedingungen. Läuft im App-Prozess (nur Sideload).",
-        "en": "Referenz-Plugin für die komplette Plugin-API 5: Projektbaum mit Git-Status als Werkzeugfenster, Übersicht als eigener Bildschirm (Editor, Git, Befehle, Ereignisse, App-Einstellungen, Navigation), eigene Einstellungsseite, Statusleiste, Befehle mit Menüs, Tastenkürzeln und when-Bedingungen. Läuft im App-Prozess (nur Sideload)."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 5,
-      "permissions": [
-        "ui",
-        "commands",
-        "commands.execute",
-        "events",
-        "settings.read",
-        "settings.write",
-        "editor",
-        "files.read",
-        "files.write",
-        "git.read",
-        "git.write",
-        "notifications"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ide-showcase.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ide-showcase.code.zip",
-      "sha256": "e23ddce283f32eb1d364c5ecb7f7eb27fc51a90aac3be52618fe2d87baf0de47",
-      "size": 72099,
-      "published": "2026-11-27",
-      "updated": "2026-11-27"
-    },
-    {
-      "id": "com.codeforge.plugin.markdown-preview.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/previews/markdown"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "markup",
-        "markdown",
-        "preview",
-        "readme",
-        "docs"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "Markdown-Vorschau",
-        "en": "Markdown-Vorschau"
-      },
-      "summary": {
-        "de": "Vorschau für Markdown-Dateien (Überschriften, Listen, Aufgaben, Code, Zitate, Tabellen, Links) direkt aus dem Editor-Inhalt.",
-        "en": "Vorschau für Markdown-Dateien (Überschriften, Listen, Aufgaben, Code, Zitate, Tabellen, Links) direkt aus dem Editor-Inhalt."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "ui"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-preview.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdown-preview.code.zip",
-      "sha256": "cc0688365b7efc11249a006abf42d49bcd7b79dc26bd89a9622708897bfad6d2",
-      "size": 26553,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.python-tests.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/testing/python"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "python",
-        "pytest",
-        "testing"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "Python-Tests (pytest)",
-        "en": "Python-Tests (pytest)"
-      },
-      "summary": {
-        "de": "Erkennt pytest-Tests (test_*-Funktionen, Test*-Klassen) in test_*.py und *_test.py, zeigt Start-Knöpfe an jeder Testzeile und meldet bestandene/fehlgeschlagene Tests.",
-        "en": "Erkennt pytest-Tests (test_*-Funktionen, Test*-Klassen) in test_*.py und *_test.py, zeigt Start-Knöpfe an jeder Testzeile und meldet bestandene/fehlgeschlagene Tests."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "run",
-        "shell"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.python-tests.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.python-tests.code.zip",
-      "sha256": "137785154810f278b0d6b60e28f0d5edce7d5cb7e5e6b377b306187eaebd152b",
-      "size": 8966,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.rest-client.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/http"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "web",
-        "http",
-        "rest",
-        "api",
-        "curl",
-        "json"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "REST-Client (.http)",
-        "en": "REST-Client (.http)"
-      },
-      "summary": {
-        "de": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert).",
-        "en": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert)."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "ui",
-        "network"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rest-client.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rest-client.code.zip",
-      "sha256": "e5765df1b1cc03f5a568ff8088740cc846a5afbcff30b50bc068dc490bb1714c",
-      "size": 24997,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.script-tasks.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/build/tasks"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "web",
-        "rust",
-        "go",
-        "npm",
-        "make",
-        "cargo",
-        "just",
-        "tasks",
-        "run"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "Projekt-Skripte (npm, Make, Cargo, Go, just)",
-        "en": "Projekt-Skripte (npm, Make, Cargo, Go, just)"
-      },
-      "summary": {
-        "de": "Findet Aufgaben im geöffneten Projekt – npm/pnpm/yarn-Skripte aus package.json, Makefile-Ziele, Cargo, Go-Module und justfile-Rezepte – und bietet sie unter „Ausführen: …“ in der Befehlspalette an.",
-        "en": "Findet Aufgaben im geöffneten Projekt – npm/pnpm/yarn-Skripte aus package.json, Makefile-Ziele, Cargo, Go-Module und justfile-Rezepte – und bietet sie unter „Ausführen: …“ in der Befehlspalette an."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "run",
-        "shell",
-        "project",
-        "project-events"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.script-tasks.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.script-tasks.code.zip",
-      "sha256": "e9f24924404765a1d06c40a7888674b518c60971a0b0ffd675c446f8115dbb5d",
-      "size": 12617,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.session-stats.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/productivity"
-      ],
-      "tags": [
-        "code-plugin",
-        "sandbox",
-        "statistics",
-        "statusbar",
-        "commands",
-        "events",
-        "keybindings",
-        "sample"
-      ],
-      "kind": "sandbox",
-      "name": {
-        "de": "Sitzungsstatistik (Sandbox)",
-        "en": "Sitzungsstatistik (Sandbox)"
-      },
-      "summary": {
-        "de": "Zählt in der Statusleiste, wie oft du in dieser Sitzung gespeichert, Dateien geöffnet, gebaut und committet hast. Beispiel für API 5 in der Sandbox: eigene Befehle, Ereignisse, Statusleiste, Menüs (Editor, Dateibaum, Palette), Tastenkürzel, when-Bedingungen und Einstellungen. Läuft im isolierten Prozess ohne Zugriff auf Dateien, Netz oder Programme.",
-        "en": "Zählt in der Statusleiste, wie oft du in dieser Sitzung gespeichert, Dateien geöffnet, gebaut und committet hast. Beispiel für API 5 in der Sandbox: eigene Befehle, Ereignisse, Statusleiste, Menüs (Editor, Dateibaum, Palette), Tastenkürzel, when-Bedingungen und Einstellungen. Läuft im isolierten Prozess ohne Zugriff auf Dateien, Netz oder Programme."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 5,
-      "permissions": [
-        "editor",
-        "commands",
-        "events",
-        "ui"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.session-stats.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.session-stats.code.zip",
-      "sha256": "dd48610ccaf194f8cd05f78a0b0c57613e5958e9fcea50d0db0dba1cb86092cd",
-      "size": 8527,
-      "published": "2026-11-27",
-      "updated": "2026-11-27"
-    },
-    {
-      "id": "com.codeforge.plugin.sqlite-viewer.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/database"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "sqlite",
-        "database",
-        "sql",
-        "room",
-        "viewer"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "SQLite-Betrachter",
-        "en": "SQLite-Betrachter"
-      },
-      "summary": {
-        "de": "Findet SQLite-Datenbanken im Projekt (.db, .sqlite, .sqlite3), zeigt Tabellen, Schema und Zeilen und führt lesende Abfragen aus (SELECT, PRAGMA, EXPLAIN, WITH).",
-        "en": "Findet SQLite-Datenbanken im Projekt (.db, .sqlite, .sqlite3), zeigt Tabellen, Schema und Zeilen und führt lesende Abfragen aus (SELECT, PRAGMA, EXPLAIN, WITH)."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "ui"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.sqlite-viewer.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.sqlite-viewer.code.zip",
-      "sha256": "e5871a29d25bf907ce84447772870edd4fab9614c762c48f3cac7bd661cd277b",
-      "size": 25888,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
-    },
-    {
-      "id": "com.codeforge.plugin.string-editor.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/android"
-      ],
-      "tags": [
-        "code-plugin",
-        "sideload",
-        "xml",
-        "strings",
-        "resources",
-        "translation",
-        "i18n",
-        "android",
-        "editor"
-      ],
-      "kind": "code",
-      "name": {
-        "de": "String-Editor",
-        "en": "String-Editor"
-      },
-      "summary": {
-        "de": "Visueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose.",
-        "en": "Visueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 5,
-      "permissions": [
-        "ui",
-        "files.read",
-        "files.write",
-        "editor",
-        "commands",
-        "events"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.string-editor.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.string-editor.code.zip",
-      "sha256": "f94966eb0a32b44156ed786f874a603ec289f0a8dbffffcd97f2938985037ab9",
-      "size": 84375,
-      "published": "2026-11-27",
-      "updated": "2026-11-27"
-    },
-    {
-      "id": "com.codeforge.plugin.text-tools.code",
-      "category": "plugin",
-      "categories": [
-        "tools",
-        "tools/text"
-      ],
-      "tags": [
-        "code-plugin",
-        "sandbox",
-        "text",
-        "case",
-        "sort",
-        "base64",
-        "url"
-      ],
-      "kind": "sandbox",
-      "name": {
-        "de": "Text-Werkzeuge (Sandbox)",
-        "en": "Text-Werkzeuge (Sandbox)"
-      },
-      "summary": {
-        "de": "Schreibweisen umwandeln (camelCase, snake_case, kebab-case, PascalCase, KONSTANTE, Groß/klein), Zeilen sortieren/umkehren/entdoppeln/zählen, Base64 und URL kodieren/dekodieren. Läuft in der Sandbox – ohne Zugriff auf Dateien, Netz oder Programme.",
-        "en": "Schreibweisen umwandeln (camelCase, snake_case, kebab-case, PascalCase, KONSTANTE, Groß/klein), Zeilen sortieren/umkehren/entdoppeln/zählen, Base64 und URL kodieren/dekodieren. Läuft in der Sandbox – ohne Zugriff auf Dateien, Netz oder Programme."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 4,
-      "permissions": [
-        "editor"
-      ],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.text-tools.code-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.text-tools.code.zip",
-      "sha256": "5837fad6abe21230be48c573c4f7bfe519c54af9de18dafa16ec296b6ac00e9f",
-      "size": 11392,
       "published": "2026-11-20",
       "updated": "2026-11-20"
     }

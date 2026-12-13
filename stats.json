@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-13T03:35:54Z",
+ "updated": "2026-12-13T06:43:34Z",
  "totals": {
   "downloads": 2246,
   "ratings": 0
@@ -573,11 +573,23 @@
   "com.codeforge.plugin.agp9-migrate.tool": {
    "downloads": 16
   },
+  "com.codeforge.plugin.aidl-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.androidx-migrate.tool": {
    "downloads": 13
   },
+  "com.codeforge.plugin.bash-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.catalog-migrate.tool": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.cpp-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.dart-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.debugger.feature": {
    "downloads": 18
@@ -585,29 +597,74 @@
   "com.codeforge.plugin.flutter-sdk.tool": {
    "downloads": 13
   },
+  "com.codeforge.plugin.flutter-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.format-all.tool": {
    "downloads": 12
   },
   "com.codeforge.plugin.gitignore.tool": {
    "downloads": 10
   },
+  "com.codeforge.plugin.java-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.json-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.kotlin-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.license.tool": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.log-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.lua-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.project-clean.tool": {
    "downloads": 12
   },
+  "com.codeforge.plugin.properties-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.python-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.readme.tool": {
    "downloads": 12
   },
+  "com.codeforge.plugin.rust-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.rust-toolchain.tool": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.smali-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.toml-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.typescript-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.unused-resources.tool": {
    "downloads": 12
   },
   "com.codeforge.plugin.vscode-import.tool": {
    "downloads": 16
+  },
+  "com.codeforge.plugin.xml-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.yaml-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.zig-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.data-viewer.code": {
    "downloads": 13

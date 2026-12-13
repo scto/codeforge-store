@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-12T12:19:15Z",
+ "updated": "2026-12-13T03:35:54Z",
  "totals": {
   "downloads": 2246,
   "ratings": 0
@@ -35,6 +35,9 @@
   },
   "com.codeforge.plugin.everforest.theme": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.feslake.theme": {
+   "downloads": 0
   },
   "com.codeforge.plugin.forest.theme": {
    "downloads": 9
@@ -354,6 +357,9 @@
   "com.codeforge.plugin.lemminx.lsp": {
    "downloads": 17
   },
+  "com.codeforge.plugin.light-json-lsp.lsp": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.neocmakelsp.lsp": {
    "downloads": 11
   },
@@ -377,6 +383,9 @@
   },
   "com.codeforge.plugin.yaml-language-server.lsp": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.zls.lsp": {
+   "downloads": 0
   },
   "com.codeforge.plugin.android-basic-activity.template": {
    "downloads": 6
@@ -632,6 +641,9 @@
   },
   "com.codeforge.plugin.text-tools.code": {
    "downloads": 19
+  },
+  "com.codeforge.plugin.web-preview.code": {
+   "downloads": 0
   }
  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-13",
   "categories": [
     {
       "id": "plugin",
@@ -410,6 +410,39 @@
       "size": 3606,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.feslake.theme",
+      "category": "theme",
+      "categories": [
+        "themes",
+        "themes/dark"
+      ],
+      "tags": [
+        "dark",
+        "light",
+        "theme"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Feslake (Editor-Theme)",
+        "en": "Feslake (Editor-Theme)"
+      },
+      "summary": {
+        "de": "Feslake von KiquarSL (Xed-Editor-Theme, https://github.com/KiquarSL/xed-feslake) als Farbschema mit TextMate-Editor-Theme, Dunkel- und Hell-Variante.",
+        "en": "Feslake von KiquarSL (Xed-Editor-Theme, https://github.com/KiquarSL/xed-feslake) als Farbschema mit TextMate-Editor-Theme, Dunkel- und Hell-Variante."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.feslake.theme-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.feslake.theme.zip",
+      "sha256": "86fe819b9eb69cac9eff5edb0c644069f002fe53278e5f2b360aec779d05fc10",
+      "size": 2643,
+      "published": "2026-12-13",
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.forest.theme",
@@ -3619,20 +3652,20 @@
         "en": "java-language-server (Java) (Language Server)"
       },
       "summary": {
-        "de": "Bindet java-language-server (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download java-language-server 0.2.49 aus scto/codeforge-tools, JDK 17).",
-        "en": "Bindet java-language-server (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download java-language-server 0.2.49 aus scto/codeforge-tools, JDK 17)."
+        "de": "Bindet java-language-server (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download java-language-server 0.2.49 aus scto/codeforge-tools, JDK 21).",
+        "en": "Bindet java-language-server (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download java-language-server 0.2.49 aus scto/codeforge-tools, JDK 21)."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.java-language-server.lsp-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.java-language-server.lsp-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.java-language-server.lsp.zip",
-      "sha256": "3f8d29290d8ee376be4e28a0ee381bbf4028978a34eb6603382db44031cdb375",
-      "size": 951,
+      "sha256": "f8c5ab18c351fb50815a071ddfdb028d328f79306cddf17b1fcc078627f94fc3",
+      "size": 975,
       "published": "2026-11-30",
-      "updated": "2026-11-30"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.jdtls.lsp",
@@ -3650,20 +3683,20 @@
         "en": "Eclipse JDT LS (Java) (Language Server)"
       },
       "summary": {
-        "de": "Bindet Eclipse JDT LS (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download jdt-language-server 1.45.0 von eclipse.org, JDK 17, Python).",
-        "en": "Bindet Eclipse JDT LS (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download jdt-language-server 1.45.0 von eclipse.org, JDK 17, Python)."
+        "de": "Bindet Eclipse JDT LS (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download jdt-language-server 1.45.0 von eclipse.org, JDK 21, Python).",
+        "en": "Bindet Eclipse JDT LS (Java) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download jdt-language-server 1.45.0 von eclipse.org, JDK 21, Python)."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.jdtls.lsp-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.jdtls.lsp-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.jdtls.lsp.zip",
-      "sha256": "7040fc99aa7cfe052b56235cbd157ec5d6c77cb83fe8129a0a960c2c5ca5c617",
-      "size": 904,
+      "sha256": "ff0ce08ee4817be4802941c580c9838f1020626f77fc5fb03df692f88519e164",
+      "size": 955,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.kmp-lsp.lsp",
@@ -3714,20 +3747,20 @@
         "en": "Kotlin Language Server (Language Server)"
       },
       "summary": {
-        "de": "Bindet Kotlin Language Server ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download server.zip 1.3.11 von GitHub, JDK 17).",
-        "en": "Bindet Kotlin Language Server ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download server.zip 1.3.11 von GitHub, JDK 17)."
+        "de": "Bindet Kotlin Language Server ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download server.zip 1.3.15 (Android Code Studio) von GitHub, JDK 21).",
+        "en": "Bindet Kotlin Language Server ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download server.zip 1.3.15 (Android Code Studio) von GitHub, JDK 21)."
       },
-      "version": "1.0.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-language-server.lsp-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-language-server.lsp-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kotlin-language-server.lsp.zip",
-      "sha256": "126eeb0bd1a98e67092656020eb5f29c441a1efa126f7189e34c07b6a37a8039",
-      "size": 894,
+      "sha256": "c14a4acd81f0552e5e2aac715265f8eb71b308661b69776d4eb99a33b50f4e2c",
+      "size": 960,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.lemminx.lsp",
@@ -3745,20 +3778,51 @@
         "en": "LemMinX (XML) (Language Server)"
       },
       "summary": {
-        "de": "Bindet LemMinX (XML) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download lemminx-uber.jar 0.31.2 von eclipse.org, JDK 17).",
-        "en": "Bindet LemMinX (XML) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download lemminx-uber.jar 0.31.2 von eclipse.org, JDK 17)."
+        "de": "Bindet LemMinX (XML) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download lemminx-uber.jar 0.31.2 von eclipse.org, JDK 21).",
+        "en": "Bindet LemMinX (XML) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download lemminx-uber.jar 0.31.2 von eclipse.org, JDK 21)."
+      },
+      "version": "1.0.1",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lemminx.lsp-1.0.1.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.lemminx.lsp.zip",
+      "sha256": "7bccc597632a803620cf96939265c43caba1f4f1cffe7ab6abbd90f779cef89d",
+      "size": 864,
+      "published": "2026-11-20",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.light-json-lsp.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "json",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "light-json-lsp (JSON) (Language Server)",
+        "en": "light-json-lsp (JSON) (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet light-json-lsp (JSON) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download light-json-lsp von GitHub (aarch64/arm/x86_64)).",
+        "en": "Bindet light-json-lsp (JSON) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download light-json-lsp von GitHub (aarch64/arm/x86_64))."
       },
       "version": "1.0.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lemminx.lsp-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.lemminx.lsp.zip",
-      "sha256": "e050eb8283b123687c5c3edfa81bc5441ba1d36fa6f494429515974694894281",
-      "size": 862,
-      "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.light-json-lsp.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.light-json-lsp.lsp.zip",
+      "sha256": "4cfa7f7ce4adcec142d9d4071c08bab940d205f2c80c7c5d1ad6cde4653a27cc",
+      "size": 992,
+      "published": "2026-12-13",
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.neocmakelsp.lsp",
@@ -4010,6 +4074,37 @@
       "size": 689,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.zls.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "zig",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "ZLS (Zig) (Language Server)",
+        "en": "ZLS (Zig) (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet ZLS (Zig) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download Zig 0.17.1 von ziglang.org und ZLS 0.17.0 von GitHub (aarch64/arm/x86_64)).",
+        "en": "Bindet ZLS (Zig) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download Zig 0.17.1 von ziglang.org und ZLS 0.17.0 von GitHub (aarch64/arm/x86_64))."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.zls.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.zls.lsp.zip",
+      "sha256": "f563f10ba13f5b286b415743a37592dcd4012f1d73f7433b8ffb1b1c9f21f08e",
+      "size": 1203,
+      "published": "2026-12-13",
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.android-basic-activity.template",
@@ -4757,17 +4852,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Werkzeuge für den KI-Agenten (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben.",
         "en": "Projektvorlage für Plugin-Autoren: Werkzeuge für den KI-Agenten (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-agent-tool.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-agent-tool.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-agent-tool.template.zip",
-      "sha256": "4eb351d18fa90e0de265958ecbca12ce83555268c877a2e7819f548aaa9de6db",
-      "size": 10935,
+      "sha256": "419edbb12834529f6e4188eff1721a91cdb39d787cf4311edf71c282bea5efb2",
+      "size": 10940,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-code-plugin.template",
@@ -4789,17 +4884,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin mit Befehl, Menü und Ereignissen (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben.",
         "en": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin mit Befehl, Menü und Ereignissen (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-plugin.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-plugin.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-code-plugin.template.zip",
-      "sha256": "5e743db94c421f571c494844ec6ac912e3ef2217156484064f57135fa9efcca7",
-      "size": 194294,
+      "sha256": "f167459c2c03923e525955846b192db79b791d3edfb838e061b4f852900cfd32",
+      "size": 199888,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-code-sandbox.template",
@@ -4821,17 +4916,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin (API 5) mit Editor-Aktion, Befehl, Menüs, Tastenkürzel und Statusleiste, läuft isoliert – Store-fähig. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin (API 5) mit Editor-Aktion, Befehl, Menüs, Tastenkürzel und Statusleiste, läuft isoliert – Store-fähig. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-sandbox.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-sandbox.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-code-sandbox.template.zip",
-      "sha256": "093d493b95f32ad9741644021990105315e43807aad3a31c133867edcecc933a",
-      "size": 194872,
+      "sha256": "f613a28e223ef16eedb29b7fb5c6f76055bc21a407aa34cd3715be7106525280",
+      "size": 200465,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-color-theme.template",
@@ -4853,17 +4948,17 @@
         "de": "Projektvorlage für Plugin-Autoren: App-Farbschema (Material-3-Rollen) mit TextMate-Editor-Theme. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: App-Farbschema (Material-3-Rollen) mit TextMate-Editor-Theme. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-color-theme.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-color-theme.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-color-theme.template.zip",
-      "sha256": "9846e69d30595e033632cca8e1bac1c4fe9d5a609ee539fc23da8206483a4d38",
-      "size": 12133,
+      "sha256": "8dd4b9d7799f725b255a6e21a89b67962ba19aa1458400960ed17c4a8dec828d",
+      "size": 12139,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-extension-pack.template",
@@ -4885,17 +4980,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Paket, das mehrere Plugins gemeinsam installiert. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Paket, das mehrere Plugins gemeinsam installiert. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-extension-pack.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-extension-pack.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-extension-pack.template.zip",
-      "sha256": "480b8d579145e244886603d84f067409eada10681f03b0f7faa7b46365b04c65",
-      "size": 11542,
+      "sha256": "a900a10255374956cc35b7748f0868d4ba20440df1b0b3d388359c60efc6da69",
+      "size": 11551,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-formatter.template",
@@ -4917,17 +5012,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Externer Code-Formatierer (stdin → stdout). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Externer Code-Formatierer (stdin → stdout). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-formatter.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-formatter.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-formatter.template.zip",
-      "sha256": "18d4e8d7a21bc7df623e82d95dcbf863219296a11ed49af5e9b4793630c52f36",
-      "size": 9474,
+      "sha256": "f51e6ce8aa8e833ebf4f42acabcb48a38d153e80ef08d915c939f8b56178c15a",
+      "size": 9480,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-grammar.template",
@@ -4949,17 +5044,17 @@
         "de": "Projektvorlage für Plugin-Autoren: TextMate-Grammatik: Syntaxfarben für einen eigenen Dateityp. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: TextMate-Grammatik: Syntaxfarben für einen eigenen Dateityp. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-grammar.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-grammar.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-grammar.template.zip",
-      "sha256": "2abbd6c463f88a096b5f7a6be7464adcf389c157e0d96d672c5464f8af84dfcd",
-      "size": 10840,
+      "sha256": "97fe162cd873135d46b17c40df005b3a00620d4a4309f0dd96b3d54f757c1d47",
+      "size": 10848,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-icon-theme.template",
@@ -4981,17 +5076,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Datei- und Ordner-Icons nach Endung, Name und Ordner. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Datei- und Ordner-Icons nach Endung, Name und Ordner. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-icon-theme.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-icon-theme.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-icon-theme.template.zip",
-      "sha256": "7242637b11d031ad439576ee0d44b5a782da1e2b56e7c3926edae2f9c40d4b14",
-      "size": 11769,
+      "sha256": "05fa05257dbd9ce95f85f171ca747388ff422803953e4be12c5e2820c86a1823",
+      "size": 11776,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-language-pack.template",
@@ -5013,17 +5108,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Übersetzung der App-Oberfläche. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Übersetzung der App-Oberfläche. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-language-pack.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-language-pack.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-language-pack.template.zip",
-      "sha256": "e876c36bda97f987d9de3725c3b4b97877fe5be7b819b34d85690ebb89f14c12",
-      "size": 9714,
+      "sha256": "eeabdbb0b7307ac79d249638eaf9e223b8fb340f367b449d20b7b5c6a823c856",
+      "size": 9722,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-lsp-server.template",
@@ -5045,17 +5140,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Anbindung eines Language Servers (LSP) inklusive Installation. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Anbindung eines Language Servers (LSP) inklusive Installation. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-lsp-server.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-lsp-server.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-lsp-server.template.zip",
-      "sha256": "687f8a1bbfbaaaed03b74e8d0d0a1709c6b868d9406f7fc83fd0e5d311eb96f0",
-      "size": 10738,
+      "sha256": "1851ba07a303faa8294f174d8eebe274c2b1bad0cdad2ddd1f0ad39da5d03bde",
+      "size": 10744,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-project-template.template",
@@ -5077,17 +5172,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Eigene Vorlage für den Projekt-Assistenten. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Eigene Vorlage für den Projekt-Assistenten. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-project-template.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-project-template.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-project-template.template.zip",
-      "sha256": "6bd976b9d9872a4870b355cb0a94f13327fc4137f53c72bd5a41ce2426af6b68",
-      "size": 11085,
+      "sha256": "15e64344c8cbda0d6715c4c7220055eb0a3f98739b9b1926fec2a515ff5e3e8e",
+      "size": 11091,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-snippets.template",
@@ -5109,17 +5204,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Code-Bausteine mit Kürzel und Platzhaltern. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Code-Bausteine mit Kürzel und Platzhaltern. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-snippets.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-snippets.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-snippets.template.zip",
-      "sha256": "0e042931ac31ba5cc76a3bf6eb92c144476d4dcb08058aae7bc8683686f25f04",
-      "size": 10730,
+      "sha256": "cea812bcfd99fd83fc2f7df32fb7ccbd27201f4ecd08cc2027d78b05989246c3",
+      "size": 10737,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-terminal-theme.template",
@@ -5141,17 +5236,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Farben des Terminals (Termux colors.properties). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Farben des Terminals (Termux colors.properties). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-terminal-theme.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-terminal-theme.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-terminal-theme.template.zip",
-      "sha256": "7d781cf4e6d146c3914532d8a87a5a41843ff2716ef456e468ab660ef1af482b",
-      "size": 12178,
+      "sha256": "909c352370f10871eb7b051b30d0402a613c3fca29a13d2304040f0e5d8930ff",
+      "size": 12186,
       "published": "2026-11-26",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.plugin-tool.template",
@@ -5173,17 +5268,17 @@
         "de": "Projektvorlage für Plugin-Autoren: Befehl im PT-Menü des Dateibaums (Skript, Eingabe, Zeitlimit). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Befehl im PT-Menü des Dateibaums (Skript, Eingabe, Zeitlimit). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-tool.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-tool.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-tool.template.zip",
-      "sha256": "0992b0bdf6b643fee0b6b14128786fe3493f0453b7ef5c4c0a3be8fb3991c471",
-      "size": 11316,
+      "sha256": "17f7fb05d51b457c0dfa6a11d390107e87349fea88c6cbcf754cc1e68fc731c5",
+      "size": 11323,
       "published": "2026-11-25",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.gofmt.formatter",
@@ -5235,17 +5330,17 @@
         "de": "Formatiert Java mit google-java-format 1.37.0 (Google- oder AOSP-Stil). Einstellungsseite für alle Optionen der Kommandozeile.",
         "en": "Formatiert Java mit google-java-format 1.37.0 (Google- oder AOSP-Stil). Einstellungsseite für alle Optionen der Kommandozeile."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.google-java-format.formatter-1.0.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.google-java-format.formatter-1.0.2.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.google-java-format.formatter.zip",
-      "sha256": "bc1fc2ea66864759acba39945bff91b33eb47a788b3fd9f80e80d76e46706979",
-      "size": 1627,
+      "sha256": "47e692e9c365e8eb7f6af718ede283a34d0c41550f58f4da006e32214f5774ea",
+      "size": 1628,
       "published": "2026-11-27",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.ktfmt.formatter",
@@ -5266,17 +5361,17 @@
         "de": "Formatiert Kotlin mit ktfmt 0.65 (Kotlinlang-, Google- oder Meta-Stil). Einstellungsseite für Stil, Importe, .editorconfig (Breite/Einzüge) und Speicher.",
         "en": "Formatiert Kotlin mit ktfmt 0.65 (Kotlinlang-, Google- oder Meta-Stil). Einstellungsseite für Stil, Importe, .editorconfig (Breite/Einzüge) und Speicher."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ktfmt.formatter-1.0.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ktfmt.formatter-1.0.2.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ktfmt.formatter.zip",
-      "sha256": "8045c44a0818c747bf6a015015bf74f59b988bbce8da9eecca9466bc0e6759ae",
-      "size": 1453,
+      "sha256": "e7d9c4e9b75e00e4cab33e00f5b91210e0707ad8da4a380a0898066f23411d68",
+      "size": 1454,
       "published": "2026-11-27",
-      "updated": "2026-11-27"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.prettier.formatter",
@@ -5582,17 +5677,17 @@
         "de": "Alle Language Server von CodeForge als Bundle. Die Programme selbst müssen installiert werden.",
         "en": "Alle Language Server von CodeForge als Bundle. Die Programme selbst müssen installiert werden."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-lsp-servers.bundle-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-lsp-servers.bundle-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.all-lsp-servers.bundle.zip",
-      "sha256": "aebc2f850271072d8e7d5c8f8828f42c86c0ab7d392ebe2376ab7b1b7328d436",
-      "size": 698,
+      "sha256": "f6c829ba28f83a9a54b4132c87b34da16e8fe8ea2128dba8aaff247ec97cf854",
+      "size": 714,
       "published": "2026-11-20",
-      "updated": "2026-11-30"
+      "updated": "2026-12-13"
     },
     {
       "id": "com.codeforge.plugin.all-snippets.bundle",
@@ -6917,6 +7012,47 @@
       "size": 11392,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.web-preview.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/previews/web"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "markup",
+        "html",
+        "markdown",
+        "preview",
+        "webview",
+        "readme",
+        "docs"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Web-Vorschau",
+        "en": "Web-Vorschau"
+      },
+      "summary": {
+        "de": "Zeigt HTML-Dateien und Markdown (CommonMark und GFM: Bilder, verschachtelte Listen, Tabellen, Fußnoten, eingebettetes HTML) in einer WebView, live aus dem Editor-Inhalt. Sicher voreingestellt: kein JavaScript, kein Netz, Dateien nur aus dem Projektordner.",
+        "en": "Zeigt HTML-Dateien und Markdown (CommonMark und GFM: Bilder, verschachtelte Listen, Tabellen, Fußnoten, eingebettetes HTML) in einer WebView, live aus dem Editor-Inhalt. Sicher voreingestellt: kein JavaScript, kein Netz, Dateien nur aus dem Projektordner."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "ui"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.web-preview.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.web-preview.code.zip",
+      "sha256": "487c1fcb80d6693b86e03db1df53bbab96f42db2c8de4e688ed168dd0b6e9866",
+      "size": 33784,
+      "published": "2026-12-13",
+      "updated": "2026-12-13"
     }
   ],
   "tree": [
@@ -7170,6 +7306,13 @@
       "title": {
         "de": "Sammlungen",
         "en": "Collections"
+      }
+    },
+    {
+      "id": "tools/previews/web",
+      "title": {
+        "de": "Web",
+        "en": "Web"
       }
     }
   ],

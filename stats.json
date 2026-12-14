@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-13T22:25:16Z",
+ "updated": "2026-12-14T10:44:25Z",
  "totals": {
-  "downloads": 2287,
+  "downloads": 2290,
   "ratings": 0
  },
  "items": {
@@ -415,7 +415,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.compose-bottomnav.template": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.compose-clean.template": {
    "downloads": 13
@@ -427,7 +427,7 @@
    "downloads": 16
   },
   "com.codeforge.plugin.compose-podcast.template": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
    "downloads": 13
@@ -703,7 +703,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.kmp-compose-app.template": {
-   "downloads": 0
+   "downloads": 1
   }
  }
 }

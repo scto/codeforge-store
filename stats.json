@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-15T15:44:09Z",
+ "updated": "2026-12-15T16:48:04Z",
  "totals": {
-  "downloads": 2294,
+  "downloads": 2312,
   "ratings": 0
  },
  "items": {
@@ -229,7 +229,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.dart.grammar": {
-   "downloads": 17
+   "downloads": 18
   },
   "com.codeforge.plugin.dockerfile.grammar": {
    "downloads": 10
@@ -301,7 +301,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.dart.snippets": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.go.snippets": {
    "downloads": 9
@@ -340,7 +340,7 @@
    "downloads": 17
   },
   "com.codeforge.plugin.dart.lsp": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.gopls.lsp": {
    "downloads": 7
@@ -391,7 +391,7 @@
    "downloads": 8
   },
   "com.codeforge.plugin.yaml-language-server.lsp": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.zls.lsp": {
    "downloads": 0
@@ -442,25 +442,25 @@
    "downloads": 16
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-banking-wallet.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-counter.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-food-delivery.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-retail-pos.template": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-team-chat.template": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-widget-catalog.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.jvm-cli.template": {
    "downloads": 6
@@ -565,7 +565,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.flutter-full.bundle": {
-   "downloads": 13
+   "downloads": 16
   },
   "com.codeforge.plugin.go-pack.bundle": {
    "downloads": 3
@@ -619,7 +619,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.flutter-sdk.tool": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.flutter-suite": {
    "downloads": 0
@@ -634,7 +634,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.gradle-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.groovy-suite": {
    "downloads": 1
@@ -661,7 +661,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.markdown-suite": {
-   "downloads": 0
+   "downloads": 2
   },
   "com.codeforge.plugin.php-suite": {
    "downloads": 0

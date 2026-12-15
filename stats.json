@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-14T10:44:25Z",
+ "updated": "2026-12-15T09:58:44Z",
  "totals": {
   "downloads": 2290,
   "ratings": 0
@@ -423,6 +423,9 @@
   "com.codeforge.plugin.compose-drawer.template": {
    "downloads": 13
   },
+  "com.codeforge.plugin.compose-empty.template": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.compose-notes.template": {
    "downloads": 16
   },
@@ -452,6 +455,9 @@
   },
   "com.codeforge.plugin.jvm-cli.template": {
    "downloads": 6
+  },
+  "com.codeforge.plugin.kmp-compose-app.template": {
+   "downloads": 1
   },
   "com.codeforge.plugin.plugin-agent-tool.template": {
    "downloads": 9
@@ -588,11 +594,17 @@
   "com.codeforge.plugin.cpp-suite": {
    "downloads": 2
   },
+  "com.codeforge.plugin.css-suite": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.dart-suite": {
    "downloads": 0
   },
   "com.codeforge.plugin.debugger.feature": {
    "downloads": 18
+  },
+  "com.codeforge.plugin.dockerfile-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.flutter-sdk.tool": {
    "downloads": 13
@@ -605,6 +617,15 @@
   },
   "com.codeforge.plugin.gitignore.tool": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.go-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.groovy-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.html-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.java-suite": {
    "downloads": 3
@@ -623,6 +644,12 @@
   },
   "com.codeforge.plugin.lua-suite": {
    "downloads": 1
+  },
+  "com.codeforge.plugin.markdown-suite": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.php-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.project-clean.tool": {
    "downloads": 12
@@ -644,6 +671,9 @@
   },
   "com.codeforge.plugin.smali-suite": {
    "downloads": 1
+  },
+  "com.codeforge.plugin.sql-suite": {
+   "downloads": 0
   },
   "com.codeforge.plugin.toml-suite": {
    "downloads": 0
@@ -700,9 +730,6 @@
    "downloads": 19
   },
   "com.codeforge.plugin.web-preview.code": {
-   "downloads": 1
-  },
-  "com.codeforge.plugin.kmp-compose-app.template": {
    "downloads": 1
   }
  }

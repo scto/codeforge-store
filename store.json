@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "categories": [
     {
       "id": "plugin",
@@ -4503,6 +4503,39 @@
       "updated": "2026-12-13"
     },
     {
+      "id": "com.codeforge.plugin.compose-empty.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/android"
+      ],
+      "tags": [
+        "kotlin",
+        "template",
+        "compose"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Compose · Leere Activity (Projektvorlage)",
+        "en": "Compose · Leere Activity (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Projektvorlage wie „Empty Activity“ in Android Studio: ein Modul :app mit Jetpack Compose (BOM 2026.09, Compose 1.12), Material 3, Edge-to-Edge, Scaffold, Theme mit dynamischen Farben, Version Catalog, AGP 9 mit eingebautem Kotlin, Unit- und Compose-UI-Test.",
+        "en": "Projektvorlage wie „Empty Activity“ in Android Studio: ein Modul :app mit Jetpack Compose (BOM 2026.09, Compose 1.12), Material 3, Edge-to-Edge, Scaffold, Theme mit dynamischen Farben, Version Catalog, AGP 9 mit eingebautem Kotlin, Unit- und Compose-UI-Test."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-empty.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-empty.template.zip",
+      "sha256": "d4a7c55b2e8f197c6d347501ed461704292d82469e705c7fa4399ec2406c96a5",
+      "size": 49497,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.compose-notes.template",
       "category": "template",
       "categories": [
@@ -4830,6 +4863,39 @@
       "sha256": "49ecd8fa2c2dc926dc034f5001407cab7d62e3eff249148e0aeca5798659ffe5",
       "size": 16326,
       "published": "2026-11-20",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.kmp-compose-app.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/android"
+      ],
+      "tags": [
+        "kotlin",
+        "template",
+        "compose"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Kotlin Multiplatform · Compose (Projektvorlage)",
+        "en": "Kotlin Multiplatform · Compose (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Projektvorlage nach dem KMP-Assistenten von Android Studio (AGP 9): :shared mit gemeinsamer Compose-Multiplatform-Oberfläche und ViewModel (Android, JVM, iOS, JS, Wasm), :androidApp, :desktopApp (Hot Reload), :webApp, iosApp (SwiftUI); Version Catalog, Kotlin 2.3, Compose Multiplatform 1.13.",
+        "en": "Projektvorlage nach dem KMP-Assistenten von Android Studio (AGP 9): :shared mit gemeinsamer Compose-Multiplatform-Oberfläche und ViewModel (Android, JVM, iOS, JS, Wasm), :androidApp, :desktopApp (Hot Reload), :webApp, iosApp (SwiftUI); Version Catalog, Kotlin 2.3, Compose Multiplatform 1.13."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kmp-compose-app.template-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kmp-compose-app.template.zip",
+      "sha256": "83137eac5729f90906afbd170548a699cf6b4709ab2332eb13bf590b1ef015a5",
+      "size": 25706,
+      "published": "2026-12-13",
       "updated": "2026-12-13"
     },
     {
@@ -6333,6 +6399,50 @@
       "updated": "2026-12-13"
     },
     {
+      "id": "com.codeforge.plugin.css-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "css",
+        "scss",
+        "less",
+        "tool",
+        "sass",
+        "web",
+        "prettier",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "CSS Suite",
+        "en": "CSS Suite"
+      },
+      "summary": {
+        "de": "CSS, SCSS und Less komplett: der CSS-Sprachserver aus VS Code (vscode-langservers-extracted), Tree-sitter-Parser für CSS und SCSS, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für Sass und Stylelint sowie Einstellungen unter „Sprachen“.",
+        "en": "CSS, SCSS und Less komplett: der CSS-Sprachserver aus VS Code (vscode-langservers-extracted), Tree-sitter-Parser für CSS und SCSS, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für Sass und Stylelint sowie Einstellungen unter „Sprachen“."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.css-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.css-suite.zip",
+      "sha256": "5c1cdbff0ee540bde81f1ee4912796c80cf9dfebdc22fd15139036ee9c52ecd6",
+      "size": 251865,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.dart-suite",
       "category": "tool",
       "categories": [
@@ -6406,6 +6516,47 @@
       "size": 710,
       "published": "2026-11-26",
       "updated": "2026-11-26"
+    },
+    {
+      "id": "com.codeforge.plugin.dockerfile-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "dockerfile",
+        "tool",
+        "docker",
+        "container",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Dockerfile Suite",
+        "en": "Dockerfile Suite"
+      },
+      "summary": {
+        "de": "Dockerfile komplett: der Dockerfile-Sprachserver aus VS Code (dockerfile-language-server-nodejs: Vervollständigung, Prüfung, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik und Snippets. Docker selbst läuft auf Android nicht – die Suite dient zum Schreiben und Prüfen.",
+        "en": "Dockerfile komplett: der Dockerfile-Sprachserver aus VS Code (dockerfile-language-server-nodejs: Vervollständigung, Prüfung, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik und Snippets. Docker selbst läuft auf Android nicht – die Suite dient zum Schreiben und Prüfen."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.dockerfile-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.dockerfile-suite.zip",
+      "sha256": "9b84bc7920648ff323d145fd33b1250fbc50783b1fcc6efe441d14b97b50b0f5",
+      "size": 89512,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.flutter-sdk.tool",
@@ -6551,6 +6702,129 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.go-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "go",
+        "tool",
+        "golang",
+        "gopls",
+        "gofmt",
+        "tree-sitter"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Go Suite",
+        "en": "Go Suite"
+      },
+      "summary": {
+        "de": "Go komplett: gopls (wie in VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, gofmt als Formatierer, Befehle für go run/build/test/vet/mod sowie Einstellungen unter „Sprachen“.",
+        "en": "Go komplett: gopls (wie in VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, gofmt als Formatierer, Befehle für go run/build/test/vet/mod sowie Einstellungen unter „Sprachen“."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.go-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.go-suite.zip",
+      "sha256": "2d3a39737fc9ad268be8ca3cc7a2384e9b0a1c1272963f5d04c3628c90384446",
+      "size": 182765,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "com.codeforge.plugin.groovy-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "groovy",
+        "tool",
+        "gradle",
+        "jenkins",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Groovy Suite",
+        "en": "Groovy Suite"
+      },
+      "summary": {
+        "de": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy, .gradle und Jenkinsfile, Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
+        "en": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy, .gradle und Jenkinsfile, Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.groovy-suite.zip",
+      "sha256": "7b6714a7bfaf71249f9de82a48af1de711e06cbd6ee2a3c6d49c677af5daef8f",
+      "size": 411114,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "com.codeforge.plugin.html-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "html",
+        "tool",
+        "web",
+        "prettier",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "HTML Suite",
+        "en": "HTML Suite"
+      },
+      "summary": {
+        "de": "HTML komplett: der HTML-Sprachserver aus VS Code (vscode-langservers-extracted, mit CSS und JavaScript in <style>/<script>), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für einen lokalen Server und die Prüfung sowie Einstellungen.",
+        "en": "HTML komplett: der HTML-Sprachserver aus VS Code (vscode-langservers-extracted, mit CSS und JavaScript in <style>/<script>), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für einen lokalen Server und die Prüfung sowie Einstellungen."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.html-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.html-suite.zip",
+      "sha256": "37afd002744631fbc927f691e14b3f1e4868e367270659fc63c74af28fa761ec",
+      "size": 56448,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.java-suite",
       "category": "tool",
       "categories": [
@@ -6616,19 +6890,19 @@
         "de": "JSON komplett: light-json-lsp (Schemas, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (package.json, JSON-Schema, tsconfig), jq als Formatierer, Befehle und Einstellungen unter „Sprachen“.",
         "en": "JSON komplett: light-json-lsp (Schemas, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (package.json, JSON-Schema, tsconfig), jq als Formatierer, Befehle und Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.5.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
         "native"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.json-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.json-suite-1.5.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.json-suite.zip",
-      "sha256": "3da7c1dd1e74f7409ad740fce91772ed5295be4f9502d35bdc67f6c4a95d17dc",
-      "size": 22322,
+      "sha256": "c9b6cb686f9caf8c822d259e697d779514d5784fa8ff6ccaebd0637bace4fc45",
+      "size": 22583,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.kotlin-suite",
@@ -6785,6 +7059,90 @@
       "size": 22467449,
       "published": "2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.markdown-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "markdown",
+        "tool",
+        "md",
+        "docs",
+        "prettier",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Markdown Suite",
+        "en": "Markdown Suite"
+      },
+      "summary": {
+        "de": "Markdown komplett: der Markdown-Sprachserver aus VS Code (Links, Überschriften, Verweise prüfen und umbenennen), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse.",
+        "en": "Markdown komplett: der Markdown-Sprachserver aus VS Code (Links, Überschriften, Verweise prüfen und umbenennen), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdown-suite.zip",
+      "sha256": "6856b5f3315baca9124153f728eee2c1b8698614c2a4a29fdd9c7d0548ab0dc1",
+      "size": 289153,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "com.codeforge.plugin.php-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "php",
+        "tool",
+        "intelephense",
+        "composer",
+        "web",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "PHP Suite",
+        "en": "PHP Suite"
+      },
+      "summary": {
+        "de": "PHP komplett: Intelephense (der verbreitete PHP-Sprachserver aus VS Code), PHP aus den Paketen, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets sowie Befehle zum Ausführen, Prüfen, für den eingebauten Server und Composer.",
+        "en": "PHP komplett: Intelephense (der verbreitete PHP-Sprachserver aus VS Code), PHP aus den Paketen, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets sowie Befehle zum Ausführen, Prüfen, für den eingebauten Server und Composer."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.php-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.php-suite.zip",
+      "sha256": "9dd1d108416c17ba1f2397ba29e352b81c94464227a139859dd8cb7be3f6c2ea",
+      "size": 495032,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.project-clean.tool",
@@ -7047,6 +7405,47 @@
       "size": 4766125,
       "published": "2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.sql-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "sql",
+        "tool",
+        "sqlite",
+        "mysql",
+        "postgresql",
+        "tree-sitter"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "SQL Suite",
+        "en": "SQL Suite"
+      },
+      "summary": {
+        "de": "SQL komplett: sql-language-server (Vervollständigung, SQLite/MySQL/PostgreSQL über .sqllsrc.json), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, sql-formatter mit Dialekt-Wahl sowie Befehle für SQLite.",
+        "en": "SQL komplett: sql-language-server (Vervollständigung, SQLite/MySQL/PostgreSQL über .sqllsrc.json), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, sql-formatter mit Dialekt-Wahl sowie Befehle für SQLite."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.sql-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.sql-suite.zip",
+      "sha256": "bd1679d71d1eeefce055794214b16b16480b17e1658885068cf904c98315890f",
+      "size": 3924531,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.toml-suite",
@@ -7827,39 +8226,6 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.web-preview.code.zip",
       "sha256": "487c1fcb80d6693b86e03db1df53bbab96f42db2c8de4e688ed168dd0b6e9866",
       "size": 33784,
-      "published": "2026-12-13",
-      "updated": "2026-12-13"
-    },
-    {
-      "id": "com.codeforge.plugin.kmp-compose-app.template",
-      "category": "template",
-      "categories": [
-        "templates",
-        "templates/android"
-      ],
-      "tags": [
-        "kotlin",
-        "template",
-        "compose"
-      ],
-      "kind": "declarative",
-      "name": {
-        "de": "Kotlin Multiplatform · Compose (Projektvorlage)",
-        "en": "Kotlin Multiplatform · Compose (Projektvorlage)"
-      },
-      "summary": {
-        "de": "Projektvorlage nach dem KMP-Assistenten von Android Studio (AGP 9): :shared mit gemeinsamer Compose-Multiplatform-Oberfläche und ViewModel (Android, JVM, iOS, JS, Wasm), :androidApp, :desktopApp (Hot Reload), :webApp, iosApp (SwiftUI); Version Catalog, Kotlin 2.3, Compose Multiplatform 1.13.",
-        "en": "Projektvorlage nach dem KMP-Assistenten von Android Studio (AGP 9): :shared mit gemeinsamer Compose-Multiplatform-Oberfläche und ViewModel (Android, JVM, iOS, JS, Wasm), :androidApp, :desktopApp (Hot Reload), :webApp, iosApp (SwiftUI); Version Catalog, Kotlin 2.3, Compose Multiplatform 1.13."
-      },
-      "version": "1.0.0",
-      "author": "codeforge",
-      "apiVersion": 2,
-      "permissions": [],
-      "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kmp-compose-app.template-1.0.0.zip",
-      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kmp-compose-app.template.zip",
-      "sha256": "83137eac5729f90906afbd170548a699cf6b4709ab2332eb13bf590b1ef015a5",
-      "size": 25706,
       "published": "2026-12-13",
       "updated": "2026-12-13"
     }

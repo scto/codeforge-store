@@ -3512,6 +3512,38 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.angular.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "html",
+        "typescript",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Angular Language Service (Language Server)",
+        "en": "Angular Language Service (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet Angular Language Service ein. Fehlende Programme installiert die App nach Bestätigung (sonst: npm install -g typescript @angular/language-server).",
+        "en": "Bindet Angular Language Service ein. Fehlende Programme installiert die App nach Bestätigung (sonst: npm install -g typescript @angular/language-server)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.angular.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.angular.lsp.zip",
+      "sha256": "c7818d722629b04ef947fd7f8b19db74d8fad2bcdb6483a995285006b2422911",
+      "size": 770,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.bash-language-server.lsp",
       "category": "lsp",
       "categories": [
@@ -3825,6 +3857,37 @@
       "updated": "2026-12-13"
     },
     {
+      "id": "com.codeforge.plugin.marksman.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "markdown",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "marksman (Markdown) (Language Server)",
+        "en": "marksman (Markdown) (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet marksman (Markdown) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: pkg install marksman).",
+        "en": "Bindet marksman (Markdown) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: pkg install marksman)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.marksman.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.marksman.lsp.zip",
+      "sha256": "2d4593dd19a9da537d750e92d5ca1f03d72e8be7f0cef6ad7005bc108ce80744",
+      "size": 661,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.neocmakelsp.lsp",
       "category": "lsp",
       "categories": [
@@ -3947,6 +4010,47 @@
       "size": 673,
       "published": "2026-11-20",
       "updated": "2026-11-28"
+    },
+    {
+      "id": "com.codeforge.plugin.tailwindcss.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "html",
+        "css",
+        "scss",
+        "less",
+        "javascript",
+        "typescript",
+        "typescriptreact",
+        "vue",
+        "svelte",
+        "astro",
+        "markdown",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Tailwind CSS IntelliSense (Language Server)",
+        "en": "Tailwind CSS IntelliSense (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet Tailwind CSS IntelliSense ein. Fehlende Programme installiert die App nach Bestätigung (sonst: npm install -g @tailwindcss/language-server).",
+        "en": "Bindet Tailwind CSS IntelliSense ein. Fehlende Programme installiert die App nach Bestätigung (sonst: npm install -g @tailwindcss/language-server)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.tailwindcss.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.tailwindcss.lsp.zip",
+      "sha256": "3134ee4526f4421b86d060d826997d5b51d76cf3f4c487a583e4de7d15248b72",
+      "size": 767,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.taplo.lsp",
@@ -6278,6 +6382,48 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.astro-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "astro",
+        "tool",
+        "web",
+        "ssg",
+        "prettier",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Astro Suite",
+        "en": "Astro Suite"
+      },
+      "summary": {
+        "de": "Astro komplett: der Astro Language Server aus den Astro Language Tools (Frontmatter, Komponenten, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (mit Prettier im Projekt) und Befehle für create-astro, Dev-Server und astro check.",
+        "en": "Astro komplett: der Astro Language Server aus den Astro Language Tools (Frontmatter, Komponenten, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (mit Prettier im Projekt) und Befehle für create-astro, Dev-Server und astro check."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.astro-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.astro-suite.zip",
+      "sha256": "5830c38db6aa414ce151fa1bec4704509e771479a2dc40a3686258696cb797de",
+      "size": 59385,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.bash-suite",
       "category": "tool",
       "categories": [
@@ -6743,6 +6889,48 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "com.codeforge.plugin.gradle-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "gradle",
+        "tool",
+        "build",
+        "groovy",
+        "android",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Gradle Suite",
+        "en": "Gradle Suite"
+      },
+      "summary": {
+        "de": "Gradle-Build-Skripte (.gradle) komplett: der Gradle Language Server aus VS Code (Vervollständigung von Plugins, Abhängigkeiten und DSL, Diagnosen, Gliederung, semantische Hervorhebung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets und Befehle für die üblichen Gradle-Aufgaben.",
+        "en": "Gradle-Build-Skripte (.gradle) komplett: der Gradle Language Server aus VS Code (Vervollständigung von Plugins, Abhängigkeiten und DSL, Diagnosen, Gliederung, semantische Hervorhebung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets und Befehle für die üblichen Gradle-Aufgaben."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gradle-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gradle-suite.zip",
+      "sha256": "1a03705955a0f092bd755cfa151e3fea81fd9567834c50117098ae41ae9f7304",
+      "size": 411144,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.groovy-suite",
       "category": "tool",
       "categories": [
@@ -6765,10 +6953,10 @@
         "en": "Groovy Suite"
       },
       "summary": {
-        "de": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy, .gradle und Jenkinsfile, Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
-        "en": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy, .gradle und Jenkinsfile, Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
+        "de": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
+        "en": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.5.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -6776,10 +6964,10 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.5.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.groovy-suite.zip",
-      "sha256": "7b6714a7bfaf71249f9de82a48af1de711e06cbd6ee2a3c6d49c677af5daef8f",
-      "size": 411114,
+      "sha256": "4e5b86d7eb5a8e3931a85edba244df5d165147954c0e8cecce324617e6e86975",
+      "size": 411119,
       "published": "2026-12-15",
       "updated": "2026-12-15"
     },
@@ -7074,6 +7262,7 @@
         "tool",
         "md",
         "docs",
+        "marksman",
         "prettier",
         "tree-sitter",
         "vscode"
@@ -7084,10 +7273,10 @@
         "en": "Markdown Suite"
       },
       "summary": {
-        "de": "Markdown komplett: der Markdown-Sprachserver aus VS Code (Links, Überschriften, Verweise prüfen und umbenennen), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse.",
-        "en": "Markdown komplett: der Markdown-Sprachserver aus VS Code (Links, Überschriften, Verweise prüfen und umbenennen), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse."
+        "de": "Markdown komplett: marksman als Sprachserver (Links, Überschriften, Wiki-Links, Verweise prüfen und umbenennen; wahlweise der Markdown-Server aus VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse.",
+        "en": "Markdown komplett: marksman als Sprachserver (Links, Überschriften, Wiki-Links, Verweise prüfen und umbenennen; wahlweise der Markdown-Server aus VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse."
       },
-      "version": "1.5.0",
+      "version": "1.5.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7095,10 +7284,10 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-suite-1.5.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdown-suite.zip",
-      "sha256": "6856b5f3315baca9124153f728eee2c1b8698614c2a4a29fdd9c7d0548ab0dc1",
-      "size": 289153,
+      "sha256": "19e0c86c94200a282447b85a73ca0328efef5a434da01253c1508ecbdfd20744",
+      "size": 289425,
       "published": "2026-12-15",
       "updated": "2026-12-15"
     },
@@ -7448,6 +7637,49 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "com.codeforge.plugin.svelte-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "svelte",
+        "tool",
+        "sveltekit",
+        "web",
+        "vite",
+        "prettier",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Svelte Suite",
+        "en": "Svelte Suite"
+      },
+      "summary": {
+        "de": "Svelte komplett: der Svelte Language Server aus den Svelte Language Tools (Markup, Skript und Stil, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (Prettier mit prettier-plugin-svelte) und Befehle für sv create, Vite und svelte-check.",
+        "en": "Svelte komplett: der Svelte Language Server aus den Svelte Language Tools (Markup, Skript und Stil, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (Prettier mit prettier-plugin-svelte) und Befehle für sv create, Vite und svelte-check."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svelte-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.svelte-suite.zip",
+      "sha256": "6d16ddab27bc253b10cbd5049d67b73e0baf7d0f792b2631c0cd51bb10784d7d",
+      "size": 76220,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "com.codeforge.plugin.toml-suite",
       "category": "tool",
       "categories": [
@@ -7600,6 +7832,49 @@
       "size": 9545,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.vue-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "vue",
+        "tool",
+        "volar",
+        "web",
+        "vite",
+        "prettier",
+        "tree-sitter",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Vue Suite",
+        "en": "Vue Suite"
+      },
+      "summary": {
+        "de": "Vue komplett: der Vue Language Server aus den Vue Language Tools (Volar; Vorlagen, Skript und Stil in Single-File-Components, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer und Befehle für create-vue, Vite und vue-tsc.",
+        "en": "Vue komplett: der Vue Language Server aus den Vue Language Tools (Volar; Vorlagen, Skript und Stil in Single-File-Components, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer und Befehle für create-vue, Vite und vue-tsc."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.vue-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.vue-suite.zip",
+      "sha256": "fe6dd4e699e2996f9f750b5a301d8cdf19ef659562d40a0d05c82b136f7d9a37",
+      "size": 72714,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.xml-suite",
@@ -7802,6 +8077,49 @@
       "size": 22403,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.hex-editor.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/binary"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "hex",
+        "binary",
+        "bytes",
+        "inspector",
+        "editor"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Hex-Editor",
+        "en": "Hex-Editor"
+      },
+      "summary": {
+        "de": "Hex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette.",
+        "en": "Hex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "editor",
+        "files.read",
+        "files.write"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.hex-editor.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.hex-editor.code.zip",
+      "sha256": "9d373bddb22f26fb38e3db57fec36970080210676dfaf6ff00d7c1ed9e522d28",
+      "size": 64865,
+      "published": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "com.codeforge.plugin.ide-showcase.code",
@@ -8488,6 +8806,20 @@
       "title": {
         "de": "Sammlungen",
         "en": "Collections"
+      }
+    },
+    {
+      "id": "editors",
+      "title": {
+        "de": "Editors",
+        "en": "Editors"
+      }
+    },
+    {
+      "id": "editors/binary",
+      "title": {
+        "de": "Binary",
+        "en": "Binary"
       }
     },
     {

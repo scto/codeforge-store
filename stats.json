@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-16T02:24:14Z",
+ "updated": "2026-12-16T05:08:58Z",
  "totals": {
-  "downloads": 2486,
+  "downloads": 2500,
   "ratings": 0
  },
  "items": {
@@ -601,7 +601,7 @@
    "downloads": 2
   },
   "com.codeforge.plugin.actionlint.tool": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.agp9-migrate.tool": {
    "downloads": 17
@@ -623,6 +623,9 @@
   },
   "com.codeforge.plugin.cpp-suite": {
    "downloads": 4
+  },
+  "com.codeforge.plugin.cspell-de.tool": {
+   "downloads": 0
   },
   "com.codeforge.plugin.css-suite": {
    "downloads": 0
@@ -670,7 +673,7 @@
    "downloads": 8
   },
   "com.codeforge.plugin.ktlint.tool": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.license.tool": {
    "downloads": 10
@@ -685,7 +688,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.markdownlint.tool": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.php-suite": {
    "downloads": 0
@@ -697,7 +700,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.protobuf-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.python-suite": {
    "downloads": 0
@@ -712,7 +715,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.shellcheck.tool": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.smali-suite": {
    "downloads": 1
@@ -745,28 +748,34 @@
    "downloads": 0
   },
   "com.codeforge.plugin.yamllint.tool": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.zig-suite": {
    "downloads": 0
   },
   "com.codeforge.plugin.adb-wireless.code": {
+   "downloads": 1
+  },
+  "com.codeforge.plugin.auto-rename-tag.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.bookmarks.code": {
    "downloads": 0
   },
   "com.codeforge.plugin.data-viewer.code": {
    "downloads": 13
   },
   "com.codeforge.plugin.editorconfig.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.error-lens.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.git-blame.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.github-actions.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.gradle-tasks.code": {
    "downloads": 28
@@ -778,12 +787,15 @@
    "downloads": 25
   },
   "com.codeforge.plugin.local-history.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.markdown-preview.code": {
    "downloads": 13
   },
   "com.codeforge.plugin.mermaid-preview.code": {
+   "downloads": 1
+  },
+  "com.codeforge.plugin.path-intellisense.code": {
    "downloads": 0
   },
   "com.codeforge.plugin.python-tests.code": {
@@ -808,7 +820,7 @@
    "downloads": 20
   },
   "com.codeforge.plugin.todo-tree.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.web-preview.code": {
    "downloads": 1

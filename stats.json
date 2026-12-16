@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16T06:06:23Z",
+ "updated": "2026-12-16T07:37:52Z",
  "totals": {
   "downloads": 2500,
   "ratings": 0
@@ -228,6 +228,9 @@
   "com.codeforge.plugin.cpp.grammar": {
    "downloads": 11
   },
+  "com.codeforge.plugin.csharp.grammar": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.css.grammar": {
    "downloads": 11
   },
@@ -237,17 +240,32 @@
   "com.codeforge.plugin.dockerfile.grammar": {
    "downloads": 11
   },
+  "com.codeforge.plugin.elixir.grammar": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.gleam.grammar": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.go.grammar": {
    "downloads": 11
   },
+  "com.codeforge.plugin.graphql.grammar": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.groovy.grammar": {
    "downloads": 13
+  },
+  "com.codeforge.plugin.haskell.grammar": {
+   "downloads": 0
   },
   "com.codeforge.plugin.html.grammar": {
    "downloads": 11
   },
   "com.codeforge.plugin.javascript.grammar": {
    "downloads": 11
+  },
+  "com.codeforge.plugin.julia.grammar": {
+   "downloads": 0
   },
   "com.codeforge.plugin.lua.grammar": {
    "downloads": 12
@@ -257,6 +275,12 @@
   },
   "com.codeforge.plugin.markdown.grammar": {
    "downloads": 12
+  },
+  "com.codeforge.plugin.nix.grammar": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.ocaml.grammar": {
+   "downloads": 0
   },
   "com.codeforge.plugin.php.grammar": {
    "downloads": 11
@@ -285,11 +309,17 @@
   "com.codeforge.plugin.shellscript.grammar": {
    "downloads": 13
   },
+  "com.codeforge.plugin.solidity.grammar": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.sql.grammar": {
    "downloads": 14
   },
   "com.codeforge.plugin.swift.grammar": {
    "downloads": 11
+  },
+  "com.codeforge.plugin.terraform.grammar": {
+   "downloads": 0
   },
   "com.codeforge.plugin.toml.grammar": {
    "downloads": 13
@@ -309,11 +339,26 @@
   "com.codeforge.plugin.cpp.snippets": {
    "downloads": 11
   },
+  "com.codeforge.plugin.csharp.snippets": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.dart.snippets": {
    "downloads": 18
   },
+  "com.codeforge.plugin.elixir.snippets": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.gleam.snippets": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.go.snippets": {
    "downloads": 10
+  },
+  "com.codeforge.plugin.graphql.snippets": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.haskell.snippets": {
+   "downloads": 0
   },
   "com.codeforge.plugin.java.snippets": {
    "downloads": 15
@@ -321,8 +366,17 @@
   "com.codeforge.plugin.javascript.snippets": {
    "downloads": 10
   },
+  "com.codeforge.plugin.julia.snippets": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.kotlin.snippets": {
    "downloads": 14
+  },
+  "com.codeforge.plugin.nix.snippets": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.ocaml.snippets": {
+   "downloads": 0
   },
   "com.codeforge.plugin.python.snippets": {
    "downloads": 11
@@ -332,6 +386,12 @@
   },
   "com.codeforge.plugin.shellscript.snippets": {
    "downloads": 12
+  },
+  "com.codeforge.plugin.solidity.snippets": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.terraform.snippets": {
+   "downloads": 0
   },
   "com.codeforge.plugin.typescript.snippets": {
    "downloads": 10
@@ -353,6 +413,9 @@
   },
   "com.codeforge.plugin.gopls.lsp": {
    "downloads": 7
+  },
+  "com.codeforge.plugin.graphql-lsp.lsp": {
+   "downloads": 0
   },
   "com.codeforge.plugin.harper.lsp": {
    "downloads": 0
@@ -756,14 +819,35 @@
   "com.codeforge.plugin.adb-wireless.code": {
    "downloads": 1
   },
+  "com.codeforge.plugin.arb-editor.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.archive-viewer.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.auto-rename-tag.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.better-comments.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.blockman.code": {
    "downloads": 0
   },
   "com.codeforge.plugin.bookmarks.code": {
    "downloads": 0
   },
+  "com.codeforge.plugin.code-runner.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.conventional-commits.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.data-viewer.code": {
    "downloads": 13
+  },
+  "com.codeforge.plugin.drawio-editor.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.editorconfig.code": {
    "downloads": 1
@@ -771,8 +855,14 @@
   "com.codeforge.plugin.error-lens.code": {
    "downloads": 1
   },
+  "com.codeforge.plugin.flutter-generators.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.git-blame.code": {
    "downloads": 1
+  },
+  "com.codeforge.plugin.git-graph.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.github-actions.code": {
    "downloads": 1
@@ -789,20 +879,44 @@
   "com.codeforge.plugin.image-gallery.code": {
    "downloads": 0
   },
+  "com.codeforge.plugin.indent-rainbow.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.local-history.code": {
    "downloads": 1
   },
   "com.codeforge.plugin.markdown-preview.code": {
    "downloads": 13
   },
+  "com.codeforge.plugin.media-viewer.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.mermaid-preview.code": {
    "downloads": 1
+  },
+  "com.codeforge.plugin.office-viewer.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.path-intellisense.code": {
    "downloads": 0
   },
+  "com.codeforge.plugin.pdf-viewer.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.plantuml-preview.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.project-manager.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.pubspec-assist.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.python-tests.code": {
    "downloads": 4
+  },
+  "com.codeforge.plugin.rainbow-brackets.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.rest-client.code": {
    "downloads": 3
@@ -819,8 +933,14 @@
   "com.codeforge.plugin.string-editor.code": {
    "downloads": 24
   },
+  "com.codeforge.plugin.svg-tools.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.text-tools.code": {
    "downloads": 20
+  },
+  "com.codeforge.plugin.todo-highlight.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.todo-tree.code": {
    "downloads": 1

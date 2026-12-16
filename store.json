@@ -6765,6 +6765,39 @@
       "updated": "2026-12-13"
     },
     {
+      "id": "com.codeforge.plugin.cspell-de.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Rechtschreibung Deutsch (cspell)",
+        "en": "Rechtschreibung Deutsch (cspell)"
+      },
+      "summary": {
+        "de": "Prüft Rechtschreibung in Code, Kommentaren und Texten mit cspell – Englisch plus Deutsch (Deutschland oder Schweiz, ohne ß). Erkennt camelCase und snake_case, übergeht Build-Ordner; eigene Wörter und Ausnahmen aus cspell.json im Projekt werden übernommen. Meldungen als Datei:Zeile:Spalte im Build-Panel. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Prüft Rechtschreibung in Code, Kommentaren und Texten mit cspell – Englisch plus Deutsch (Deutschland oder Schweiz, ohne ß). Erkennt camelCase und snake_case, übergeht Build-Ordner; eigene Wörter und Ausnahmen aus cspell.json im Projekt werden übernommen. Meldungen als Datei:Zeile:Spalte im Build-Panel. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.cspell-de.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.cspell-de.tool.zip",
+      "sha256": "1009a98090ae92875404dc4bb5e99953fd05dd2b7d8ea3b2d0e6f6c064649d28",
+      "size": 1432,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.css-suite",
       "category": "tool",
       "categories": [
@@ -8434,6 +8467,89 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.auto-rename-tag.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/refactoring"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "markup",
+        "html",
+        "xml",
+        "tag",
+        "rename",
+        "jsx",
+        "layout"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Auto Rename Tag",
+        "en": "Auto Rename Tag"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Auto Rename Tag (formulahendry.auto-rename-tag, MIT): ändert man den Namen eines öffnenden oder schließenden Tags, zieht der Partner automatisch nach – in HTML, XML (Android-Layouts, Manifest), Vue, Svelte, JSX/TSX, PHP, Markdown und Astro. Selbstschließende Tags, void-Elemente (br, img …), Kommentare und CDATA werden übersprungen. Sprachen einstellbar.",
+        "en": "Nach dem Vorbild von Auto Rename Tag (formulahendry.auto-rename-tag, MIT): ändert man den Namen eines öffnenden oder schließenden Tags, zieht der Partner automatisch nach – in HTML, XML (Android-Layouts, Manifest), Vue, Svelte, JSX/TSX, PHP, Markdown und Astro. Selbstschließende Tags, void-Elemente (br, img …), Kommentare und CDATA werden übersprungen. Sprachen einstellbar."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 7,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.auto-rename-tag.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.auto-rename-tag.code.zip",
+      "sha256": "30ebd3c63e699006580ef5723e9c07e2b531d3b570f0f1515bf295c461383390",
+      "size": 10749,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.bookmarks.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/navigation"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "bookmarks",
+        "navigation",
+        "marks",
+        "jump",
+        "lines"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Lesezeichen",
+        "en": "Lesezeichen"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Bookmarks (alefragnani.Bookmarks): Zeilen markieren und zwischen den Markierungen springen – auch über Dateien hinweg. Markierte Zeilen zeigen am Ende ein 🔖, die Seitenleiste „Lesezeichen“ listet alle nach Datei mit Zeilentext. Verschobene Zeilen werden über ihren Inhalt nachgeführt; gespeichert je Projekt außerhalb des Projektordners.",
+        "en": "Nach dem Vorbild von Bookmarks (alefragnani.Bookmarks): Zeilen markieren und zwischen den Markierungen springen – auch über Dateien hinweg. Markierte Zeilen zeigen am Ende ein 🔖, die Seitenleiste „Lesezeichen“ listet alle nach Datei mit Zeilentext. Verschobene Zeilen werden über ihren Inhalt nachgeführt; gespeichert je Projekt außerhalb des Projektordners."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 7,
+      "permissions": [
+        "ui",
+        "editor",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.bookmarks.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.bookmarks.code.zip",
+      "sha256": "059f4f93a3ba6ce63e67481b41b93ce24370b33b6f3f66e7cfe15601e934fce8",
+      "size": 25864,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.data-viewer.code",
       "category": "plugin",
       "categories": [
@@ -8904,6 +9020,47 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.mermaid-preview.code.zip",
       "sha256": "81ebb6b5a235b3f4f59a9c6cad5f03b717912a53f68cc60bec08bf9b056aecf7",
       "size": 24216,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.path-intellisense.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/completion"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "path",
+        "completion",
+        "autocomplete",
+        "files",
+        "imports",
+        "intellisense"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Path Intellisense",
+        "en": "Path Intellisense"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Path Intellisense (christian-kohler.path-intellisense, MIT): ergänzt Datei- und Ordnernamen beim Tippen in Strings – relativ zur Datei (./, ../), ab der Projektwurzel (/) oder ab beidem (src/main/assets/…). Ordner zuerst, mit Größe; Hover über einem vorhandenen Pfad zeigt Typ und Größe. Versteckte Dateien und abgeschnittene Endungen (z. B. js,ts für Imports) einstellbar.",
+        "en": "Nach dem Vorbild von Path Intellisense (christian-kohler.path-intellisense, MIT): ergänzt Datei- und Ordnernamen beim Tippen in Strings – relativ zur Datei (./, ../), ab der Projektwurzel (/) oder ab beidem (src/main/assets/…). Ordner zuerst, mit Größe; Hover über einem vorhandenen Pfad zeigt Typ und Größe. Versteckte Dateien und abgeschnittene Endungen (z. B. js,ts für Imports) einstellbar."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "editor",
+        "files.read"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.path-intellisense.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.path-intellisense.code.zip",
+      "sha256": "77906e48503084f8a3ae5eeba8af7ab4a60b441adc4a0b28bf77a953243f514c",
+      "size": 12559,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -9561,6 +9718,13 @@
       }
     },
     {
+      "id": "editors/completion",
+      "title": {
+        "de": "Completion",
+        "en": "Completion"
+      }
+    },
+    {
       "id": "editors/diagnostics",
       "title": {
         "de": "Diagnostics",
@@ -9572,6 +9736,13 @@
       "title": {
         "de": "Formatting",
         "en": "Formatting"
+      }
+    },
+    {
+      "id": "editors/refactoring",
+      "title": {
+        "de": "Refactoring",
+        "en": "Refactoring"
       }
     },
     {

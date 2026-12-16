@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16T01:22:58Z",
+ "updated": "2026-12-16T02:24:14Z",
  "totals": {
   "downloads": 2486,
   "ratings": 0
@@ -600,6 +600,9 @@
   "com.codeforge.plugin.web-pack.bundle": {
    "downloads": 2
   },
+  "com.codeforge.plugin.actionlint.tool": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.agp9-migrate.tool": {
    "downloads": 17
   },
@@ -665,6 +668,9 @@
   },
   "com.codeforge.plugin.kotlin-suite": {
    "downloads": 8
+  },
+  "com.codeforge.plugin.ktlint.tool": {
+   "downloads": 0
   },
   "com.codeforge.plugin.license.tool": {
    "downloads": 10
@@ -738,6 +744,9 @@
   "com.codeforge.plugin.yaml-suite": {
    "downloads": 0
   },
+  "com.codeforge.plugin.yamllint.tool": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.zig-suite": {
    "downloads": 0
   },
@@ -746,6 +755,9 @@
   },
   "com.codeforge.plugin.data-viewer.code": {
    "downloads": 13
+  },
+  "com.codeforge.plugin.editorconfig.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.error-lens.code": {
    "downloads": 0
@@ -764,6 +776,9 @@
   },
   "com.codeforge.plugin.ide-showcase.code": {
    "downloads": 25
+  },
+  "com.codeforge.plugin.local-history.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.markdown-preview.code": {
    "downloads": 13

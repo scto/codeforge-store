@@ -9450,6 +9450,49 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.coverage-gutters.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/testing"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "coverage",
+        "kover",
+        "jacoco",
+        "lcov",
+        "tests",
+        "gutter"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Coverage Gutters",
+        "en": "Coverage Gutters"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Coverage Gutters (ryanluker.vscode-coverage-gutters): färbt nach einem Testlauf jede Zeile nach ihrer Testabdeckung – grün getestet, gelb teilweise (nicht alle Zweige), rot nicht getestet. Liest Kover- und JaCoCo-Berichte (XML unter build/reports, z. B. koverXmlReport, jacocoTestReport) sowie LCOV (lcov.info von flutter test --coverage, Jest, cargo-llvm-cov). An der Cursorzeile steht die Abdeckung der Datei in Prozent. Lädt nach jedem Build neu; ein-/ausblenden per Befehl. Benötigt CodeForge ab 3.15.0 (Plugin-API 8).",
+        "en": "Nach dem Vorbild von Coverage Gutters (ryanluker.vscode-coverage-gutters): färbt nach einem Testlauf jede Zeile nach ihrer Testabdeckung – grün getestet, gelb teilweise (nicht alle Zweige), rot nicht getestet. Liest Kover- und JaCoCo-Berichte (XML unter build/reports, z. B. koverXmlReport, jacocoTestReport) sowie LCOV (lcov.info von flutter test --coverage, Jest, cargo-llvm-cov). An der Cursorzeile steht die Abdeckung der Datei in Prozent. Lädt nach jedem Build neu; ein-/ausblenden per Befehl. Benötigt CodeForge ab 3.15.0 (Plugin-API 8)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor",
+        "files.read",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.coverage-gutters.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.coverage-gutters.code.zip",
+      "sha256": "309ac9e2fe587dbcf1999f236039b4f545754bbe076b1577ff14f5902aee6224",
+      "size": 16402,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.data-viewer.code",
       "category": "plugin",
       "categories": [
@@ -9703,6 +9746,49 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-blame.code.zip",
       "sha256": "fb6d5b0a714d70bb5adc9fc17320d0273d2db63323a369c58eae2e4040f271a7",
       "size": 14181,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.git-file-history.code",
+      "category": "plugin",
+      "categories": [
+        "git",
+        "git/history"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "git",
+        "history",
+        "log",
+        "diff",
+        "restore",
+        "gitlens"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Dateiverlauf",
+        "en": "Dateiverlauf"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Git History und dem Dateiverlauf von GitLens: Seitenleiste mit allen Commits der aktiven Datei – auch über Umbenennungen hinweg (git log --follow) – mit Autor, Zeit und Nachricht. Antippen zeigt die Änderungen des Commits als farbigen Diff, ein Knopf vergleicht die Version mit dem aktuellen Stand, ein weiterer setzt die Datei nach Rückfrage auf diese Version zurück. Wechselt automatisch mit der aktiven Datei.",
+        "en": "Nach dem Vorbild von Git History und dem Dateiverlauf von GitLens: Seitenleiste mit allen Commits der aktiven Datei – auch über Umbenennungen hinweg (git log --follow) – mit Autor, Zeit und Nachricht. Antippen zeigt die Änderungen des Commits als farbigen Diff, ein Knopf vergleicht die Version mit dem aktuellen Stand, ein weiterer setzt die Datei nach Rückfrage auf diese Version zurück. Wechselt automatisch mit der aktiven Datei."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "shell",
+        "editor",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-file-history.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-file-history.code.zip",
+      "sha256": "a2977dccbd992e04c70d7142cc5fc14809151059b7ddf455b187e177ed326215",
+      "size": 29113,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -10017,6 +10103,96 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.json-to-code.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/generators"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "kotlin",
+        "json",
+        "dart",
+        "typescript",
+        "data-class",
+        "serialization",
+        "moshi",
+        "gson",
+        "quicktype"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "JSON → Code",
+        "en": "JSON → Code"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von „Paste JSON as Code“ (quicktype): macht aus JSON fertige Datenklassen – Kotlin mit kotlinx.serialization, Moshi, Gson oder ohne Bibliothek, Dart mit fromJson/toJson oder json_serializable, TypeScript-Interfaces. Verschachtelte Objekte werden eigene Klassen, Listen-Elemente zusammengeführt, fehlende oder null-Felder nullbar, Schlüssel wie first_name zu firstName mit @SerialName/@Json/@SerializedName/@JsonKey. Als Bildschirm mit Vorschau (Einfügen an der Cursorposition oder Kopieren) und als Aktion für markiertes JSON im Editor.",
+        "en": "Nach dem Vorbild von „Paste JSON as Code“ (quicktype): macht aus JSON fertige Datenklassen – Kotlin mit kotlinx.serialization, Moshi, Gson oder ohne Bibliothek, Dart mit fromJson/toJson oder json_serializable, TypeScript-Interfaces. Verschachtelte Objekte werden eigene Klassen, Listen-Elemente zusammengeführt, fehlende oder null-Felder nullbar, Schlüssel wie first_name zu firstName mit @SerialName/@Json/@SerializedName/@JsonKey. Als Bildschirm mit Vorschau (Einfügen an der Cursorposition oder Kopieren) und als Aktion für markiertes JSON im Editor."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.json-to-code.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.json-to-code.code.zip",
+      "sha256": "8f3e5911905f7ca8349352572bf9d9e961134acea6e7d4fdf9b829e0546eddfd",
+      "size": 37163,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.lint-reports.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/quality"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "lint",
+        "detekt",
+        "ktlint",
+        "sarif",
+        "checkstyle",
+        "problems",
+        "code-quality"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Lint-Berichte",
+        "en": "Lint-Berichte"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild des SARIF Viewer: liest die Berichte von Android Lint (lint-results*.xml), Detekt und ktlint (Checkstyle-XML) sowie SARIF-Dateien aus build/reports aller Module. Funde erscheinen als Hinweis an der betroffenen Zeile (Fehler rot, Warnung gelb) und gesammelt in der Seitenleiste „Berichte“ – nach Werkzeug filterbar, nach Datei gruppiert, Antippen springt an die Stelle. Lädt nach jedem Build automatisch neu.",
+        "en": "Nach dem Vorbild des SARIF Viewer: liest die Berichte von Android Lint (lint-results*.xml), Detekt und ktlint (Checkstyle-XML) sowie SARIF-Dateien aus build/reports aller Module. Funde erscheinen als Hinweis an der betroffenen Zeile (Fehler rot, Warnung gelb) und gesammelt in der Seitenleiste „Berichte“ – nach Werkzeug filterbar, nach Datei gruppiert, Antippen springt an die Stelle. Lädt nach jedem Build automatisch neu."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 7,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lint-reports.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.lint-reports.code.zip",
+      "sha256": "3f5c0e80305bf833ab7dbb524bc299c8641add1ff5bf86f4ec4f749b4409f70f",
+      "size": 30238,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.local-history.code",
       "category": "plugin",
       "categories": [
@@ -10058,6 +10234,46 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.local-history.code.zip",
       "sha256": "5c332ffdcd53f060481daa8d446305cdb129a9e9a753ceafe73d04d932dbcffb",
       "size": 48429,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.log-helper.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/productivity"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "log",
+        "debug",
+        "println",
+        "timber",
+        "console.log",
+        "debugprint"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Log-Helfer",
+        "en": "Log-Helfer"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Turbo Console Log: fügt für die Variable am Cursor oder die Auswahl eine Log-Zeile mit Datei, Zeile und Wert unter der aktuellen Zeile ein – Kotlin und Java mit println, Log.d oder Timber (Import wird ergänzt), Dart debugPrint, JavaScript/TypeScript console.log, Python print, Rust println!, Go fmt.Println und Swift print. Jede Zeile trägt eine Kennung (Standard CFLOG); damit lassen sich alle eingefügten Zeilen einer Datei auf einmal entfernen oder auskommentieren.",
+        "en": "Nach dem Vorbild von Turbo Console Log: fügt für die Variable am Cursor oder die Auswahl eine Log-Zeile mit Datei, Zeile und Wert unter der aktuellen Zeile ein – Kotlin und Java mit println, Log.d oder Timber (Import wird ergänzt), Dart debugPrint, JavaScript/TypeScript console.log, Python print, Rust println!, Go fmt.Println und Swift print. Jede Zeile trägt eine Kennung (Standard CFLOG); damit lassen sich alle eingefügten Zeilen einer Datei auf einmal entfernen oder auskommentieren."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.log-helper.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.log-helper.code.zip",
+      "sha256": "30e16c264eb740e389618e2ad521a2caf908f84bf196b755bf583141d5add6ea",
+      "size": 12457,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -10890,6 +11106,49 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.version-lens.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/dependencies"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "dependencies",
+        "versions",
+        "gradle",
+        "version-catalog",
+        "pubspec",
+        "cargo",
+        "npm",
+        "updates"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Version Lens",
+        "en": "Version Lens"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Version Lens (pflannery.vscode-versionlens): zeigt an jeder Abhängigkeit, ob es eine neuere Version gibt – in Gradle-Versionskatalogen (libs.versions.toml, auch version.ref und Plugins), build.gradle(.kts), pubspec.yaml, Cargo.toml und package.json. Quellen: Google Maven, Maven Central, Gradle-Plugin-Portal, pub.dev, crates.io und npm; Vorabversionen nur, wenn schon eine benutzt wird. Aktualisieren per Schnellkorrektur für die Cursorzeile oder für die ganze Datei. Ergebnisse werden 6 Stunden zwischengespeichert.",
+        "en": "Nach dem Vorbild von Version Lens (pflannery.vscode-versionlens): zeigt an jeder Abhängigkeit, ob es eine neuere Version gibt – in Gradle-Versionskatalogen (libs.versions.toml, auch version.ref und Plugins), build.gradle(.kts), pubspec.yaml, Cargo.toml und package.json. Quellen: Google Maven, Maven Central, Gradle-Plugin-Portal, pub.dev, crates.io und npm; Vorabversionen nur, wenn schon eine benutzt wird. Aktualisieren per Schnellkorrektur für die Cursorzeile oder für die ganze Datei. Ergebnisse werden 6 Stunden zwischengespeichert."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 7,
+      "permissions": [
+        "editor",
+        "network"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.version-lens.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.version-lens.code.zip",
+      "sha256": "4cf2a69fe845f88dc61b8eee134feb7524b5c1f4649508ce91634fc7157d02dc",
+      "size": 22407,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.web-preview.code",
       "category": "plugin",
       "categories": [
@@ -11234,6 +11493,13 @@
       }
     },
     {
+      "id": "editors/productivity",
+      "title": {
+        "de": "Productivity",
+        "en": "Productivity"
+      }
+    },
+    {
       "id": "editors/refactoring",
       "title": {
         "de": "Refactoring",
@@ -11315,6 +11581,13 @@
       "title": {
         "de": "Web",
         "en": "Web"
+      }
+    },
+    {
+      "id": "tools/quality",
+      "title": {
+        "de": "Quality",
+        "en": "Quality"
       }
     },
     {

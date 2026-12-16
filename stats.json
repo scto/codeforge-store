@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16T05:08:58Z",
+ "updated": "2026-12-16T06:06:23Z",
  "totals": {
   "downloads": 2500,
   "ratings": 0
@@ -785,6 +785,9 @@
   },
   "com.codeforge.plugin.ide-showcase.code": {
    "downloads": 25
+  },
+  "com.codeforge.plugin.image-gallery.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.local-history.code": {
    "downloads": 1

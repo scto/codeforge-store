@@ -2460,6 +2460,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.csharp.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "csharp",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "C# (Grammatik)",
+        "en": "C# (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für C# (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für C# (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.csharp.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.csharp.grammar.zip",
+      "sha256": "4eeb53fc27327c073d48f616a9c4433a3238e7a2046480613a7ce35695bb4a13",
+      "size": 1743,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.css.grammar",
       "category": "grammar",
       "categories": [
@@ -2553,6 +2584,68 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.elixir.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "elixir",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Elixir (Grammatik)",
+        "en": "Elixir (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Elixir (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Elixir (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.elixir.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.elixir.grammar.zip",
+      "sha256": "fb99b6e3f7b5342c564889e77dca0db077c41750fc145358b3adfe582f6bdd71",
+      "size": 1533,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.gleam.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "gleam",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Gleam (Grammatik)",
+        "en": "Gleam (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Gleam (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Gleam (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gleam.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gleam.grammar.zip",
+      "sha256": "ea46f2d6b373bc55894361f198dad6b67031e6da204e2b6e7d23040bc2dd7fd3",
+      "size": 1309,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.go.grammar",
       "category": "grammar",
       "categories": [
@@ -2584,6 +2677,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.graphql.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "graphql",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "GraphQL (Grammatik)",
+        "en": "GraphQL (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für GraphQL (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für GraphQL (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.graphql.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.graphql.grammar.zip",
+      "sha256": "6d2707c5786a2527196f4d513d7e4a750203d8954ef1ef2595881214a9cd6dda",
+      "size": 1321,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.groovy.grammar",
       "category": "grammar",
       "categories": [
@@ -2613,6 +2737,37 @@
       "size": 1580,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.haskell.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "haskell",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Haskell (Grammatik)",
+        "en": "Haskell (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Haskell (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Haskell (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.haskell.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.haskell.grammar.zip",
+      "sha256": "9a940cb3835583a211ea78f880bc61bab7bbc06ed803892b898c63c3faed1617",
+      "size": 1451,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.html.grammar",
@@ -2675,6 +2830,37 @@
       "size": 1470,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.julia.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "julia",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Julia (Grammatik)",
+        "en": "Julia (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Julia (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Julia (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.julia.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.julia.grammar.zip",
+      "sha256": "d0b0b70fc23bb0fc200a47536712d0c88bd101de83a14fe0150d3baa8dde8fc2",
+      "size": 1509,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.lua.grammar",
@@ -2768,6 +2954,68 @@
       "size": 1118,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.nix.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "nix",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Nix (Grammatik)",
+        "en": "Nix (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Nix (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Nix (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.nix.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.nix.grammar.zip",
+      "sha256": "07b38b52f6d7176f71a8cf02dce9e22079d77122e231188da6aa1f52a89791c8",
+      "size": 1403,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.ocaml.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "ocaml",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "OCaml (Grammatik)",
+        "en": "OCaml (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für OCaml (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für OCaml (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ocaml.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ocaml.grammar.zip",
+      "sha256": "a8a9cdca4cf01967a8dc7a795dd33bebbcaaec3f1651311afd5c91ad001b71ca",
+      "size": 1460,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.php.grammar",
@@ -3049,6 +3297,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.solidity.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "solidity",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Solidity (Grammatik)",
+        "en": "Solidity (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Solidity (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Solidity (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.solidity.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.solidity.grammar.zip",
+      "sha256": "dede72563d472849bfa474ed74b06b6d0a4be51bc38c685cfa5c95e45c0e6bc3",
+      "size": 1550,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.sql.grammar",
       "category": "grammar",
       "categories": [
@@ -3109,6 +3388,37 @@
       "size": 1525,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.terraform.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "terraform",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Terraform / HCL (Grammatik)",
+        "en": "Terraform / HCL (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für Terraform / HCL (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für Terraform / HCL (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.terraform.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.terraform.grammar.zip",
+      "sha256": "1d8732276ffeac77a8d5f2796367924a29eeb26487da3dfa1be877505031f4bd",
+      "size": 1464,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.toml.grammar",
@@ -3297,6 +3607,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.csharp.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "csharp",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "C# (Snippets)",
+        "en": "C# (Snippets)"
+      },
+      "summary": {
+        "de": "8 Code-Snippets für C#.",
+        "en": "8 Code-Snippets für C#."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.csharp.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.csharp.snippets.zip",
+      "sha256": "3d2a2ae68fb836d85ca7c730506c1055eddf1df9ab848b4279d492b00c14a0c7",
+      "size": 1069,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.dart.snippets",
       "category": "snippets",
       "categories": [
@@ -3328,6 +3669,68 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.elixir.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "elixir",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Elixir (Snippets)",
+        "en": "Elixir (Snippets)"
+      },
+      "summary": {
+        "de": "7 Code-Snippets für Elixir.",
+        "en": "7 Code-Snippets für Elixir."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.elixir.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.elixir.snippets.zip",
+      "sha256": "17c313c569b45b31b49f00ca2a95209b2caadef733c92e6633299686000a5381",
+      "size": 1117,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.gleam.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "gleam",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Gleam (Snippets)",
+        "en": "Gleam (Snippets)"
+      },
+      "summary": {
+        "de": "5 Code-Snippets für Gleam.",
+        "en": "5 Code-Snippets für Gleam."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gleam.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gleam.snippets.zip",
+      "sha256": "314b365395b86639ff21886d1ef133a048c882c587c102332b055448ea97acbd",
+      "size": 1021,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.go.snippets",
       "category": "snippets",
       "categories": [
@@ -3357,6 +3760,68 @@
       "size": 1151,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.graphql.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "graphql",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "GraphQL (Snippets)",
+        "en": "GraphQL (Snippets)"
+      },
+      "summary": {
+        "de": "6 Code-Snippets für GraphQL.",
+        "en": "6 Code-Snippets für GraphQL."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.graphql.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.graphql.snippets.zip",
+      "sha256": "3f8df5be714604f10aa4169836b16484066151ec067ca72841e0953688fcee60",
+      "size": 1016,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.haskell.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "haskell",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Haskell (Snippets)",
+        "en": "Haskell (Snippets)"
+      },
+      "summary": {
+        "de": "6 Code-Snippets für Haskell.",
+        "en": "6 Code-Snippets für Haskell."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.haskell.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.haskell.snippets.zip",
+      "sha256": "ee1eae8b1a8fcb2c3ad5c03a9f812b0578c402c9c621a90ffe213907f5953b22",
+      "size": 1056,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.java.snippets",
@@ -3421,6 +3886,37 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.julia.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "julia",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Julia (Snippets)",
+        "en": "Julia (Snippets)"
+      },
+      "summary": {
+        "de": "5 Code-Snippets für Julia.",
+        "en": "5 Code-Snippets für Julia."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.julia.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.julia.snippets.zip",
+      "sha256": "d465da57929affca17fe8f5f2316facb45127df1de7e4bbd437c243df55b4758",
+      "size": 943,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.kotlin.snippets",
       "category": "snippets",
       "categories": [
@@ -3450,6 +3946,68 @@
       "size": 1419,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.nix.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "nix",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Nix (Snippets)",
+        "en": "Nix (Snippets)"
+      },
+      "summary": {
+        "de": "5 Code-Snippets für Nix.",
+        "en": "5 Code-Snippets für Nix."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.nix.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.nix.snippets.zip",
+      "sha256": "3230e13c51cf6e35cc6e13b715bfa008401be56794eec349cae0e26aa3e973f5",
+      "size": 1096,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.ocaml.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "ocaml",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "OCaml (Snippets)",
+        "en": "OCaml (Snippets)"
+      },
+      "summary": {
+        "de": "5 Code-Snippets für OCaml.",
+        "en": "5 Code-Snippets für OCaml."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ocaml.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ocaml.snippets.zip",
+      "sha256": "e2526714965f4dde070fc1315fa761d0eca5c353b68edd80059f6698ba6dde2f",
+      "size": 970,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.python.snippets",
@@ -3543,6 +4101,68 @@
       "size": 1139,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.solidity.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "solidity",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Solidity (Snippets)",
+        "en": "Solidity (Snippets)"
+      },
+      "summary": {
+        "de": "6 Code-Snippets für Solidity.",
+        "en": "6 Code-Snippets für Solidity."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.solidity.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.solidity.snippets.zip",
+      "sha256": "0403b0feb6039dabea42119d9564cbc94d83bead1fefd076ad3771a812bf637c",
+      "size": 1140,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.terraform.snippets",
+      "category": "snippets",
+      "categories": [
+        "snippets"
+      ],
+      "tags": [
+        "terraform",
+        "snippets"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Terraform (Snippets)",
+        "en": "Terraform (Snippets)"
+      },
+      "summary": {
+        "de": "6 Code-Snippets für Terraform.",
+        "en": "6 Code-Snippets für Terraform."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.terraform.snippets-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.terraform.snippets.zip",
+      "sha256": "90d9e947e5fa9411f48a7c17daf4407d744de092a56b909aae54033d0e4fbc5a",
+      "size": 1041,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.typescript.snippets",
@@ -3762,6 +4382,37 @@
       "size": 645,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.graphql-lsp.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "graphql",
+        "lsp"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "GraphQL Language Server (Language Server)",
+        "en": "GraphQL Language Server (Language Server)"
+      },
+      "summary": {
+        "de": "Bindet GraphQL Language Server ein. Fehlende Programme installiert die App nach Bestätigung (sonst: npm install -g graphql-language-service-cli graphql).",
+        "en": "Bindet GraphQL Language Server ein. Fehlende Programme installiert die App nach Bestätigung (sonst: npm install -g graphql-language-service-cli graphql)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.graphql-lsp.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.graphql-lsp.lsp.zip",
+      "sha256": "8c4cd3110a5da466f6001db38bd3397b04428450cb4e26707b67095a195d4172",
+      "size": 736,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.harper.lsp",
@@ -6027,17 +6678,17 @@
         "de": "Alle Language Server von CodeForge als Bundle. Die Programme selbst müssen installiert werden.",
         "en": "Alle Language Server von CodeForge als Bundle. Die Programme selbst müssen installiert werden."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-lsp-servers.bundle-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-lsp-servers.bundle-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.all-lsp-servers.bundle.zip",
-      "sha256": "f6c829ba28f83a9a54b4132c87b34da16e8fe8ea2128dba8aaff247ec97cf854",
-      "size": 714,
+      "sha256": "0af56f04d8fa20c4f4f59c617533d55f42d6d81fd7ae9268fbabf58d9b5553b9",
+      "size": 741,
       "published": "2026-11-20",
-      "updated": "2026-12-13"
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.all-snippets.bundle",
@@ -8446,10 +9097,10 @@
         "en": "ADB über WLAN"
       },
       "summary": {
-        "de": "Nach dem Vorbild von Android ADB over WLAN (HanWang.android-adb-wlan, MIT): koppelt ADB über „Kabelloses Debugging“ (Android 11+) – auch mit dem eigenen Handy über 127.0.0.1 – verbindet, zeigt Geräte, installiert die gebaute APK, startet die App und öffnet Logcat im Terminal. Ports aus der mDNS-Suche werden übernommen.",
-        "en": "Nach dem Vorbild von Android ADB over WLAN (HanWang.android-adb-wlan, MIT): koppelt ADB über „Kabelloses Debugging“ (Android 11+) – auch mit dem eigenen Handy über 127.0.0.1 – verbindet, zeigt Geräte, installiert die gebaute APK, startet die App und öffnet Logcat im Terminal. Ports aus der mDNS-Suche werden übernommen."
+        "de": "Nach dem Vorbild von Android ADB over WLAN (HanWang.android-adb-wlan, MIT): koppelt ADB über „Kabelloses Debugging“ (Android 11+) – auch mit dem eigenen Handy über 127.0.0.1 – verbindet, zeigt Geräte, installiert die gebaute APK, startet die App und öffnet Logcat im Terminal. Ports aus der mDNS-Suche werden übernommen. Neu: gespeicherte Logcat-Filter (App per PID, Tag, Mindeststufe, Suchtext/RegEx) mit Start im Terminal.",
+        "en": "Nach dem Vorbild von Android ADB over WLAN (HanWang.android-adb-wlan, MIT): koppelt ADB über „Kabelloses Debugging“ (Android 11+) – auch mit dem eigenen Handy über 127.0.0.1 – verbindet, zeigt Geräte, installiert die gebaute APK, startet die App und öffnet Logcat im Terminal. Ports aus der mDNS-Suche werden übernommen. Neu: gespeicherte Logcat-Filter (App per PID, Tag, Mindeststufe, Suchtext/RegEx) mit Start im Terminal."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -8459,10 +9110,99 @@
         "files.read"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.adb-wireless.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.adb-wireless.code-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.adb-wireless.code.zip",
-      "sha256": "4ae6830ffd150233f3357d5876d49080958a61752950300b01f6787251b7297e",
-      "size": 46787,
+      "sha256": "4e027268f440fb4579c8e083a72598440a2ed6668fc069ec4a97bf5d47114b7f",
+      "size": 57356,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.arb-editor.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/i18n"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "dart",
+        "flutter",
+        "arb",
+        "l10n",
+        "i18n",
+        "translation",
+        "intl"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "ARB-Editor (Flutter-Übersetzungen)",
+        "en": "ARB-Editor (Flutter-Übersetzungen)"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Flutter Intl / ARB Editor: alle .arb-Dateien des Projekts (arb-dir aus l10n.yaml, sonst lib/l10n) als Tabelle Schlüssel × Sprache – fehlende und leere Übersetzungen markiert, Platzhalter-Prüfung ({name} in allen Sprachen), Zellen bearbeiten, Schlüssel hinzufügen und umbenennen, Speichern mit erhaltener Reihenfolge und @-Metadaten.",
+        "en": "Nach dem Vorbild von Flutter Intl / ARB Editor: alle .arb-Dateien des Projekts (arb-dir aus l10n.yaml, sonst lib/l10n) als Tabelle Schlüssel × Sprache – fehlende und leere Übersetzungen markiert, Platzhalter-Prüfung ({name} in allen Sprachen), Zellen bearbeiten, Schlüssel hinzufügen und umbenennen, Speichern mit erhaltener Reihenfolge und @-Metadaten."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "files.read",
+        "files.write",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.arb-editor.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.arb-editor.code.zip",
+      "sha256": "c34b5084a2fb0e1132f9095814514fe100e54d8cae3e3fdf302328b6030403a5",
+      "size": 38146,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.archive-viewer.code",
+      "category": "plugin",
+      "categories": [
+        "viewers",
+        "viewers/archives"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "zip",
+        "jar",
+        "apk",
+        "aar",
+        "tar",
+        "archive",
+        "extract"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Archiv-Browser",
+        "en": "Archiv-Browser"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von ZipFS und VSCode Archive: ZIP, JAR, APK, AAR, AAB, VSIX, WAR, TAR, TAR.GZ/TGZ und GZ durchsuchen – Einträge mit Größe und Datum, Suche, Textdateien direkt ansehen, einzelne Einträge oder alles entpacken (neben das Archiv).",
+        "en": "Nach dem Vorbild von ZipFS und VSCode Archive: ZIP, JAR, APK, AAR, AAB, VSIX, WAR, TAR, TAR.GZ/TGZ und GZ durchsuchen – Einträge mit Größe und Datum, Suche, Textdateien direkt ansehen, einzelne Einträge oder alles entpacken (neben das Archiv)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read",
+        "files.write",
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.archive-viewer.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.archive-viewer.code.zip",
+      "sha256": "55f6990d0ed5b526bc7c2ac4faea7027508d64bae838e4ecb04b72576bc2556a",
+      "size": 32800,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -8504,6 +9244,84 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.auto-rename-tag.code.zip",
       "sha256": "30ebd3c63e699006580ef5723e9c07e2b531d3b570f0f1515bf295c461383390",
       "size": 10749,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.better-comments.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/appearance"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "comments",
+        "highlight",
+        "todo",
+        "annotations",
+        "colors"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Better Comments",
+        "en": "Better Comments"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Better Comments (aaron-bond.better-comments, MIT): Kommentare werden nach ihrem Kennzeichen farbig hinterlegt – `!` Warnung (rot), `?` Frage (blau), `//` auskommentierter Code (grau), `TODO` (orange) und `*` Hervorhebung (grün). Funktioniert in Zeilen- und Blockkommentaren (auch Javadoc/KDoc) für C-artige Sprachen, Kotlin, Python, Shell, YAML, SQL, Lua, Haskell, XML/HTML und mehr. Kennzeichen, Farben und Deckkraft einstellbar. Benötigt CodeForge ab 3.15.0 (Plugin-API 8); gefärbt wird der Hintergrund, die Schriftfarbe bleibt die des Themes.",
+        "en": "Nach dem Vorbild von Better Comments (aaron-bond.better-comments, MIT): Kommentare werden nach ihrem Kennzeichen farbig hinterlegt – `!` Warnung (rot), `?` Frage (blau), `//` auskommentierter Code (grau), `TODO` (orange) und `*` Hervorhebung (grün). Funktioniert in Zeilen- und Blockkommentaren (auch Javadoc/KDoc) für C-artige Sprachen, Kotlin, Python, Shell, YAML, SQL, Lua, Haskell, XML/HTML und mehr. Kennzeichen, Farben und Deckkraft einstellbar. Benötigt CodeForge ab 3.15.0 (Plugin-API 8); gefärbt wird der Hintergrund, die Schriftfarbe bleibt die des Themes."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.better-comments.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.better-comments.code.zip",
+      "sha256": "8d00eeae01119777fc7790ff6b8f3013882fa2674afdb30d98ede5c1ca7aada1",
+      "size": 14245,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.blockman.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/appearance"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "blocks",
+        "scope",
+        "nesting",
+        "highlight",
+        "colors"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Blockman",
+        "en": "Blockman"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Blockman (leodevbro.blockman, MIT): mehrzeilige Code-Blöcke werden als zart hinterlegte Kästen ab der Einrückung der öffnenden Zeile dargestellt. Verschachtelte Blöcke überlagern sich und werden zur Tiefe hin kräftiger, der Block um den Cursor samt Eltern ist hervorgehoben. Standardmäßig geschweifte Klammern, wahlweise auch runde und eckige; Klammern in Zeichenketten und Kommentaren zählen nicht. Bei sehr großen Dateien werden die Blöcke nahe am Cursor bevorzugt. Rahmen je Kasten sind in dieser Version nicht möglich. Benötigt CodeForge ab 3.15.0 (Plugin-API 8).",
+        "en": "Nach dem Vorbild von Blockman (leodevbro.blockman, MIT): mehrzeilige Code-Blöcke werden als zart hinterlegte Kästen ab der Einrückung der öffnenden Zeile dargestellt. Verschachtelte Blöcke überlagern sich und werden zur Tiefe hin kräftiger, der Block um den Cursor samt Eltern ist hervorgehoben. Standardmäßig geschweifte Klammern, wahlweise auch runde und eckige; Klammern in Zeichenketten und Kommentaren zählen nicht. Bei sehr großen Dateien werden die Blöcke nahe am Cursor bevorzugt. Rahmen je Kasten sind in dieser Version nicht möglich. Benötigt CodeForge ab 3.15.0 (Plugin-API 8)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.blockman.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.blockman.code.zip",
+      "sha256": "0568daff71614cbebe4d81a7c324df644a7da5a8b71b1f394c9e37eba556be91",
+      "size": 15028,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -8550,6 +9368,88 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.code-runner.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/run"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "run",
+        "runner",
+        "execute",
+        "script",
+        "terminal"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Code Runner",
+        "en": "Code Runner"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Code Runner (formulahendry.code-runner): führt die aktive Datei mit einem Tipp im Terminal aus – Python, JavaScript, TypeScript, Kotlin-Skript, Kotlin, Java, C, C++, Go, Rust, Dart, Bash, Lua, PHP, Ruby, Perl, R, Swift und mehr. Vorher wird gespeichert; Befehle je Endung lassen sich in den Einstellungen überschreiben (Platzhalter $file, $dir, $name, $nameNoExt).",
+        "en": "Nach dem Vorbild von Code Runner (formulahendry.code-runner): führt die aktive Datei mit einem Tipp im Terminal aus – Python, JavaScript, TypeScript, Kotlin-Skript, Kotlin, Java, C, C++, Go, Rust, Dart, Bash, Lua, PHP, Ruby, Perl, R, Swift und mehr. Vorher wird gespeichert; Befehle je Endung lassen sich in den Einstellungen überschreiben (Platzhalter $file, $dir, $name, $nameNoExt)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "editor",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.code-runner.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.code-runner.code.zip",
+      "sha256": "8cf6b4adfe2b8aca906302470ad19d078eac6d3c076332279f258f62c3be5b5b",
+      "size": 7776,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.conventional-commits.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/vcs"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "git",
+        "commit",
+        "conventional-commits",
+        "changelog",
+        "semver"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Conventional Commits",
+        "en": "Conventional Commits"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Conventional Commits (vivaxy.vscode-conventional-commits): Commit-Nachrichten per Formular – Typ (feat, fix, docs, refactor …), Bereich, Breaking Change, Zusammenfassung, Text und Fußzeilen (Closes #12). Vorschau mit Längenprüfung, Commit direkt (wahlweise mit allen Änderungen) oder Nachricht kopieren.",
+        "en": "Nach dem Vorbild von Conventional Commits (vivaxy.vscode-conventional-commits): Commit-Nachrichten per Formular – Typ (feat, fix, docs, refactor …), Bereich, Breaking Change, Zusammenfassung, Text und Fußzeilen (Closes #12). Vorschau mit Längenprüfung, Commit direkt (wahlweise mit allen Änderungen) oder Nachricht kopieren."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "shell",
+        "commands",
+        "files.read"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.conventional-commits.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.conventional-commits.code.zip",
+      "sha256": "83633bec346a7d8cbdcf79e665eba4b5683ee0cf56108ae2fd5f220d73cececd",
+      "size": 29672,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.data-viewer.code",
       "category": "plugin",
       "categories": [
@@ -8588,6 +9488,50 @@
       "size": 27058,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.drawio-editor.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/diagrams"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "drawio",
+        "diagrams.net",
+        "diagram",
+        "flowchart",
+        "uml",
+        "architecture"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "draw.io-Editor",
+        "en": "draw.io-Editor"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio- und .dio-Dateien im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken, Seiten, Ebenen und Export wie in draw.io. Speichern schreibt das Diagramm-XML zurück in die Datei, auf Wunsch automatisch. Neue Diagramme per Befehl, Öffnen aus dem Dateibaum. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.",
+        "en": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio- und .dio-Dateien im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken, Seiten, Ebenen und Export wie in draw.io. Speichern schreibt das Diagramm-XML zurück in die Datei, auf Wunsch automatisch. Neue Diagramme per Befehl, Öffnen aus dem Dateibaum. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "network",
+        "files.read",
+        "files.write",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.drawio-editor.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.drawio-editor.code.zip",
+      "sha256": "5fc47d014d063fd8993abb86bce4d6b19fda82f20292b9d4340e559fc63d259d",
+      "size": 20163,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.editorconfig.code",
@@ -8677,6 +9621,51 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.flutter-generators.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/generators"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "dart",
+        "flutter",
+        "bloc",
+        "cubit",
+        "riverpod",
+        "generator",
+        "scaffold"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Flutter-Generatoren (Bloc, Cubit, Riverpod)",
+        "en": "Flutter-Generatoren (Bloc, Cubit, Riverpod)"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von bloc (FelixAngelov.bloc) und Flutter Riverpod Snippets: erzeugt Dateien für Bloc (bloc/event/state, wahlweise mit Equatable oder sealed classes), Cubit (cubit/state), Riverpod (Notifier, AsyncNotifier, Provider, mit oder ohne riverpod_generator) und ein Feature-Gerüst (data/domain/presentation). Name und Zielordner im Formular, Vorschau vor dem Schreiben, vorhandene Dateien werden nie überschrieben.",
+        "en": "Nach dem Vorbild von bloc (FelixAngelov.bloc) und Flutter Riverpod Snippets: erzeugt Dateien für Bloc (bloc/event/state, wahlweise mit Equatable oder sealed classes), Cubit (cubit/state), Riverpod (Notifier, AsyncNotifier, Provider, mit oder ohne riverpod_generator) und ein Feature-Gerüst (data/domain/presentation). Name und Zielordner im Formular, Vorschau vor dem Schreiben, vorhandene Dateien werden nie überschrieben."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "files.read",
+        "files.write",
+        "editor",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-generators.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-generators.code.zip",
+      "sha256": "6c10735bce477b29b5091a67f104be59157bd20abc6975e6dfd696cd12e05405",
+      "size": 28714,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.git-blame.code",
       "category": "plugin",
       "categories": [
@@ -8714,6 +9703,50 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-blame.code.zip",
       "sha256": "fb6d5b0a714d70bb5adc9fc17320d0273d2db63323a369c58eae2e4040f271a7",
       "size": 14181,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.git-graph.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/vcs"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "git",
+        "graph",
+        "history",
+        "branches",
+        "commits",
+        "cherry-pick"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Git Graph",
+        "en": "Git Graph"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage).",
+        "en": "Nach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "shell",
+        "files.read",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-graph.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-graph.code.zip",
+      "sha256": "49f4e99733213d6bb52043f5e2d7993e917567df953c101637a5b8ac5b13146b",
+      "size": 45148,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -8944,6 +9977,46 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.indent-rainbow.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/appearance"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "indent",
+        "indentation",
+        "rainbow",
+        "colors",
+        "python",
+        "yaml"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Indent Rainbow",
+        "en": "Indent Rainbow"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von indent-rainbow (oderwat.indent-rainbow, MIT): jede Einrückungsstufe am Zeilenanfang erhält eine eigene, zarte Hintergrundfarbe – praktisch für Python, YAML, Dart und tief verschachtelten Kotlin-Code. Einrückungen, die nicht zur Breite passen oder Tabs und Leerzeichen mischen, werden rot markiert. Einrückungsbreite automatisch erkannt (2/4/8) oder fest; Farben und Deckkraft einstellbar. Benötigt CodeForge ab 3.15.0 (Plugin-API 8).",
+        "en": "Nach dem Vorbild von indent-rainbow (oderwat.indent-rainbow, MIT): jede Einrückungsstufe am Zeilenanfang erhält eine eigene, zarte Hintergrundfarbe – praktisch für Python, YAML, Dart und tief verschachtelten Kotlin-Code. Einrückungen, die nicht zur Breite passen oder Tabs und Leerzeichen mischen, werden rot markiert. Einrückungsbreite automatisch erkannt (2/4/8) oder fest; Farben und Deckkraft einstellbar. Benötigt CodeForge ab 3.15.0 (Plugin-API 8)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.indent-rainbow.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.indent-rainbow.code.zip",
+      "sha256": "d3691cbed5717eaf315aaaef8c06284440935fe03f79d359e3c8af5a26ce7b6d",
+      "size": 7089,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.local-history.code",
       "category": "plugin",
       "categories": [
@@ -9028,6 +10101,48 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.media-viewer.code",
+      "category": "plugin",
+      "categories": [
+        "viewers",
+        "viewers/media"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "audio",
+        "video",
+        "mp3",
+        "mp4",
+        "player",
+        "media"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Medien-Viewer",
+        "en": "Medien-Viewer"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von omni-viewer: spielt Audio (MP3, WAV, OGG, M4A, AAC, FLAC, OPUS) und Video (MP4, WEBM, MKV, 3GP, MOV) direkt in der App ab und zeigt Dauer, Auflösung, Bitrate, Codec und Titel.",
+        "en": "Nach dem Vorbild von omni-viewer: spielt Audio (MP3, WAV, OGG, M4A, AAC, FLAC, OPUS) und Video (MP4, WEBM, MKV, 3GP, MOV) direkt in der App ab und zeigt Dauer, Auflösung, Bitrate, Codec und Titel."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.media-viewer.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.media-viewer.code.zip",
+      "sha256": "b4f3a4ce9b834ea9a352c05ce29a46980a3ca1db33d7204ff3fd7bfe2876d314",
+      "size": 15420,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.mermaid-preview.code",
       "category": "plugin",
       "categories": [
@@ -9065,6 +10180,49 @@
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.mermaid-preview.code.zip",
       "sha256": "81ebb6b5a235b3f4f59a9c6cad5f03b717912a53f68cc60bec08bf9b056aecf7",
       "size": 24216,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.office-viewer.code",
+      "category": "plugin",
+      "categories": [
+        "viewers",
+        "viewers/documents"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "docx",
+        "xlsx",
+        "pptx",
+        "office",
+        "word",
+        "excel",
+        "viewer"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Office-Viewer",
+        "en": "Office-Viewer"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Office Viewer (cweijan.vscode-office): DOCX (Absätze, Überschriften, Listen, Tabellen als Text), XLSX (Tabellenblätter als Raster mit gemeinsamen Zeichenketten, Zahlen und Formeln als Werte) und PPTX (Texte je Folie) lesen – ohne Netz und ohne Office-App.",
+        "en": "Nach dem Vorbild von Office Viewer (cweijan.vscode-office): DOCX (Absätze, Überschriften, Listen, Tabellen als Text), XLSX (Tabellenblätter als Raster mit gemeinsamen Zeichenketten, Zahlen und Formeln als Werte) und PPTX (Texte je Folie) lesen – ohne Netz und ohne Office-App."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.office-viewer.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.office-viewer.code.zip",
+      "sha256": "7c7472646fdbdc5627146655ada40018fc8bb72d606f2093e5162fd4d1b66d52",
+      "size": 37004,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -9110,6 +10268,172 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.pdf-viewer.code",
+      "category": "plugin",
+      "categories": [
+        "viewers",
+        "viewers/documents"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "pdf",
+        "viewer",
+        "document"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "PDF-Viewer",
+        "en": "PDF-Viewer"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von vscode-pdf (tomoki1207.pdf): zeigt PDF-Dateien mit dem eingebauten PDF-Renderer von Android – Seiten untereinander, Zoom, Sprung zu Seite, Seitenzahl. Ohne Netz, ohne zusätzliche Bibliothek.",
+        "en": "Nach dem Vorbild von vscode-pdf (tomoki1207.pdf): zeigt PDF-Dateien mit dem eingebauten PDF-Renderer von Android – Seiten untereinander, Zoom, Sprung zu Seite, Seitenzahl. Ohne Netz, ohne zusätzliche Bibliothek."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.pdf-viewer.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.pdf-viewer.code.zip",
+      "sha256": "833cb9fe090f83530bf3e323ab98b745697b74cf20c4266364645f2bc2bb2d13",
+      "size": 24682,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.plantuml-preview.code",
+      "category": "plugin",
+      "categories": [
+        "viewers",
+        "viewers/diagrams"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "diagrams",
+        "plantuml",
+        "uml",
+        "diagram",
+        "preview",
+        "sequence"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "PlantUML-Vorschau",
+        "en": "PlantUML-Vorschau"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von PlantUML (jebbs.plantuml): Vorschau von .puml/.plantuml/.pu und von @startuml-Blöcken in Markdown – gerendert als SVG über einen PlantUML-Server (Standard: plantuml.com, eigener Server einstellbar). Nur der Diagrammtext wird gesendet; mehrere Diagramme je Datei.",
+        "en": "Nach dem Vorbild von PlantUML (jebbs.plantuml): Vorschau von .puml/.plantuml/.pu und von @startuml-Blöcken in Markdown – gerendert als SVG über einen PlantUML-Server (Standard: plantuml.com, eigener Server einstellbar). Nur der Diagrammtext wird gesendet; mehrere Diagramme je Datei."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "network"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plantuml-preview.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plantuml-preview.code.zip",
+      "sha256": "30e82606afe03aace5757d28114c56844c7717aee851d63dd2dc2b5f7e2ac54e",
+      "size": 14080,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.project-manager.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "projects",
+        "favorites",
+        "recent",
+        "workspace",
+        "switch"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Project Manager",
+        "en": "Project Manager"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Project Manager (alefragnani.project-manager, MIT): Seitenleiste und Bildschirm „Projekte“ mit angehefteten Favoriten, zuletzt geöffneten Projekten und automatisch gefundenen Projekten in den Suchordnern (Gradle/Android, Flutter, Rust, Go, Node, Python, CMake, Maven, Elixir, Git). Filterfeld, Projekttyp und Pfad je Eintrag; Antippen wechselt direkt ins Projekt. Suchordner (Standard: Elternordner bekannter Projekte) und Suchtiefe einstellbar. Benötigt CodeForge ab 3.15.0 (Plugin-API 8: Projekt öffnen).",
+        "en": "Nach dem Vorbild von Project Manager (alefragnani.project-manager, MIT): Seitenleiste und Bildschirm „Projekte“ mit angehefteten Favoriten, zuletzt geöffneten Projekten und automatisch gefundenen Projekten in den Suchordnern (Gradle/Android, Flutter, Rust, Go, Node, Python, CMake, Maven, Elixir, Git). Filterfeld, Projekttyp und Pfad je Eintrag; Antippen wechselt direkt ins Projekt. Suchordner (Standard: Elternordner bekannter Projekte) und Suchtiefe einstellbar. Benötigt CodeForge ab 3.15.0 (Plugin-API 8: Projekt öffnen)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "ui",
+        "files.read",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.project-manager.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.project-manager.code.zip",
+      "sha256": "30eb21655944682c7fa76f47caa8bb21115ca94d652938c579cbd50cb0f18fae",
+      "size": 31765,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.pubspec-assist.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/dependencies"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "dart",
+        "flutter",
+        "pub",
+        "pubspec",
+        "dependencies",
+        "packages"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Pubspec Assist",
+        "en": "Pubspec Assist"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Pubspec Assist (jeroen-meijer.pubspec-assist): Pakete auf pub.dev suchen (Beliebtheit, Likes, neueste Version, Beschreibung) und mit einem Tipp als ^Version unter dependencies oder dev_dependencies in pubspec.yaml eintragen – Einrückung und Reihenfolge bleiben erhalten; danach optional flutter/dart pub get im Terminal.",
+        "en": "Nach dem Vorbild von Pubspec Assist (jeroen-meijer.pubspec-assist): Pakete auf pub.dev suchen (Beliebtheit, Likes, neueste Version, Beschreibung) und mit einem Tipp als ^Version unter dependencies oder dev_dependencies in pubspec.yaml eintragen – Einrückung und Reihenfolge bleiben erhalten; danach optional flutter/dart pub get im Terminal."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "network",
+        "files.read",
+        "files.write",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.pubspec-assist.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.pubspec-assist.code.zip",
+      "sha256": "0556204f884c24f1ab753a819db3069fd6b038718ba0a81867bfff54153012c1",
+      "size": 25187,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.python-tests.code",
       "category": "plugin",
       "categories": [
@@ -9148,6 +10472,45 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.rainbow-brackets.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/appearance"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "brackets",
+        "rainbow",
+        "colors",
+        "pairs",
+        "nesting"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Rainbow Brackets",
+        "en": "Rainbow Brackets"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Bracket Pair Colorizer / Rainbow Brackets: runde, eckige und geschweifte Klammern werden je Verschachtelungstiefe in einer eigenen Farbe hinterlegt und umrahmt (Gold, Orchidee, Blau – einstellbar), Klammern ohne Partner rot. Klammern in Zeichenketten und Kommentaren werden übersprungen. Gefärbt werden Hintergrund und Rahmen, die Schriftfarbe bleibt die des Themes. Benötigt CodeForge ab 3.15.0 (Plugin-API 8).",
+        "en": "Nach dem Vorbild von Bracket Pair Colorizer / Rainbow Brackets: runde, eckige und geschweifte Klammern werden je Verschachtelungstiefe in einer eigenen Farbe hinterlegt und umrahmt (Gold, Orchidee, Blau – einstellbar), Klammern ohne Partner rot. Klammern in Zeichenketten und Kommentaren werden übersprungen. Gefärbt werden Hintergrund und Rahmen, die Schriftfarbe bleibt die des Themes. Benötigt CodeForge ab 3.15.0 (Plugin-API 8)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rainbow-brackets.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rainbow-brackets.code.zip",
+      "sha256": "29cf1b65072e6c4b91db1557cd1a76e11f73123de633008ecd23df7857fbe7db",
+      "size": 12255,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.rest-client.code",
       "category": "plugin",
       "categories": [
@@ -9170,10 +10533,10 @@
         "en": "REST-Client (.http)"
       },
       "summary": {
-        "de": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert).",
-        "en": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert)."
+        "de": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert). Umgebungen aus http-client.env.json (JetBrains-Format, private Datei ergänzt) als Auswahl, Systemvariablen ({{$guid}}, {{$timestamp}}, {{$randomInt 1 10}}, {{$datetime iso8601}}) und Anfrage als cURL kopieren.",
+        "en": "Sendet HTTP-Anfragen aus .http/.rest-Dateien (Format wie REST Client für VS Code: ### als Trenner, @variable = wert, {{variable}}) und zeigt Status, Zeit, Header und Antwort (JSON formatiert). Umgebungen aus http-client.env.json (JetBrains-Format, private Datei ergänzt) als Auswahl, Systemvariablen ({{$guid}}, {{$timestamp}}, {{$randomInt 1 10}}, {{$datetime iso8601}}) und Anfrage als cURL kopieren."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 4,
       "permissions": [
@@ -9181,12 +10544,12 @@
         "network"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rest-client.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rest-client.code-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rest-client.code.zip",
-      "sha256": "e5765df1b1cc03f5a568ff8088740cc846a5afbcff30b50bc068dc490bb1714c",
-      "size": 24997,
+      "sha256": "dbf434a09a06d0e183bf58a65d5d95651971910550facc1d7826ad763ae47056",
+      "size": 29198,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.script-tasks.code",
@@ -9363,6 +10726,47 @@
       "updated": "2026-11-27"
     },
     {
+      "id": "com.codeforge.plugin.svg-tools.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/assets"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "svg",
+        "minify",
+        "pretty",
+        "preview",
+        "vector"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "SVG-Werkzeuge",
+        "en": "SVG-Werkzeuge"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von SVG (jock.svg): Vorschau der aktiven SVG-Datei (auch ungespeichert, mit Schachbrett und Zoom), Verkleinern (Kommentare, Metadaten, Editor-Attribute von Inkscape/Sodipodi/Illustrator entfernen, Zahlen runden, Leerraum kürzen) und Formatieren (sauber eingerückt).",
+        "en": "Nach dem Vorbild von SVG (jock.svg): Vorschau der aktiven SVG-Datei (auch ungespeichert, mit Schachbrett und Zoom), Verkleinern (Kommentare, Metadaten, Editor-Attribute von Inkscape/Sodipodi/Illustrator entfernen, Zahlen runden, Leerraum kürzen) und Formatieren (sauber eingerückt)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svg-tools.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.svg-tools.code.zip",
+      "sha256": "1ddda882ae26c42f45f8d91339cae510a4477dea2c984475f7215c83dc1a9155",
+      "size": 12985,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.text-tools.code",
       "category": "plugin",
       "categories": [
@@ -9400,6 +10804,45 @@
       "size": 11392,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.todo-highlight.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/appearance"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "todo",
+        "fixme",
+        "highlight",
+        "comments",
+        "annotations"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "TODO Highlight",
+        "en": "TODO Highlight"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von TODO Highlight (wayou.vscode-todo-highlight, MIT): TODO, FIXME, BUG, HACK, XXX, NOTE und REVIEW werden im Editor farbig hinterlegt und umrahmt, samt Doppelpunkt und optionalem Namen in Klammern (TODO(anna):). Standardmäßig nur in Kommentaren; Schlüsselwörter, Farben und Groß-/Kleinschreibung einstellbar. Passt zum Plugin „TODO Tree“. Benötigt CodeForge ab 3.15.0 (Plugin-API 8).",
+        "en": "Nach dem Vorbild von TODO Highlight (wayou.vscode-todo-highlight, MIT): TODO, FIXME, BUG, HACK, XXX, NOTE und REVIEW werden im Editor farbig hinterlegt und umrahmt, samt Doppelpunkt und optionalem Namen in Klammern (TODO(anna):). Standardmäßig nur in Kommentaren; Schlüsselwörter, Farben und Groß-/Kleinschreibung einstellbar. Passt zum Plugin „TODO Tree“. Benötigt CodeForge ab 3.15.0 (Plugin-API 8)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.todo-highlight.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.todo-highlight.code.zip",
+      "sha256": "25f738a129a8741083f4b88801bcbcf7db5322ce2069eff44981be17a8c34c35",
+      "size": 13930,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.todo-tree.code",
@@ -9756,6 +11199,13 @@
       }
     },
     {
+      "id": "editors/appearance",
+      "title": {
+        "de": "Appearance",
+        "en": "Appearance"
+      }
+    },
+    {
       "id": "editors/binary",
       "title": {
         "de": "Binary",
@@ -9819,6 +11269,34 @@
       }
     },
     {
+      "id": "tools/dependencies",
+      "title": {
+        "de": "Dependencies",
+        "en": "Dependencies"
+      }
+    },
+    {
+      "id": "tools/diagrams",
+      "title": {
+        "de": "Diagrams",
+        "en": "Diagrams"
+      }
+    },
+    {
+      "id": "tools/generators",
+      "title": {
+        "de": "Generators",
+        "en": "Generators"
+      }
+    },
+    {
+      "id": "tools/i18n",
+      "title": {
+        "de": "I18N",
+        "en": "I18N"
+      }
+    },
+    {
       "id": "tools/navigation",
       "title": {
         "de": "Navigation",
@@ -9840,10 +11318,52 @@
       }
     },
     {
+      "id": "tools/run",
+      "title": {
+        "de": "Run",
+        "en": "Run"
+      }
+    },
+    {
       "id": "tools/vcs",
       "title": {
         "de": "Vcs",
         "en": "Vcs"
+      }
+    },
+    {
+      "id": "viewers",
+      "title": {
+        "de": "Viewers",
+        "en": "Viewers"
+      }
+    },
+    {
+      "id": "viewers/archives",
+      "title": {
+        "de": "Archives",
+        "en": "Archives"
+      }
+    },
+    {
+      "id": "viewers/diagrams",
+      "title": {
+        "de": "Diagrams",
+        "en": "Diagrams"
+      }
+    },
+    {
+      "id": "viewers/documents",
+      "title": {
+        "de": "Documents",
+        "en": "Documents"
+      }
+    },
+    {
+      "id": "viewers/media",
+      "title": {
+        "de": "Media",
+        "en": "Media"
       }
     }
   ],

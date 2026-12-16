@@ -8899,6 +8899,51 @@
       "updated": "2026-11-27"
     },
     {
+      "id": "com.codeforge.plugin.image-gallery.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/assets"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "images",
+        "gallery",
+        "assets",
+        "drawable",
+        "svg",
+        "png",
+        "viewer"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Bilder-Galerie",
+        "en": "Bilder-Galerie"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Image Asset Manager (svg-icon-manager) und Flutter Asset Viewer: zeigt alle Bilder des Projekts (PNG, JPG, WebP, GIF, BMP, ICO, SVG und Vector-Drawables) als Raster in der Seitenleiste „Bilder“ – mit Suche, Format-Filter und großer Vorschau samt Abmessungen und Größe. Pfad kopieren oder die passende Referenz (R.drawable.x, @drawable/x, Asset- oder Projektpfad) an der Cursorposition einfügen. Build-, Git- und Abhängigkeitsordner werden übersprungen.",
+        "en": "Nach dem Vorbild von Image Asset Manager (svg-icon-manager) und Flutter Asset Viewer: zeigt alle Bilder des Projekts (PNG, JPG, WebP, GIF, BMP, ICO, SVG und Vector-Drawables) als Raster in der Seitenleiste „Bilder“ – mit Suche, Format-Filter und großer Vorschau samt Abmessungen und Größe. Pfad kopieren oder die passende Referenz (R.drawable.x, @drawable/x, Asset- oder Projektpfad) an der Cursorposition einfügen. Build-, Git- und Abhängigkeitsordner werden übersprungen."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.image-gallery.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.image-gallery.code.zip",
+      "sha256": "8ffa7bfe53177f60ef0c8a7354f20de486bc6f6b2c6936d5d9df132f4e534e82",
+      "size": 39596,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.local-history.code",
       "category": "plugin",
       "categories": [
@@ -9764,6 +9809,13 @@
       "title": {
         "de": "History",
         "en": "History"
+      }
+    },
+    {
+      "id": "tools/assets",
+      "title": {
+        "de": "Assets",
+        "en": "Assets"
       }
     },
     {

@@ -6582,20 +6582,20 @@
         "en": "Alle Grammatiken (Bundle)"
       },
       "summary": {
-        "de": "Alle Grammatiken von CodeForge als Bundle (25 Pakete).",
-        "en": "Alle Grammatiken von CodeForge als Bundle (25 Pakete)."
+        "de": "Alle Grammatiken von CodeForge als Bundle (37 Pakete).",
+        "en": "Alle Grammatiken von CodeForge als Bundle (37 Pakete)."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-grammars.bundle-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-grammars.bundle-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.all-grammars.bundle.zip",
-      "sha256": "e2cf5a28e8395acc539ce6e4ad806c773ff3b305c7ea5ff29dc4e842071094fb",
-      "size": 680,
+      "sha256": "c3372e59d56708c977db6f2e36c526778f7512195bd1a33c7a48d494d6d3a6fd",
+      "size": 748,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.all-icons.bundle",
@@ -6706,20 +6706,20 @@
         "en": "Alle Snippets (Bundle)"
       },
       "summary": {
-        "de": "Alle Snippets von CodeForge als Bundle (13 Pakete).",
-        "en": "Alle Snippets von CodeForge als Bundle (13 Pakete)."
+        "de": "Alle Snippets von CodeForge als Bundle (23 Pakete).",
+        "en": "Alle Snippets von CodeForge als Bundle (23 Pakete)."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-snippets.bundle-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-snippets.bundle-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.all-snippets.bundle.zip",
-      "sha256": "7d2815e75afd92b007f9b994c72e624d9f303aac1ce039ef39d719e7d917e2ea",
-      "size": 618,
+      "sha256": "73f2120bd594717cab2786873a008fe5adc21b8686345ec53a0bdaf8848fc673",
+      "size": 675,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.all-terminal-themes.bundle",

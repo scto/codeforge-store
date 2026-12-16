@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "categories": [
     {
       "id": "plugin",
@@ -1590,6 +1590,39 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.material-icon-theme.icons",
+      "category": "icons",
+      "categories": [
+        "icons"
+      ],
+      "tags": [
+        "icons",
+        "file-icons",
+        "material",
+        "vscode"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Material Icon Theme",
+        "en": "Material Icon Theme"
+      },
+      "summary": {
+        "de": "Material Icon Theme (Material Extensions, MIT) für den Dateibaum: über 1100 Datei- und Ordnersymbole nach Dateiname, Endung und Ordnername. Übernommen aus der VS-Code-Extension PKief.material-icon-theme 5.41.0 (Open VSX), SVG in PNG umgewandelt; Lizenz in LICENSE.txt.",
+        "en": "Material Icon Theme (Material Extensions, MIT) für den Dateibaum: über 1100 Datei- und Ordnersymbole nach Dateiname, Endung und Ordnername. Übernommen aus der VS-Code-Extension PKief.material-icon-theme 5.41.0 (Open VSX), SVG in PNG umgewandelt; Lizenz in LICENSE.txt."
+      },
+      "version": "5.41.0",
+      "author": "codeforge",
+      "apiVersion": 4,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.material-icon-theme.icons-5.41.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.material-icon-theme.icons.zip",
+      "sha256": "7051d7eabb1510d048a7cb6848e78686ab27d95837f5b174b4b61447fb8c4ba9",
+      "size": 1865429,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.meadow.icons",
       "category": "icons",
       "categories": [
@@ -2861,6 +2894,68 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.rainbow-csv.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "csv",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "CSV (Rainbow) (Grammatik)",
+        "en": "CSV (Rainbow) (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für CSV (Rainbow) (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für CSV (Rainbow) (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rainbow-csv.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rainbow-csv.grammar.zip",
+      "sha256": "a5a3c37b3c5d70f775688b4d6ce4a43dfc97869589ac987219d7a5b0f5bcded9",
+      "size": 1096,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.rainbow-tsv.grammar",
+      "category": "grammar",
+      "categories": [
+        "grammars"
+      ],
+      "tags": [
+        "tsv",
+        "syntax"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "TSV (Rainbow) (Grammatik)",
+        "en": "TSV (Rainbow) (Grammatik)"
+      },
+      "summary": {
+        "de": "Syntaxfärbung für TSV (Rainbow) (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik).",
+        "en": "Syntaxfärbung für TSV (Rainbow) (vereinfachte TextMate-Grammatik, gilt für Dateien ohne eingebaute Grammatik)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rainbow-tsv.grammar-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rainbow-tsv.grammar.zip",
+      "sha256": "2c27a3b42489bcfa6fabd12f2571c682325a9384c0ed3356ca101338593ad716",
+      "size": 1100,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.ruby.grammar",
       "category": "grammar",
       "categories": [
@@ -3669,6 +3764,47 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.harper.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "markdown",
+        "plaintext",
+        "gitcommit",
+        "lsp",
+        "text",
+        "grammar",
+        "spelling",
+        "english",
+        "harper"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Harper (Englisch: Grammatik und Rechtschreibung)",
+        "en": "Harper (Englisch: Grammatik und Rechtschreibung)"
+      },
+      "summary": {
+        "de": "Nach der VS-Code-Extension Harper (elijah-potter.harper, Apache-2.0): schnelle Grammatik- und Rechtschreibprüfung für englische Texte in Markdown, Klartext und Commit-Nachrichten – mit Korrekturvorschlägen, komplett offline (keine Daten verlassen das Gerät). Nur Englisch. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten.",
+        "en": "Nach der VS-Code-Extension Harper (elijah-potter.harper, Apache-2.0): schnelle Grammatik- und Rechtschreibprüfung für englische Texte in Markdown, Klartext und Commit-Nachrichten – mit Korrekturvorschlägen, komplett offline (keine Daten verlassen das Gerät). Nur Englisch. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.harper.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.harper.lsp.zip",
+      "sha256": "f87b9ba8ce74f51cad0a2eea7f4b698598a417de2d13821fa2e4fe9886dda10b",
+      "size": 30010063,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.java-language-server.lsp",
       "category": "lsp",
       "categories": [
@@ -4114,6 +4250,50 @@
       "size": 721,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.typos.lsp",
+      "category": "lsp",
+      "categories": [
+        "language-servers"
+      ],
+      "tags": [
+        "kotlin",
+        "java",
+        "xml",
+        "groovy",
+        "gradle",
+        "markdown",
+        "plaintext",
+        "python",
+        "javascript",
+        "typescript",
+        "go",
+        "rust"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "typos (Rechtschreibung im Code)",
+        "en": "typos (Rechtschreibung im Code)"
+      },
+      "summary": {
+        "de": "Nach der VS-Code-Extension typos (tekumara.typos-vscode, MIT): findet bekannte Tippfehler in Code, Kommentaren, Strings und Bezeichnern (getMesage, recieve, occured …) mit Schnellkorrektur – sprachunabhängig und mit wenig Fehlalarmen, läuft neben dem Sprachserver der Datei. Ausnahmen und Wörter über typos.toml im Projekt. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten, ohne Netz.",
+        "en": "Nach der VS-Code-Extension typos (tekumara.typos-vscode, MIT): findet bekannte Tippfehler in Code, Kommentaren, Strings und Bezeichnern (getMesage, recieve, occured …) mit Schnellkorrektur – sprachunabhängig und mit wenig Fehlalarmen, läuft neben dem Sprachserver der Datei. Ausnahmen und Wörter über typos.toml im Projekt. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten, ohne Netz."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.typos.lsp-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.typos.lsp.zip",
+      "sha256": "1175dfdfe8b2063ddc7d63c27cb458ef4ef37bff69500e5f57a07e513994d110",
+      "size": 7851529,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.web-langservers.lsp",
@@ -5782,20 +5962,20 @@
         "en": "Alle Icon-Pakete (Bundle)"
       },
       "summary": {
-        "de": "Alle 11 Icon-Pakete von CodeForge als Bundle (3 klassisch hell, 3 klassisch dunkel, 3 modern hell, 2 modern dunkel).",
-        "en": "Alle 11 Icon-Pakete von CodeForge als Bundle (3 klassisch hell, 3 klassisch dunkel, 3 modern hell, 2 modern dunkel)."
+        "de": "Alle Icon-Pakete von CodeForge als Bundle (3 klassisch hell, 3 klassisch dunkel, 3 modern hell, 2 modern dunkel) und das Material Icon Theme.",
+        "en": "Alle Icon-Pakete von CodeForge als Bundle (3 klassisch hell, 3 klassisch dunkel, 3 modern hell, 2 modern dunkel) und das Material Icon Theme."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-icons.bundle-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.all-icons.bundle-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.all-icons.bundle.zip",
-      "sha256": "853abf5ee03de9baea4b2667bf5196858d9ab04a4e27149707351c346d750848",
-      "size": 638,
+      "sha256": "b44646ec817910b6586c3ed9ca3930ab05e3995b9e8df62c7aea96dc50067642",
+      "size": 666,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.all-languages.bundle",
@@ -6225,20 +6405,20 @@
         "en": "Shell (Bundle)"
       },
       "summary": {
-        "de": "Shell-Skripte: Bash Language Server und shfmt.",
-        "en": "Shell-Skripte: Bash Language Server und shfmt."
+        "de": "Shell-Skripte: Bash Language Server, shfmt und ShellCheck.",
+        "en": "Shell-Skripte: Bash Language Server, shfmt und ShellCheck."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.shell-pack.bundle-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.shell-pack.bundle-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.shell-pack.bundle.zip",
-      "sha256": "c420996db9647863e26fe5b74746f81c09968b16f5e1bf61d131a8aa2377e910",
-      "size": 568,
+      "sha256": "f9e32c349fa58c413a5fac6fd7aed5384ad565bfee5f27198a7891426bb8ded9",
+      "size": 606,
       "published": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.web-pack.bundle",
@@ -7292,6 +7472,39 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "com.codeforge.plugin.markdownlint.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "markdownlint",
+        "en": "markdownlint"
+      },
+      "summary": {
+        "de": "Prüft alle Markdown-Dateien des Projekts mit markdownlint-cli2 (Regeln MD001–MD059, Konfiguration aus .markdownlint.json/.markdownlint-cli2.yaml) und korrigiert auf Wunsch automatisch behebbare Verstöße. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Prüft alle Markdown-Dateien des Projekts mit markdownlint-cli2 (Regeln MD001–MD059, Konfiguration aus .markdownlint.json/.markdownlint-cli2.yaml) und korrigiert auf Wunsch automatisch behebbare Verstöße. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdownlint.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdownlint.tool.zip",
+      "sha256": "e0ae8ff2f1543ae740df2578296f411736494a8b228c98e8d1db570c274a3432",
+      "size": 909,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.php-suite",
       "category": "tool",
       "categories": [
@@ -7405,6 +7618,46 @@
       "size": 4239140,
       "published": "2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.protobuf-suite",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/language-suites"
+      ],
+      "tags": [
+        "suite",
+        "lsp",
+        "proto",
+        "tool",
+        "protobuf",
+        "grpc",
+        "protols"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Protobuf Suite",
+        "en": "Protobuf Suite"
+      },
+      "summary": {
+        "de": "Protocol Buffers komplett: Sprachserver protols (Rust, im Plugin für arm64-v8a, armeabi-v7a und x86_64 enthalten) mit Vervollständigung, Diagnosen, Hover, Sprung zur Definition über Imports und Umbenennen; Formatieren mit clang-format, TextMate-Grammatik und 36 Snippets aus vscode-proto3 sowie Befehle (protoc-Prüfung, Übersicht).",
+        "en": "Protocol Buffers komplett: Sprachserver protols (Rust, im Plugin für arm64-v8a, armeabi-v7a und x86_64 enthalten) mit Vervollständigung, Diagnosen, Hover, Sprung zur Definition über Imports und Umbenennen; Formatieren mit clang-format, TextMate-Grammatik und 36 Snippets aus vscode-proto3 sowie Befehle (protoc-Prüfung, Übersicht)."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.protobuf-suite-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.protobuf-suite.zip",
+      "sha256": "653d64c16201f47e2181f876ea2a17185712ced956444ea1aa104346d397b2c8",
+      "size": 5801592,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.python-suite",
@@ -7554,6 +7807,39 @@
       "size": 1216,
       "published": "2026-11-30",
       "updated": "2026-11-30"
+    },
+    {
+      "id": "com.codeforge.plugin.shellcheck.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "ShellCheck",
+        "en": "ShellCheck"
+      },
+      "summary": {
+        "de": "Prüft alle Shell-Skripte des Projekts (*.sh, *.bash, *.ksh, gradlew) mit ShellCheck und meldet Fehler und Warnungen mit Zeile und Code (SC1234). Der Bash Language Server nutzt ShellCheck automatisch für Diagnosen im Editor, sobald es installiert ist. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Prüft alle Shell-Skripte des Projekts (*.sh, *.bash, *.ksh, gradlew) mit ShellCheck und meldet Fehler und Warnungen mit Zeile und Code (SC1234). Der Bash Language Server nutzt ShellCheck automatisch für Diagnosen im Editor, sobald es installiert ist. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.shellcheck.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.shellcheck.tool.zip",
+      "sha256": "028fc5fab7150e7f2bfd3432268ece4665dc9a1456f73ae5f677b0582a55f02c",
+      "size": 987,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.smali-suite",
@@ -7998,6 +8284,50 @@
       "updated": "2026-12-13"
     },
     {
+      "id": "com.codeforge.plugin.adb-wireless.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/android"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "adb",
+        "wireless debugging",
+        "wifi",
+        "pairing",
+        "install",
+        "android",
+        "logcat"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "ADB über WLAN",
+        "en": "ADB über WLAN"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Android ADB over WLAN (HanWang.android-adb-wlan, MIT): koppelt ADB über „Kabelloses Debugging“ (Android 11+) – auch mit dem eigenen Handy über 127.0.0.1 – verbindet, zeigt Geräte, installiert die gebaute APK, startet die App und öffnet Logcat im Terminal. Ports aus der mDNS-Suche werden übernommen.",
+        "en": "Nach dem Vorbild von Android ADB over WLAN (HanWang.android-adb-wlan, MIT): koppelt ADB über „Kabelloses Debugging“ (Android 11+) – auch mit dem eigenen Handy über 127.0.0.1 – verbindet, zeigt Geräte, installiert die gebaute APK, startet die App und öffnet Logcat im Terminal. Ports aus der mDNS-Suche werden übernommen."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "shell",
+        "commands",
+        "files.read"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.adb-wireless.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.adb-wireless.code.zip",
+      "sha256": "4ae6830ffd150233f3357d5876d49080958a61752950300b01f6787251b7297e",
+      "size": 46787,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.data-viewer.code",
       "category": "plugin",
       "categories": [
@@ -8036,6 +8366,130 @@
       "size": 27058,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.error-lens.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/diagnostics"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "diagnostics",
+        "errors",
+        "warnings",
+        "inline",
+        "lint",
+        "error lens"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Error Lens",
+        "en": "Error Lens"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile – farbig nach Schweregrad, mit Quelle und Anzahl weiterer Meldungen. Schweregrad, Quelle und Länge einstellbar.",
+        "en": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile – farbig nach Schweregrad, mit Quelle und Anzahl weiterer Meldungen. Schweregrad, Quelle und Länge einstellbar."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 7,
+      "permissions": [
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.error-lens.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.error-lens.code.zip",
+      "sha256": "343a3487ed9e3c22c54122b5fb460ebd581c386688a62f3f59006ef920f8317b",
+      "size": 8032,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.git-blame.code",
+      "category": "plugin",
+      "categories": [
+        "git",
+        "git/history"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "git",
+        "blame",
+        "history",
+        "author",
+        "gitlens",
+        "inline"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Git Blame",
+        "en": "Git Blame"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Git Blame (waderyan.gitblame, MIT) und der Blame-Zeile von GitLens: zeigt am Ende der Cursorzeile, wer sie zuletzt geändert hat, wann und mit welchem Commit – auch für ungespeicherte Änderungen (git blame --contents). Format und Datumsangabe einstellbar.",
+        "en": "Nach dem Vorbild von Git Blame (waderyan.gitblame, MIT) und der Blame-Zeile von GitLens: zeigt am Ende der Cursorzeile, wer sie zuletzt geändert hat, wann und mit welchem Commit – auch für ungespeicherte Änderungen (git blame --contents). Format und Datumsangabe einstellbar."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 7,
+      "permissions": [
+        "editor",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-blame.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-blame.code.zip",
+      "sha256": "fb6d5b0a714d70bb5adc9fc17320d0273d2db63323a369c58eae2e4040f271a7",
+      "size": 14181,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.github-actions.code",
+      "category": "plugin",
+      "categories": [
+        "git",
+        "git/github"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "github",
+        "actions",
+        "ci",
+        "workflow",
+        "runs",
+        "logs"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "GitHub Actions",
+        "en": "GitHub Actions"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht.",
+        "en": "Nach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "network",
+        "files.read",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-actions.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.github-actions.code.zip",
+      "sha256": "92e4f1312b491edb7218440a9cce568490de2987fa251b9e9c39fea1d59962f3",
+      "size": 43985,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.gradle-tasks.code",
@@ -8213,6 +8667,47 @@
       "size": 26553,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.mermaid-preview.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/previews/diagrams"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "mermaid",
+        "diagram",
+        "flowchart",
+        "sequence",
+        "markdown",
+        "preview"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Mermaid-Vorschau",
+        "en": "Mermaid-Vorschau"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Markdown Preview Mermaid Support (bierner.markdown-mermaid, MIT): zeigt Mermaid-Diagramme (Flussdiagramm, Sequenz, Klassen, Zustand, ER, Gantt, Mindmap …) aus ```mermaid-Blöcken in Markdown und aus .mmd-Dateien live in der Vorschau, im Farbschema der App. Mermaid 12.4.1 (MIT) wird beim ersten Öffnen einmalig geladen (5,7 MB, SHA-256 geprüft); danach ohne Netz.",
+        "en": "Nach dem Vorbild von Markdown Preview Mermaid Support (bierner.markdown-mermaid, MIT): zeigt Mermaid-Diagramme (Flussdiagramm, Sequenz, Klassen, Zustand, ER, Gantt, Mindmap …) aus ```mermaid-Blöcken in Markdown und aus .mmd-Dateien live in der Vorschau, im Farbschema der App. Mermaid 12.4.1 (MIT) wird beim ersten Öffnen einmalig geladen (5,7 MB, SHA-256 geprüft); danach ohne Netz."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "network"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.mermaid-preview.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.mermaid-preview.code.zip",
+      "sha256": "81ebb6b5a235b3f4f59a9c6cad5f03b717912a53f68cc60bec08bf9b056aecf7",
+      "size": 24216,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.python-tests.code",
@@ -8505,6 +9000,51 @@
       "size": 11392,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.todo-tree.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/navigation"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "todo",
+        "fixme",
+        "hack",
+        "tasks",
+        "comments",
+        "todo tree"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Todo Tree",
+        "en": "Todo Tree"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Todo Tree (Gruntfuggly.todo-tree, MIT): sammelt TODO, FIXME, HACK, BUG, XXX und NOTE aus allen Kommentaren des Projekts in einer Seitenleiste – nach Datei gruppiert, mit Filter je Markierung, Suche und Sprung an die Zeile. Markierungen und ausgeschlossene Ordner einstellbar.",
+        "en": "Nach dem Vorbild von Todo Tree (Gruntfuggly.todo-tree, MIT): sammelt TODO, FIXME, HACK, BUG, XXX und NOTE aus allen Kommentaren des Projekts in einer Seitenleiste – nach Datei gruppiert, mit Filter je Markierung, Suche und Sprung an die Zeile. Markierungen und ausgeschlossene Ordner einstellbar."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "commands",
+        "file-events",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.todo-tree.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.todo-tree.code.zip",
+      "sha256": "2c10c3a1b7dd6d0ee1a55a5dc1be9d7735afaabaf73247e26043002c916593ee",
+      "size": 31672,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.web-preview.code",
@@ -8820,6 +9360,48 @@
       "title": {
         "de": "Binary",
         "en": "Binary"
+      }
+    },
+    {
+      "id": "editors/diagnostics",
+      "title": {
+        "de": "Diagnostics",
+        "en": "Diagnostics"
+      }
+    },
+    {
+      "id": "git",
+      "title": {
+        "de": "Git",
+        "en": "Git"
+      }
+    },
+    {
+      "id": "git/github",
+      "title": {
+        "de": "Github",
+        "en": "Github"
+      }
+    },
+    {
+      "id": "git/history",
+      "title": {
+        "de": "History",
+        "en": "History"
+      }
+    },
+    {
+      "id": "tools/navigation",
+      "title": {
+        "de": "Navigation",
+        "en": "Navigation"
+      }
+    },
+    {
+      "id": "tools/previews/diagrams",
+      "title": {
+        "de": "Diagrams",
+        "en": "Diagrams"
       }
     },
     {

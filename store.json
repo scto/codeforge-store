@@ -3789,7 +3789,7 @@
         "de": "Nach der VS-Code-Extension Harper (elijah-potter.harper, Apache-2.0): schnelle Grammatik- und Rechtschreibprüfung für englische Texte in Markdown, Klartext und Commit-Nachrichten – mit Korrekturvorschlägen, komplett offline (keine Daten verlassen das Gerät). Nur Englisch. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten.",
         "en": "Nach der VS-Code-Extension Harper (elijah-potter.harper, Apache-2.0): schnelle Grammatik- und Rechtschreibprüfung für englische Texte in Markdown, Klartext und Commit-Nachrichten – mit Korrekturvorschlägen, komplett offline (keine Daten verlassen das Gerät). Nur Englisch. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -3797,10 +3797,10 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.harper.lsp-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.harper.lsp-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.harper.lsp.zip",
-      "sha256": "f87b9ba8ce74f51cad0a2eea7f4b698598a417de2d13821fa2e4fe9886dda10b",
-      "size": 30010063,
+      "sha256": "9da295ea622c932d317250704a122bb3779fc7e956dd7ac0333736499496dbd3",
+      "size": 30010077,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -4280,7 +4280,7 @@
         "de": "Nach der VS-Code-Extension typos (tekumara.typos-vscode, MIT): findet bekannte Tippfehler in Code, Kommentaren, Strings und Bezeichnern (getMesage, recieve, occured …) mit Schnellkorrektur – sprachunabhängig und mit wenig Fehlalarmen, läuft neben dem Sprachserver der Datei. Ausnahmen und Wörter über typos.toml im Projekt. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten, ohne Netz.",
         "en": "Nach der VS-Code-Extension typos (tekumara.typos-vscode, MIT): findet bekannte Tippfehler in Code, Kommentaren, Strings und Bezeichnern (getMesage, recieve, occured …) mit Schnellkorrektur – sprachunabhängig und mit wenig Fehlalarmen, läuft neben dem Sprachserver der Datei. Ausnahmen und Wörter über typos.toml im Projekt. Programm (Rust) im Plugin für ARM-Geräte (arm64-v8a, armeabi-v7a) enthalten, ohne Netz."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -4288,10 +4288,10 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.typos.lsp-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.typos.lsp-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.typos.lsp.zip",
-      "sha256": "1175dfdfe8b2063ddc7d63c27cb458ef4ef37bff69500e5f57a07e513994d110",
-      "size": 7851529,
+      "sha256": "3aa1cb05d5d3d0b212fabdac169c5afe4a3d5f36a84acff8688c4fc8aac01c4f",
+      "size": 7851543,
       "published": "2026-12-16",
       "updated": "2026-12-16"
     },
@@ -6452,6 +6452,46 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.actionlint.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool",
+        "github-actions",
+        "workflow",
+        "ci",
+        "yaml",
+        "lint",
+        "actionlint"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "actionlint (GitHub-Actions-Workflows prüfen)",
+        "en": "actionlint (GitHub-Actions-Workflows prüfen)"
+      },
+      "summary": {
+        "de": "Nach der VS-Code-Extension actionlint (arahata.linter-actionlint, MIT): prüft die GitHub-Actions-Workflows des Projekts – Syntax, Ausdrücke ${{ }}, Kontexte und Typen, Eingaben und Ausgaben bekannter Actions, needs, Matrix, Cron-Zeilen, permissions und Runner-Labels; Shell-Skripte in run: zusätzlich mit ShellCheck, wenn das Paket installiert ist. Meldungen als Datei:Zeile:Spalte im Build-Panel. Programm (Go) für arm64-v8a, armeabi-v7a und x86_64 im Plugin, ohne Netz. Passt zum Plugin GitHub Actions.",
+        "en": "Nach der VS-Code-Extension actionlint (arahata.linter-actionlint, MIT): prüft die GitHub-Actions-Workflows des Projekts – Syntax, Ausdrücke ${{ }}, Kontexte und Typen, Eingaben und Ausgaben bekannter Actions, needs, Matrix, Cron-Zeilen, permissions und Runner-Labels; Shell-Skripte in run: zusätzlich mit ShellCheck, wenn das Paket installiert ist. Meldungen als Datei:Zeile:Spalte im Build-Panel. Programm (Go) für arm64-v8a, armeabi-v7a und x86_64 im Plugin, ohne Netz. Passt zum Plugin GitHub Actions."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 6,
+      "permissions": [
+        "native",
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.actionlint.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.actionlint.tool.zip",
+      "sha256": "c5a5ae5ea2156661c396eeba7e2e8a8adefe97a70fd2c10e4890fe27deaae755",
+      "size": 6606216,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.agp9-migrate.tool",
       "category": "tool",
       "categories": [
@@ -7312,6 +7352,39 @@
       "size": 1424998,
       "published": "2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "com.codeforge.plugin.ktlint.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "ktlint",
+        "en": "ktlint"
+      },
+      "summary": {
+        "de": "Prüft Kotlin-Quellen und Gradle-Skripte (*.kt, *.kts) des Projekts mit ktlint (offizieller Kotlin-Stil, Einstellungen aus .editorconfig) und formatiert auf Wunsch automatisch. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Prüft Kotlin-Quellen und Gradle-Skripte (*.kt, *.kts) des Projekts mit ktlint (offizieller Kotlin-Stil, Einstellungen aus .editorconfig) und formatiert auf Wunsch automatisch. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ktlint.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ktlint.tool.zip",
+      "sha256": "948b6a287c0f9ef8ccebf8cb1e24cd8eed80c13958009d2d191b686a3e7b6a6b",
+      "size": 910,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.license.tool",
@@ -8244,6 +8317,39 @@
       "updated": "2026-12-13"
     },
     {
+      "id": "com.codeforge.plugin.yamllint.tool",
+      "category": "tool",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "tool"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "yamllint",
+        "en": "yamllint"
+      },
+      "summary": {
+        "de": "Prüft alle YAML-Dateien des Projekts (*.yml, *.yaml – Workflows, docker-compose, Konfigurationen) mit yamllint: Syntax, doppelte Schlüssel, Einrückung, Zeilenlänge, Wahrheitswerte. Konfiguration aus .yamllint im Projekt. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Prüft alle YAML-Dateien des Projekts (*.yml, *.yaml – Workflows, docker-compose, Konfigurationen) mit yamllint: Syntax, doppelte Schlüssel, Einrückung, Zeilenlänge, Wahrheitswerte. Konfiguration aus .yamllint im Projekt. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [
+        "shell"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.yamllint.tool-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.yamllint.tool.zip",
+      "sha256": "6ece20deb9ecffdd9f02e19eec1a7b736e5a4178d4a9be4ef6ab128efd5f6341",
+      "size": 995,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "com.codeforge.plugin.zig-suite",
       "category": "tool",
       "categories": [
@@ -8366,6 +8472,53 @@
       "size": 27058,
       "published": "2026-11-20",
       "updated": "2026-11-20"
+    },
+    {
+      "id": "com.codeforge.plugin.editorconfig.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/formatting"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "editorconfig",
+        "indentation",
+        "whitespace",
+        "line-endings",
+        "formatting"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "EditorConfig",
+        "en": "EditorConfig"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von EditorConfig for VS Code (EditorConfig.EditorConfig, MIT): liest die .editorconfig-Dateien des Projekts (Glob-Muster, root, unset). Beim Öffnen einer Datei stellt es Tabulatorbreite und echte Tabulatoren des Editors passend ein und danach wieder zurück; beim Speichern korrigiert es Zeilenenden (LF/CRLF), Leerraum am Zeilenende und die letzte Zeile. Statusleiste zeigt die wirksamen Regeln, Befehl legt eine Vorlage an.",
+        "en": "Nach dem Vorbild von EditorConfig for VS Code (EditorConfig.EditorConfig, MIT): liest die .editorconfig-Dateien des Projekts (Glob-Muster, root, unset). Beim Öffnen einer Datei stellt es Tabulatorbreite und echte Tabulatoren des Editors passend ein und danach wieder zurück; beim Speichern korrigiert es Zeilenenden (LF/CRLF), Leerraum am Zeilenende und die letzte Zeile. Statusleiste zeigt die wirksamen Regeln, Befehl legt eine Vorlage an."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "files.write",
+        "settings.read",
+        "settings.write",
+        "commands",
+        "file-events",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.editorconfig.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.editorconfig.code.zip",
+      "sha256": "2e41bf81ae465d67370508e153c91e394a3b9ccc645dbffe4ae86bb9a2f1bcbe",
+      "size": 24231,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.error-lens.code",
@@ -8628,6 +8781,51 @@
       "size": 72099,
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    {
+      "id": "com.codeforge.plugin.local-history.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/vcs"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "history",
+        "local-history",
+        "backup",
+        "diff",
+        "restore",
+        "undo"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Lokale Historie",
+        "en": "Lokale Historie"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Local History (xyz.local-history, MIT): legt bei jedem Speichern automatisch einen Stand der Datei an – außerhalb des Projekts, ohne Git – und zeigt die Stände der aktiven Datei in der Seitenleiste „Historie“: Zeit, Größe, Änderungen bis jetzt, Diff mit Zeilennummern und Wiederherstellen (der jetzige Inhalt bleibt dabei als Stand erhalten). Anzahl, Alter, Dateigröße und ausgeschlossene Ordner einstellbar.",
+        "en": "Nach dem Vorbild von Local History (xyz.local-history, MIT): legt bei jedem Speichern automatisch einen Stand der Datei an – außerhalb des Projekts, ohne Git – und zeigt die Stände der aktiven Datei in der Seitenleiste „Historie“: Zeit, Größe, Änderungen bis jetzt, Diff mit Zeilennummern und Wiederherstellen (der jetzige Inhalt bleibt dabei als Stand erhalten). Anzahl, Alter, Dateigröße und ausgeschlossene Ordner einstellbar."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "files.write",
+        "commands",
+        "file-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.local-history.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.local-history.code.zip",
+      "sha256": "5c332ffdcd53f060481daa8d446305cdb129a9e9a753ceafe73d04d932dbcffb",
+      "size": 48429,
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     },
     {
       "id": "com.codeforge.plugin.markdown-preview.code",
@@ -9370,6 +9568,13 @@
       }
     },
     {
+      "id": "editors/formatting",
+      "title": {
+        "de": "Formatting",
+        "en": "Formatting"
+      }
+    },
+    {
       "id": "git",
       "title": {
         "de": "Git",
@@ -9409,6 +9614,13 @@
       "title": {
         "de": "Web",
         "en": "Web"
+      }
+    },
+    {
+      "id": "tools/vcs",
+      "title": {
+        "de": "Vcs",
+        "en": "Vcs"
       }
     }
   ],

@@ -8053,22 +8053,22 @@
         "en": "ktlint"
       },
       "summary": {
-        "de": "Prüft Kotlin-Quellen und Gradle-Skripte (*.kt, *.kts) des Projekts mit ktlint (offizieller Kotlin-Stil, Einstellungen aus .editorconfig) und formatiert auf Wunsch automatisch. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
-        "en": "Prüft Kotlin-Quellen und Gradle-Skripte (*.kt, *.kts) des Projekts mit ktlint (offizieller Kotlin-Stil, Einstellungen aus .editorconfig) und formatiert auf Wunsch automatisch. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
+        "de": "Prüft Kotlin-Quellen und Gradle-Skripte (*.kt, *.kts) des Projekts mit ktlint (offizieller Kotlin-Stil, Einstellungen aus .editorconfig) und formatiert auf Wunsch automatisch. ktlint kommt als JAR von Maven Central (SHA-256 geprüft) und läuft mit OpenJDK 21. Befehle im PT-Menü des Dateibaums (Berechtigung shell).",
+        "en": "Prüft Kotlin-Quellen und Gradle-Skripte (*.kt, *.kts) des Projekts mit ktlint (offizieller Kotlin-Stil, Einstellungen aus .editorconfig) und formatiert auf Wunsch automatisch. ktlint kommt als JAR von Maven Central (SHA-256 geprüft) und läuft mit OpenJDK 21. Befehle im PT-Menü des Dateibaums (Berechtigung shell)."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ktlint.tool-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.ktlint.tool-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.ktlint.tool.zip",
-      "sha256": "948b6a287c0f9ef8ccebf8cb1e24cd8eed80c13958009d2d191b686a3e7b6a6b",
-      "size": 910,
+      "sha256": "49e44fcc39be77861196c0b79654fc40e93c31bf236f92196b3a16b0fb4092d3",
+      "size": 1182,
       "published": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
     },
     {
       "id": "com.codeforge.plugin.license.tool",

@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-17T03:15:06Z",
+ "updated": "2026-12-17T08:03:51Z",
  "totals": {
-  "downloads": 2759,
+  "downloads": 2774,
   "ratings": 0
  },
  "items": {
@@ -130,7 +130,7 @@
    "downloads": 11
   },
   "com.codeforge.plugin.aurora.icons": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.coral.icons": {
    "downloads": 13
@@ -343,7 +343,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.dart.snippets": {
-   "downloads": 19
+   "downloads": 20
   },
   "com.codeforge.plugin.elixir.snippets": {
    "downloads": 1
@@ -400,7 +400,7 @@
    "downloads": 15
   },
   "com.codeforge.plugin.angular.lsp": {
-   "downloads": 1
+   "downloads": 2
   },
   "com.codeforge.plugin.bash-language-server.lsp": {
    "downloads": 13
@@ -409,7 +409,7 @@
    "downloads": 18
   },
   "com.codeforge.plugin.dart.lsp": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.gopls.lsp": {
    "downloads": 8
@@ -418,7 +418,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.harper.lsp": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.java-language-server.lsp": {
    "downloads": 8
@@ -427,7 +427,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.kmp-lsp.lsp": {
-   "downloads": 22
+   "downloads": 23
   },
   "com.codeforge.plugin.kotlin-language-server.lsp": {
    "downloads": 14
@@ -520,25 +520,25 @@
    "downloads": 20
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-banking-wallet.template": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.flutter-counter.template": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.flutter-food-delivery.template": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.flutter-retail-pos.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-team-chat.template": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-widget-catalog.template": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.jvm-cli.template": {
    "downloads": 6
@@ -643,7 +643,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.flutter-full.bundle": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.go-pack.bundle": {
    "downloads": 3
@@ -703,7 +703,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.flutter-sdk.tool": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.flutter-suite": {
    "downloads": 0
@@ -873,6 +873,9 @@
   "com.codeforge.plugin.github-actions.code": {
    "downloads": 2
   },
+  "com.codeforge.plugin.github-prs.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.gradle-tasks.code": {
    "downloads": 29
   },
@@ -903,6 +906,9 @@
   "com.codeforge.plugin.markdown-preview.code": {
    "downloads": 14
   },
+  "com.codeforge.plugin.markdown-tools.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.media-viewer.code": {
    "downloads": 1
   },
@@ -912,6 +918,12 @@
   "com.codeforge.plugin.office-viewer.code": {
    "downloads": 1
   },
+  "com.codeforge.plugin.partial-diff.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.paste-image.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.path-intellisense.code": {
    "downloads": 1
   },
@@ -919,6 +931,9 @@
    "downloads": 1
   },
   "com.codeforge.plugin.plantuml-preview.code": {
+   "downloads": 0
+  },
+  "com.codeforge.plugin.project-colors.code": {
    "downloads": 0
   },
   "com.codeforge.plugin.project-manager.code": {
@@ -933,6 +948,9 @@
   "com.codeforge.plugin.rainbow-brackets.code": {
    "downloads": 1
   },
+  "com.codeforge.plugin.regex-tester.code": {
+   "downloads": 0
+  },
   "com.codeforge.plugin.rest-client.code": {
    "downloads": 3
   },
@@ -941,6 +959,9 @@
   },
   "com.codeforge.plugin.session-stats.code": {
    "downloads": 19
+  },
+  "com.codeforge.plugin.sftp-sync.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.sqlite-viewer.code": {
    "downloads": 6

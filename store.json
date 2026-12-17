@@ -8019,10 +8019,10 @@
         "en": "Kotlin Suite"
       },
       "summary": {
-        "de": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp oder Kotlin Language Server – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“.",
-        "en": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp oder Kotlin Language Server – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“."
+        "de": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“.",
+        "en": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8030,12 +8030,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kotlin-suite.zip",
-      "sha256": "aeb2b006232f4a7925034fa7567ad5951725cf24cb7d69803e60c7afdac187bc",
-      "size": 1424998,
+      "sha256": "5b647606f74cf646f7d4c0892a27440ba6af06744be874ccfd2e657708ca189c",
+      "size": 1428921,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-17"
     },
     {
       "id": "com.codeforge.plugin.ktlint.tool",

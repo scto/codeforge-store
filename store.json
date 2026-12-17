@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "categories": [
     {
       "id": "plugin",
@@ -9880,6 +9880,51 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.github-prs.code",
+      "category": "plugin",
+      "categories": [
+        "git",
+        "git/github"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "github",
+        "pull-request",
+        "issues",
+        "review",
+        "pr",
+        "checkout"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "GitHub Pull Requests und Issues",
+        "en": "GitHub Pull Requests und Issues"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse.",
+        "en": "Nach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "network",
+        "files.read",
+        "shell",
+        "commands",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-prs.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.github-prs.code.zip",
+      "sha256": "c764b51063281adec0ac9ff450bb249920d81f3c9ebc6761df8003c21725cf85",
+      "size": 56908,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
       "id": "com.codeforge.plugin.gradle-tasks.code",
       "category": "plugin",
       "categories": [
@@ -10317,6 +10362,48 @@
       "updated": "2026-11-20"
     },
     {
+      "id": "com.codeforge.plugin.markdown-tools.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/productivity"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "markdown",
+        "toc",
+        "table",
+        "format",
+        "checklist",
+        "all-in-one"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Markdown-Werkzeuge",
+        "en": "Markdown-Werkzeuge"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Markdown All in One: erzeugt und aktualisiert ein Inhaltsverzeichnis mit GitHub-Ankern zwischen <!-- toc --> und <!-- tocstop -->, richtet Tabellen spaltenweise aus (auch mit :--- / :---: / ---:), nummeriert geordnete Listen neu, schaltet Aufgaben (- [ ] / - [x]) und Listenpunkte um und setzt Fett, Kursiv, Code oder Links um die Auswahl. Alles als Aktionen im Editor für .md-Dateien und über die Befehlspalette.",
+        "en": "Nach dem Vorbild von Markdown All in One: erzeugt und aktualisiert ein Inhaltsverzeichnis mit GitHub-Ankern zwischen <!-- toc --> und <!-- tocstop -->, richtet Tabellen spaltenweise aus (auch mit :--- / :---: / ---:), nummeriert geordnete Listen neu, schaltet Aufgaben (- [ ] / - [x]) und Listenpunkte um und setzt Fett, Kursiv, Code oder Links um die Auswahl. Alles als Aktionen im Editor für .md-Dateien und über die Befehlspalette."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "editor",
+        "commands",
+        "file-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-tools.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdown-tools.code.zip",
+      "sha256": "ed73596d7edb210cfe44e2b0464cb185bb1a23a3fc68696b693ac88ad65525d5",
+      "size": 19598,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
       "id": "com.codeforge.plugin.media-viewer.code",
       "category": "plugin",
       "categories": [
@@ -10443,6 +10530,91 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.partial-diff.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/compare"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "diff",
+        "compare",
+        "selection",
+        "clipboard",
+        "partial-diff"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Teilvergleich",
+        "en": "Teilvergleich"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Partial Diff: vergleicht zwei Textstellen statt ganzer Dateien – eine gemerkte Auswahl mit der aktuellen Auswahl (auch aus einer anderen Datei), eine Auswahl mit der Zwischenablage oder zwei frei eingefügte Texte. Zeigt einen zeilenweisen Diff mit Zeilennummern, Zählern für hinzugefügte und entfernte Zeilen und wahlweise ohne Leerzeichen-Unterschiede. Über die Befehlspalette und als Aktionen auf markiertem Text.",
+        "en": "Nach dem Vorbild von Partial Diff: vergleicht zwei Textstellen statt ganzer Dateien – eine gemerkte Auswahl mit der aktuellen Auswahl (auch aus einer anderen Datei), eine Auswahl mit der Zwischenablage oder zwei frei eingefügte Texte. Zeigt einen zeilenweisen Diff mit Zeilennummern, Zählern für hinzugefügte und entfernte Zeilen und wahlweise ohne Leerzeichen-Unterschiede. Über die Befehlspalette und als Aktionen auf markiertem Text."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.partial-diff.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.partial-diff.code.zip",
+      "sha256": "5558bedd6399b3d36e661f45c04f8c10b227c7e5c1ac16743c42c832a282c56a",
+      "size": 28997,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "com.codeforge.plugin.paste-image.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/productivity"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "markdown",
+        "image",
+        "paste",
+        "clipboard",
+        "screenshot",
+        "assets"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Bild einfügen",
+        "en": "Bild einfügen"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Paste Image: speichert ein Bild aus der Zwischenablage oder aus der Galerie/Dateiauswahl im Projekt (Standard: docs/images bzw. assets/images neben der Datei) und fügt an der Cursorposition den passenden Verweis ein – Markdown ![alt](pfad), HTML <img>, AsciiDoc image:: oder reStructuredText .. image::, je nach Dateityp. Dateiname aus Vorlage mit Datum und Uhrzeit, relativer Pfad zur aktuellen Datei.",
+        "en": "Nach dem Vorbild von Paste Image: speichert ein Bild aus der Zwischenablage oder aus der Galerie/Dateiauswahl im Projekt (Standard: docs/images bzw. assets/images neben der Datei) und fügt an der Cursorposition den passenden Verweis ein – Markdown ![alt](pfad), HTML <img>, AsciiDoc image:: oder reStructuredText .. image::, je nach Dateityp. Dateiname aus Vorlage mit Datum und Uhrzeit, relativer Pfad zur aktuellen Datei."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "files.write",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.paste-image.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.paste-image.code.zip",
+      "sha256": "93e1105264dfceb8fbb640d88d9ffde5ee42564c2ee037c63d1d2e963f6855d8",
+      "size": 22670,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
       "id": "com.codeforge.plugin.path-intellisense.code",
       "category": "plugin",
       "categories": [
@@ -10562,6 +10734,52 @@
       "size": 14080,
       "published": "2026-12-16",
       "updated": "2026-12-16"
+    },
+    {
+      "id": "com.codeforge.plugin.project-colors.code",
+      "category": "plugin",
+      "categories": [
+        "themes",
+        "themes/workbench"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "peacock",
+        "color",
+        "project",
+        "workspace",
+        "theme",
+        "status-bar"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Projektfarben",
+        "en": "Projektfarben"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Peacock: jedes Projekt bekommt eine eigene Farbe, damit man mehrere offene Projekte nicht verwechselt. Die Statusleiste zeigt Farbmarke und Projektnamen (Antippen wählt die Farbe neu); auf Wunsch merkt sich das Plugin je Projekt ein Farbschema der App und schaltet beim Öffnen des Projekts darauf um. Die Zuordnung liegt in .codeforge/project-color.json im Projekt und lässt sich mit Git teilen.",
+        "en": "Nach dem Vorbild von Peacock: jedes Projekt bekommt eine eigene Farbe, damit man mehrere offene Projekte nicht verwechselt. Die Statusleiste zeigt Farbmarke und Projektnamen (Antippen wählt die Farbe neu); auf Wunsch merkt sich das Plugin je Projekt ein Farbschema der App und schaltet beim Öffnen des Projekts darauf um. Die Zuordnung liegt in .codeforge/project-color.json im Projekt und lässt sich mit Git teilen."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read",
+        "files.write",
+        "settings.read",
+        "settings.write",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.project-colors.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.project-colors.code.zip",
+      "sha256": "38e381ad0522d26aa3a68883d6d3d7ec0dbeafab8d56e2fdecef0c86517c74cf",
+      "size": 12253,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "id": "com.codeforge.plugin.project-manager.code",
@@ -10727,6 +10945,48 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "com.codeforge.plugin.regex-tester.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/text"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "regex",
+        "regexp",
+        "regular-expression",
+        "test",
+        "replace",
+        "kotlin"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Regex-Tester",
+        "en": "Regex-Tester"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von Regex Previewer und regex101: testet einen regulären Ausdruck live an Beispieltext (vorbelegt mit der Auswahl im Editor). Zeigt alle Treffer hervorgehoben, jede Gruppe mit Nummer, Name und Position, eine Vorschau für Ersetzen mit $1/${name} und den fertigen Code für Kotlin, Java, Dart und JavaScript zum Kopieren oder Einfügen. Optionen: Groß-/Kleinschreibung ignorieren, mehrzeilig (^/$ je Zeile), Punkt passt auf Zeilenumbruch, Kommentare.",
+        "en": "Nach dem Vorbild von Regex Previewer und regex101: testet einen regulären Ausdruck live an Beispieltext (vorbelegt mit der Auswahl im Editor). Zeigt alle Treffer hervorgehoben, jede Gruppe mit Nummer, Name und Position, eine Vorschau für Ersetzen mit $1/${name} und den fertigen Code für Kotlin, Java, Dart und JavaScript zum Kopieren oder Einfügen. Optionen: Groß-/Kleinschreibung ignorieren, mehrzeilig (^/$ je Zeile), Punkt passt auf Zeilenumbruch, Kommentare."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "commands"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.regex-tester.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.regex-tester.code.zip",
+      "sha256": "3eb59b9cfefb2a39f239e95283d403e97bfc2b5b85808a51476539adb78c4200",
+      "size": 34312,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
       "id": "com.codeforge.plugin.rest-client.code",
       "category": "plugin",
       "categories": [
@@ -10855,6 +11115,53 @@
       "size": 8527,
       "published": "2026-11-27",
       "updated": "2026-11-27"
+    },
+    {
+      "id": "com.codeforge.plugin.sftp-sync.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/deployment"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "sftp",
+        "ssh",
+        "scp",
+        "rsync",
+        "upload",
+        "deploy",
+        "remote"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "SFTP-Sync",
+        "en": "SFTP-Sync"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von SFTP (Natizyskunk): lädt die aktuelle Datei, ihren Ordner oder das ganze Projekt per SSH auf einen Server hoch und holt sie zurück – mit rsync (nur Änderungen, Ausschlüsse wie build/ und .git/) oder scp, wenn rsync fehlt. Ziel, Benutzer, Port und Schlüssel stehen in den Einstellungen oder je Projekt in .codeforge/sftp.json. Die Übertragung läuft im Terminal, damit Fortschritt, Host-Bestätigung und Schlüssel-Passphrase sichtbar sind. Optional automatisch hochladen beim Speichern.",
+        "en": "Nach dem Vorbild von SFTP (Natizyskunk): lädt die aktuelle Datei, ihren Ordner oder das ganze Projekt per SSH auf einen Server hoch und holt sie zurück – mit rsync (nur Änderungen, Ausschlüsse wie build/ und .git/) oder scp, wenn rsync fehlt. Ziel, Benutzer, Port und Schlüssel stehen in den Einstellungen oder je Projekt in .codeforge/sftp.json. Die Übertragung läuft im Terminal, damit Fortschritt, Host-Bestätigung und Schlüssel-Passphrase sichtbar sind. Optional automatisch hochladen beim Speichern."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "editor",
+        "files.read",
+        "shell",
+        "file-events",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.sftp-sync.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.sftp-sync.code.zip",
+      "sha256": "cbf5c4c2607a35db3a078a84e55b767957e18126e24ff574a4389ad2da2511e8",
+      "size": 18109,
+      "published": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "id": "com.codeforge.plugin.sqlite-viewer.code",
@@ -11472,6 +11779,13 @@
       }
     },
     {
+      "id": "editors/compare",
+      "title": {
+        "de": "Compare",
+        "en": "Compare"
+      }
+    },
+    {
       "id": "editors/completion",
       "title": {
         "de": "Completion",
@@ -11528,6 +11842,13 @@
       }
     },
     {
+      "id": "themes/workbench",
+      "title": {
+        "de": "Workbench",
+        "en": "Workbench"
+      }
+    },
+    {
       "id": "tools/assets",
       "title": {
         "de": "Assets",
@@ -11539,6 +11860,13 @@
       "title": {
         "de": "Dependencies",
         "en": "Dependencies"
+      }
+    },
+    {
+      "id": "tools/deployment",
+      "title": {
+        "de": "Deployment",
+        "en": "Deployment"
       }
     },
     {

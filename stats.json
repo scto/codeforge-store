@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-17T14:55:21Z",
+ "updated": "2026-12-18T01:10:13Z",
  "totals": {
-  "downloads": 2784,
+  "downloads": 2800,
   "ratings": 0
  },
  "items": {
@@ -664,16 +664,16 @@
    "downloads": 2
   },
   "com.codeforge.plugin.actionlint.tool": {
-   "downloads": 1
+   "downloads": 2
   },
   "com.codeforge.plugin.agp9-migrate.tool": {
-   "downloads": 17
+   "downloads": 18
   },
   "com.codeforge.plugin.aidl-suite": {
    "downloads": 2
   },
   "com.codeforge.plugin.androidx-migrate.tool": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.astro-suite": {
    "downloads": 0
@@ -688,7 +688,7 @@
    "downloads": 7
   },
   "com.codeforge.plugin.cspell-de.tool": {
-   "downloads": 1
+   "downloads": 2
   },
   "com.codeforge.plugin.css-suite": {
    "downloads": 0
@@ -733,7 +733,7 @@
    "downloads": 3
   },
   "com.codeforge.plugin.kotlin-suite": {
-   "downloads": 11
+   "downloads": 15
   },
   "com.codeforge.plugin.ktlint.tool": {
    "downloads": 3
@@ -784,7 +784,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.sql-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.svelte-suite": {
    "downloads": 0
@@ -799,7 +799,7 @@
    "downloads": 12
   },
   "com.codeforge.plugin.vscode-import.tool": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.vue-suite": {
    "downloads": 0
@@ -847,7 +847,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.data-viewer.code": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.drawio-editor.code": {
    "downloads": 2
@@ -931,10 +931,10 @@
    "downloads": 1
   },
   "com.codeforge.plugin.plantuml-preview.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.project-colors.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.project-manager.code": {
    "downloads": 2
@@ -958,10 +958,10 @@
    "downloads": 9
   },
   "com.codeforge.plugin.session-stats.code": {
-   "downloads": 19
+   "downloads": 20
   },
   "com.codeforge.plugin.sftp-sync.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.sqlite-viewer.code": {
    "downloads": 6
@@ -973,7 +973,7 @@
    "downloads": 2
   },
   "com.codeforge.plugin.text-tools.code": {
-   "downloads": 21
+   "downloads": 22
   },
   "com.codeforge.plugin.todo-highlight.code": {
    "downloads": 2

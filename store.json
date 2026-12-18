@@ -8515,7 +8515,7 @@
         "de": "Rust komplett: Rust-Toolchain 1.99.1 (rustc, cargo, rustfmt, rust-analyzer, clang als Linker), rust-analyzer, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, rustfmt sowie Befehle für cargo und Einstellungen unter „Sprachen“.",
         "en": "Rust komplett: Rust-Toolchain 1.99.1 (rustc, cargo, rustfmt, rust-analyzer, clang als Linker), rust-analyzer, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, rustfmt sowie Befehle für cargo und Einstellungen unter „Sprachen“."
       },
-      "version": "1.6.0",
+      "version": "1.6.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8523,10 +8523,10 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-suite-1.6.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-suite-1.6.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rust-suite.zip",
-      "sha256": "f19f2006b7603f0f5b8efc9033747e71b53fe8364b6b674b5499840a2f9dfe99",
-      "size": 514661,
+      "sha256": "7e6bf194ecca2a803af15647c6310933ed3e4d3bb2bbd622dfcb7d9cd4a332cb",
+      "size": 514668,
       "published": "2026-12-13",
       "updated": "2026-12-18"
     },

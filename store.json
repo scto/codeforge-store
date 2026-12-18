@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "plugin",
@@ -7202,7 +7202,7 @@
         "de": "AIDL komplett: eigener Sprachserver aidl-lsp (Rust, im Plugin für arm64-v8a, armeabi-v7a und x86_64 enthalten) mit Fehlerprüfung (Richtungsangaben in/out/inout, oneway-Regeln, doppelte Methoden, fehlende Imports), Schnellkorrekturen und Sprung zur Definition über Dateigrenzen; TextMate-Grammatik, Snippets (Interface, Callback, Parcelable, Enum, Union) und Befehle.",
         "en": "AIDL komplett: eigener Sprachserver aidl-lsp (Rust, im Plugin für arm64-v8a, armeabi-v7a und x86_64 enthalten) mit Fehlerprüfung (Richtungsangaben in/out/inout, oneway-Regeln, doppelte Methoden, fehlende Imports), Schnellkorrekturen und Sprung zur Definition über Dateigrenzen; TextMate-Grammatik, Snippets (Interface, Callback, Parcelable, Enum, Union) und Befehle."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7210,12 +7210,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.aidl-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.aidl-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.aidl-suite.zip",
-      "sha256": "9db134f73872fdb15077b8f16d48beb9362248431cf3ad35a01ef1c28a8a239d",
-      "size": 4566749,
+      "sha256": "df573bbfe3c8d81d7033b1dfddb3fece942e52380649115c65e369a7bdf11b99",
+      "size": 4595046,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.androidx-migrate.tool",
@@ -7279,7 +7279,7 @@
         "de": "Astro komplett: der Astro Language Server aus den Astro Language Tools (Frontmatter, Komponenten, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (mit Prettier im Projekt) und Befehle für create-astro, Dev-Server und astro check.",
         "en": "Astro komplett: der Astro Language Server aus den Astro Language Tools (Frontmatter, Komponenten, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (mit Prettier im Projekt) und Befehle für create-astro, Dev-Server und astro check."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7287,12 +7287,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.astro-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.astro-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.astro-suite.zip",
-      "sha256": "5830c38db6aa414ce151fa1bec4704509e771479a2dc40a3686258696cb797de",
-      "size": 59385,
+      "sha256": "3cb41745d045d4933870abefde23ce5824276ac2df3ad0ea5a8f12471d65edab",
+      "size": 59431,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.bash-suite",
@@ -7321,7 +7321,7 @@
         "de": "Bash komplett: bash-language-server mit ShellCheck, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Skriptkopf, Schleifen, getopts, Funktionen), shfmt als Formatierer, Befehle zum Ausführen und Prüfen sowie Einstellungen unter „Sprachen“.",
         "en": "Bash komplett: bash-language-server mit ShellCheck, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Skriptkopf, Schleifen, getopts, Funktionen), shfmt als Formatierer, Befehle zum Ausführen und Prüfen sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7329,12 +7329,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.bash-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.bash-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.bash-suite.zip",
-      "sha256": "e0054f8dfbcc270c32e514d8ccd5eedb553535db121080e5beeeae967ba713f9",
-      "size": 799937,
+      "sha256": "2b7e75f8db555a042780edf792e3c9566f98c9b54fcc41ef44c68cd75192860f",
+      "size": 800010,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.catalog-migrate.tool",
@@ -7400,7 +7400,7 @@
         "de": "C und C++ komplett: clangd (Sprachserver), Tree-sitter-Parser und Queries für beide Sprachen, TextMate-Grammatiken, Snippets, clang-format als Formatierer, Befehle für CMake, compile_commands.json und Einzeldateien sowie Einstellungen unter „Sprachen“.",
         "en": "C und C++ komplett: clangd (Sprachserver), Tree-sitter-Parser und Queries für beide Sprachen, TextMate-Grammatiken, Snippets, clang-format als Formatierer, Befehle für CMake, compile_commands.json und Einzeldateien sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7408,12 +7408,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.cpp-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.cpp-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.cpp-suite.zip",
-      "sha256": "c0a9b4c0a33c9a26054d8fe0212e52a22f13e6e6d62ae360469c4cf3940c2ac3",
-      "size": 2309431,
+      "sha256": "e044c2642912e16815d8c97d509a7d362228f01e46729c4af26859cbe058d6f4",
+      "size": 2309480,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.cspell-de.tool",
@@ -7477,7 +7477,7 @@
         "de": "CSS, SCSS und Less komplett: der CSS-Sprachserver aus VS Code (vscode-langservers-extracted), Tree-sitter-Parser für CSS und SCSS, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für Sass und Stylelint sowie Einstellungen unter „Sprachen“.",
         "en": "CSS, SCSS und Less komplett: der CSS-Sprachserver aus VS Code (vscode-langservers-extracted), Tree-sitter-Parser für CSS und SCSS, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für Sass und Stylelint sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7485,12 +7485,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.css-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.css-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.css-suite.zip",
-      "sha256": "5c1cdbff0ee540bde81f1ee4912796c80cf9dfebdc22fd15139036ee9c52ecd6",
-      "size": 251865,
+      "sha256": "f7633c9479fca744383996e4dfbf55b77b341944c019944d0bed288ae3a110e3",
+      "size": 251933,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.dart-suite",
@@ -7517,7 +7517,7 @@
         "de": "Dart und Flutter komplett: Dart Analysis Server, Tree-sitter-Parser und Queries, TextMate-Grammatik, Flutter-Snippets, dart format, Befehle für pub get, Tests, Analyse und Flutter-Build im Terminal sowie Einstellungen unter „Sprachen“.",
         "en": "Dart und Flutter komplett: Dart Analysis Server, Tree-sitter-Parser und Queries, TextMate-Grammatik, Flutter-Snippets, dart format, Befehle für pub get, Tests, Analyse und Flutter-Build im Terminal sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7525,12 +7525,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.dart-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.dart-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.dart-suite.zip",
-      "sha256": "e913b83e4e067f5a58bab88485db035ec2283a06b3d46c8af9a4fc0c9239b8d4",
-      "size": 533361,
+      "sha256": "47a093cde9d765d631b13c92aaf9aded669dae35d383d7d0a1ceb975245d27c5",
+      "size": 533409,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.debugger.feature",
@@ -7593,7 +7593,7 @@
         "de": "Dockerfile komplett: der Dockerfile-Sprachserver aus VS Code (dockerfile-language-server-nodejs: Vervollständigung, Prüfung, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik und Snippets. Docker selbst läuft auf Android nicht – die Suite dient zum Schreiben und Prüfen.",
         "en": "Dockerfile komplett: der Dockerfile-Sprachserver aus VS Code (dockerfile-language-server-nodejs: Vervollständigung, Prüfung, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik und Snippets. Docker selbst läuft auf Android nicht – die Suite dient zum Schreiben und Prüfen."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7601,12 +7601,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.dockerfile-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.dockerfile-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.dockerfile-suite.zip",
-      "sha256": "9b84bc7920648ff323d145fd33b1250fbc50783b1fcc6efe441d14b97b50b0f5",
-      "size": 89512,
+      "sha256": "3cb227b454d3162412d554067d436d4a172f1b4289ca885ea2a753c045264706",
+      "size": 89578,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.flutter-sdk.tool",
@@ -7669,7 +7669,7 @@
         "de": "Alles für Flutter in einem Schritt: Flutter SDK (Flutter 3.47.8 + Dart), Dart Analysis Server, Tree-sitter-Bibliothek und Queries, TextMate-Grammatik, Dart- und Flutter-Snippets, dart format sowie 7 Flutter-Projektvorlagen (Zähler, Login, Banking, Essenslieferung, Kasse, Team-Chat, Widget-Katalog mit rund 250 Screens) und Befehle für pub, Analyse, Tests und Builds.",
         "en": "Alles für Flutter in einem Schritt: Flutter SDK (Flutter 3.47.8 + Dart), Dart Analysis Server, Tree-sitter-Bibliothek und Queries, TextMate-Grammatik, Dart- und Flutter-Snippets, dart format sowie 7 Flutter-Projektvorlagen (Zähler, Login, Banking, Essenslieferung, Kasse, Team-Chat, Widget-Katalog mit rund 250 Screens) und Befehle für pub, Analyse, Tests und Builds."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7677,12 +7677,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.flutter-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.flutter-suite.zip",
-      "sha256": "64f6386e75357a32a6099c0e8b0dff207c53c52410230257a269a45b155f445a",
-      "size": 1739575,
+      "sha256": "7a80cb00c54d755b32f50de5790b39dc39ebee81f36ffbdaa65b50ccf3d876c4",
+      "size": 1739609,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.format-all.tool",
@@ -7777,7 +7777,7 @@
         "de": "Go komplett: gopls (wie in VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, gofmt als Formatierer, Befehle für go run/build/test/vet/mod sowie Einstellungen unter „Sprachen“.",
         "en": "Go komplett: gopls (wie in VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, gofmt als Formatierer, Befehle für go run/build/test/vet/mod sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7785,12 +7785,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.go-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.go-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.go-suite.zip",
-      "sha256": "2d3a39737fc9ad268be8ca3cc7a2384e9b0a1c1272963f5d04c3628c90384446",
-      "size": 182765,
+      "sha256": "a265449095ff72ac40a4d1a8f60ab2a8924326fc6f9c0a3de8dfc4a395e30173",
+      "size": 182811,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.gradle-suite",
@@ -7819,7 +7819,7 @@
         "de": "Gradle-Build-Skripte (.gradle) komplett: der Gradle Language Server aus VS Code (Vervollständigung von Plugins, Abhängigkeiten und DSL, Diagnosen, Gliederung, semantische Hervorhebung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets und Befehle für die üblichen Gradle-Aufgaben.",
         "en": "Gradle-Build-Skripte (.gradle) komplett: der Gradle Language Server aus VS Code (Vervollständigung von Plugins, Abhängigkeiten und DSL, Diagnosen, Gliederung, semantische Hervorhebung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets und Befehle für die üblichen Gradle-Aufgaben."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7827,12 +7827,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gradle-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gradle-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gradle-suite.zip",
-      "sha256": "1a03705955a0f092bd755cfa151e3fea81fd9567834c50117098ae41ae9f7304",
-      "size": 411144,
+      "sha256": "d6a519b50152524114b17884d131f6e0a990d98ba59c703f853d2644de2f2a74",
+      "size": 411227,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.groovy-suite",
@@ -7860,7 +7860,7 @@
         "de": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
         "en": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.1",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7868,12 +7868,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.5.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.groovy-suite.zip",
-      "sha256": "4e5b86d7eb5a8e3931a85edba244df5d165147954c0e8cecce324617e6e86975",
-      "size": 411119,
+      "sha256": "00b067ad0e4e26fa6214f8885fa1a111ade3c2f1f29f694bd451e01b08333575",
+      "size": 411188,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.html-suite",
@@ -7901,7 +7901,7 @@
         "de": "HTML komplett: der HTML-Sprachserver aus VS Code (vscode-langservers-extracted, mit CSS und JavaScript in <style>/<script>), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für einen lokalen Server und die Prüfung sowie Einstellungen.",
         "en": "HTML komplett: der HTML-Sprachserver aus VS Code (vscode-langservers-extracted, mit CSS und JavaScript in <style>/<script>), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer, Befehle für einen lokalen Server und die Prüfung sowie Einstellungen."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7909,12 +7909,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.html-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.html-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.html-suite.zip",
-      "sha256": "37afd002744631fbc927f691e14b3f1e4868e367270659fc63c74af28fa761ec",
-      "size": 56448,
+      "sha256": "f99ab505373ab8c391c8b012ef4fb00775b50ed5e68b670699d313594533f010",
+      "size": 56533,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.java-suite",
@@ -7942,7 +7942,7 @@
         "de": "Java komplett: Sprachserver nach Wahl (Eclipse JDT LS oder java-language-server – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Android, JUnit), google-java-format, Befehle für Build, Tests und Einzeldateien sowie Einstellungen unter „Sprachen“.",
         "en": "Java komplett: Sprachserver nach Wahl (Eclipse JDT LS oder java-language-server – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Android, JUnit), google-java-format, Befehle für Build, Tests und Einzeldateien sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -7950,12 +7950,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.java-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.java-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.java-suite.zip",
-      "sha256": "ccf44e660fb83d64994f6728fba46d83a1e3194b6c9c7244bd1babe15971fcdc",
-      "size": 274632,
+      "sha256": "41fc4a8d22697ca47d2ce5aed4b58bfb9015d847e63de603d873d287a9d17bdb",
+      "size": 274678,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.json-suite",
@@ -7982,19 +7982,19 @@
         "de": "JSON komplett: light-json-lsp (Schemas, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (package.json, JSON-Schema, tsconfig), jq als Formatierer, Befehle und Einstellungen unter „Sprachen“.",
         "en": "JSON komplett: light-json-lsp (Schemas, Formatierung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (package.json, JSON-Schema, tsconfig), jq als Formatierer, Befehle und Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.1",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
         "native"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.json-suite-1.5.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.json-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.json-suite.zip",
-      "sha256": "c9b6cb686f9caf8c822d259e697d779514d5784fa8ff6ccaebd0637bace4fc45",
-      "size": 22583,
+      "sha256": "66bd81ee707c1286a329087eb08199f0cefc651330e7e7b46ed365b642e7e6c4",
+      "size": 22663,
       "published": "2026-12-13",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.kotlin-suite",
@@ -8022,7 +8022,7 @@
         "de": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“.",
         "en": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.6.1",
+      "version": "1.6.2",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8030,12 +8030,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.2.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kotlin-suite.zip",
-      "sha256": "49d98d09e6903e7031698ed128c2533b3df7c24ff007144ae7a726e69b7667a1",
-      "size": 1428908,
+      "sha256": "f9d34e0c2b12d2eb75effa1a51f513b5de44a5a91115e539c6e4b9db418f9613",
+      "size": 1428939,
       "published": "2026-12-13",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.ktlint.tool",
@@ -8128,7 +8128,7 @@
         "de": "Logs komplett: eigener Sprachserver log-lsp (Rust, im Plugin enthalten, für große Dateien gebaut) für Logcat, Stacktraces, Tombstones, ANR und Gradle-/Kotlin-Build-Logs – Abstürze als Diagnosen, Gliederung, Faltung, Hover zu Signalen und Sprung von Stack-Frames in den Quelltext; TextMate-Grammatik und Befehle.",
         "en": "Logs komplett: eigener Sprachserver log-lsp (Rust, im Plugin enthalten, für große Dateien gebaut) für Logcat, Stacktraces, Tombstones, ANR und Gradle-/Kotlin-Build-Logs – Abstürze als Diagnosen, Gliederung, Faltung, Hover zu Signalen und Sprung von Stack-Frames in den Quelltext; TextMate-Grammatik und Befehle."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8136,12 +8136,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.log-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.log-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.log-suite.zip",
-      "sha256": "255c78ff6e6f9dea9aea6652d20a42b5a69a61e5e4111a627f63039059b1c22e",
-      "size": 4605361,
+      "sha256": "503333cc57cf889c968c3b5b2624c57debd761af2376dd9cb19b58f7ad67f0b3",
+      "size": 4605454,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.lua-suite",
@@ -8170,7 +8170,7 @@
         "de": "Lua komplett: EmmyLua Analyzer (emmylua_ls, schneller Sprachserver in Rust) und luafmt – beide für Android gebaut und im Plugin enthalten, also ohne Installation –, dazu der Interpreter Lua 5.4, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Module, Klassen mit Metatabellen, LuaCATS-Annotationen) sowie Einstellungen unter „Sprachen“. Programme für arm64-v8a, armeabi-v7a und x86_64.",
         "en": "Lua komplett: EmmyLua Analyzer (emmylua_ls, schneller Sprachserver in Rust) und luafmt – beide für Android gebaut und im Plugin enthalten, also ohne Installation –, dazu der Interpreter Lua 5.4, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Module, Klassen mit Metatabellen, LuaCATS-Annotationen) sowie Einstellungen unter „Sprachen“. Programme für arm64-v8a, armeabi-v7a und x86_64."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8178,12 +8178,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lua-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lua-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.lua-suite.zip",
-      "sha256": "79a790300c92df08411905b65aad3ea3f1bfcf2f8d6b8cb12002ae0f4593900c",
-      "size": 22467449,
+      "sha256": "ff2c2556c7e9d42d2c35ee84fee05c902f4d9a5e4a1bcaa3154ecbe2c34d512b",
+      "size": 22467496,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.markdown-suite",
@@ -8213,7 +8213,7 @@
         "de": "Markdown komplett: marksman als Sprachserver (Links, Überschriften, Wiki-Links, Verweise prüfen und umbenennen; wahlweise der Markdown-Server aus VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse.",
         "en": "Markdown komplett: marksman als Sprachserver (Links, Überschriften, Wiki-Links, Verweise prüfen und umbenennen; wahlweise der Markdown-Server aus VS Code), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle für markdownlint und Inhaltsverzeichnisse."
       },
-      "version": "1.5.1",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8221,12 +8221,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-suite-1.5.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.markdown-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.markdown-suite.zip",
-      "sha256": "19e0c86c94200a282447b85a73ca0328efef5a434da01253c1508ecbdfd20744",
-      "size": 289425,
+      "sha256": "cda3bf5871c9628e14db00a1b73059cb4c5006aaf6228dcc4065bd54a0202ba6",
+      "size": 289506,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.markdownlint.tool",
@@ -8288,7 +8288,7 @@
         "de": "PHP komplett: Intelephense (der verbreitete PHP-Sprachserver aus VS Code), PHP aus den Paketen, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets sowie Befehle zum Ausführen, Prüfen, für den eingebauten Server und Composer.",
         "en": "PHP komplett: Intelephense (der verbreitete PHP-Sprachserver aus VS Code), PHP aus den Paketen, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets sowie Befehle zum Ausführen, Prüfen, für den eingebauten Server und Composer."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8296,12 +8296,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.php-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.php-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.php-suite.zip",
-      "sha256": "9dd1d108416c17ba1f2397ba29e352b81c94464227a139859dd8cb7be3f6c2ea",
-      "size": 495032,
+      "sha256": "5b3c5f89152b294f0221f39ff4e245e7929a5c76425f35811ad657869c1f9c46",
+      "size": 495095,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.project-clean.tool",
@@ -8361,7 +8361,7 @@
         "de": "Java-/Android-Properties komplett: eigener Sprachserver properties-lsp (Rust, im Plugin enthalten) mit Fehlerprüfung nach java.util.Properties (Escapes, \\uXXXX, Fortsetzungszeilen, doppelte Schlüssel), Profilen für gradle.properties und local.properties mit Vervollständigung (org.gradle.*, android.*, kotlin.*) und Schnellkorrekturen; TextMate-Grammatik, Snippets und Befehle.",
         "en": "Java-/Android-Properties komplett: eigener Sprachserver properties-lsp (Rust, im Plugin enthalten) mit Fehlerprüfung nach java.util.Properties (Escapes, \\uXXXX, Fortsetzungszeilen, doppelte Schlüssel), Profilen für gradle.properties und local.properties mit Vervollständigung (org.gradle.*, android.*, kotlin.*) und Schnellkorrekturen; TextMate-Grammatik, Snippets und Befehle."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8369,12 +8369,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.properties-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.properties-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.properties-suite.zip",
-      "sha256": "3f58211aec85c6c3ce6f2fa00e532eff1865c1a1674fe572298fe39660b87bb5",
-      "size": 4239140,
+      "sha256": "33e934bc54dbd7c3e8dde3e6650ff1cc5e8c8384c33bb0b0ad195381d7f085ae",
+      "size": 4239224,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.protobuf-suite",
@@ -8401,7 +8401,7 @@
         "de": "Protocol Buffers komplett: Sprachserver protols (Rust, im Plugin für arm64-v8a, armeabi-v7a und x86_64 enthalten) mit Vervollständigung, Diagnosen, Hover, Sprung zur Definition über Imports und Umbenennen; Formatieren mit clang-format, TextMate-Grammatik und 36 Snippets aus vscode-proto3 sowie Befehle (protoc-Prüfung, Übersicht).",
         "en": "Protocol Buffers komplett: Sprachserver protols (Rust, im Plugin für arm64-v8a, armeabi-v7a und x86_64 enthalten) mit Vervollständigung, Diagnosen, Hover, Sprung zur Definition über Imports und Umbenennen; Formatieren mit clang-format, TextMate-Grammatik und 36 Snippets aus vscode-proto3 sowie Befehle (protoc-Prüfung, Übersicht)."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8409,12 +8409,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.protobuf-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.protobuf-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.protobuf-suite.zip",
-      "sha256": "653d64c16201f47e2181f876ea2a17185712ced956444ea1aa104346d397b2c8",
-      "size": 5801592,
+      "sha256": "526e00fc9153178f145a6455752576e1d6ce56605b5d655fbac3d9a51ab41fa1",
+      "size": 5801667,
       "published": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.python-suite",
@@ -8441,7 +8441,7 @@
         "de": "Python komplett: Pyright (Sprachserver mit Typprüfung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (main, Klassen, dataclass, pytest), Ruff als Formatierer, Befehle für Ausführen, Lint, Tests, venv und pip sowie Einstellungen unter „Sprachen“.",
         "en": "Python komplett: Pyright (Sprachserver mit Typprüfung), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (main, Klassen, dataclass, pytest), Ruff als Formatierer, Befehle für Ausführen, Lint, Tests, venv und pip sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8449,12 +8449,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.python-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.python-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.python-suite.zip",
-      "sha256": "aeb58f3a952da4e1e1c69be591563ffe8319bc4068c60acdbb18eb5a5a1e03ad",
-      "size": 308154,
+      "sha256": "f619604046c1b9c5bb28ff48f3562393f327ecd4be1a093e0d518f64e11e2d04",
+      "size": 308207,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.readme.tool",
@@ -8515,7 +8515,7 @@
         "de": "Rust komplett: Rust-Toolchain 1.99.1 (rustc, cargo, rustfmt, rust-analyzer, clang als Linker), rust-analyzer, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, rustfmt sowie Befehle für cargo und Einstellungen unter „Sprachen“.",
         "en": "Rust komplett: Rust-Toolchain 1.99.1 (rustc, cargo, rustfmt, rust-analyzer, clang als Linker), rust-analyzer, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, rustfmt sowie Befehle für cargo und Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8523,12 +8523,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.rust-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.rust-suite.zip",
-      "sha256": "8fedbd9b701c6bfc92522453d3f68432152362f57b24a021bdcca5f4b8b7c644",
-      "size": 514613,
+      "sha256": "f19f2006b7603f0f5b8efc9033747e71b53fe8364b6b674b5499840a2f9dfe99",
+      "size": 514661,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.rust-toolchain.tool",
@@ -8623,7 +8623,7 @@
         "de": "Smali komplett: eigener Sprachserver smali-lsp (Rust, im Plugin enthalten) mit statischer Prüfung des Dalvik-Registermodells (.registers/.locals, Parameterregister, Wide-Paare), Labels und Formatgrenzen, Hover, Sprung zu Klassen und Membern über Dateien und Umbenennen von Labels; TextMate-Grammatik, Snippets und Befehle.",
         "en": "Smali komplett: eigener Sprachserver smali-lsp (Rust, im Plugin enthalten) mit statischer Prüfung des Dalvik-Registermodells (.registers/.locals, Parameterregister, Wide-Paare), Labels und Formatgrenzen, Hover, Sprung zu Klassen und Membern über Dateien und Umbenennen von Labels; TextMate-Grammatik, Snippets und Befehle."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8631,12 +8631,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.smali-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.smali-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.smali-suite.zip",
-      "sha256": "875825ad434f41117609942e95e0abdd8df507d12a8324a434318cfc29807ffc",
-      "size": 4766125,
+      "sha256": "800be61f4961a27f4019fc7b0992bfa6c8ea88341368779648a0a8743de0b29a",
+      "size": 4766211,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.sql-suite",
@@ -8664,7 +8664,7 @@
         "de": "SQL komplett: sql-language-server (Vervollständigung, SQLite/MySQL/PostgreSQL über .sqllsrc.json), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, sql-formatter mit Dialekt-Wahl sowie Befehle für SQLite.",
         "en": "SQL komplett: sql-language-server (Vervollständigung, SQLite/MySQL/PostgreSQL über .sqllsrc.json), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, sql-formatter mit Dialekt-Wahl sowie Befehle für SQLite."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8672,12 +8672,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.sql-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.sql-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.sql-suite.zip",
-      "sha256": "bd1679d71d1eeefce055794214b16b16480b17e1658885068cf904c98315890f",
-      "size": 3924531,
+      "sha256": "e187ee6020fe5e524aa2ee5c867e4ee552420fc7894565d611711ee8dd5e2d32",
+      "size": 3924617,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.svelte-suite",
@@ -8707,7 +8707,7 @@
         "de": "Svelte komplett: der Svelte Language Server aus den Svelte Language Tools (Markup, Skript und Stil, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (Prettier mit prettier-plugin-svelte) und Befehle für sv create, Vite und svelte-check.",
         "en": "Svelte komplett: der Svelte Language Server aus den Svelte Language Tools (Markup, Skript und Stil, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Formatieren über den Sprachserver (Prettier mit prettier-plugin-svelte) und Befehle für sv create, Vite und svelte-check."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8715,12 +8715,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svelte-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svelte-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.svelte-suite.zip",
-      "sha256": "6d16ddab27bc253b10cbd5049d67b73e0baf7d0f792b2631c0cd51bb10784d7d",
-      "size": 76220,
+      "sha256": "70685af65a70165c83d17a4f028c8b63fd487c3c7a0e636b1d357153ea39b469",
+      "size": 76266,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.toml-suite",
@@ -8747,7 +8747,7 @@
         "de": "TOML komplett: Taplo als Sprachserver (Schemas z. B. für Cargo.toml und pyproject.toml) und Formatierer, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets sowie Befehle und Einstellungen unter „Sprachen“.",
         "en": "TOML komplett: Taplo als Sprachserver (Schemas z. B. für Cargo.toml und pyproject.toml) und Formatierer, Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets sowie Befehle und Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8755,12 +8755,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.toml-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.toml-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.toml-suite.zip",
-      "sha256": "3895d977047f7b687a48ccb54a19033838196ced20ba30222cc856aebe1fa5ca",
-      "size": 46176,
+      "sha256": "b215a20459cca090629c7de0ee47fea1e20b0c8277855310610da8112c611abb",
+      "size": 46251,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.typescript-suite",
@@ -8791,7 +8791,7 @@
         "de": "TypeScript und JavaScript komplett: typescript-language-server, Tree-sitter für TypeScript und TSX/JSX, TextMate-Grammatiken, Snippets, Prettier als Formatierer, Befehle für tsc, npm und Node sowie Einstellungen unter „Sprachen“.",
         "en": "TypeScript und JavaScript komplett: typescript-language-server, Tree-sitter für TypeScript und TSX/JSX, TextMate-Grammatiken, Snippets, Prettier als Formatierer, Befehle für tsc, npm und Node sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8799,12 +8799,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.typescript-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.typescript-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.typescript-suite.zip",
-      "sha256": "08dcc1250f6093c64e886e392fedbfccfb9a952c8302f6c86c32bddee0652906",
-      "size": 1254972,
+      "sha256": "c001c0b09dee10fe31a764bc4aab5b0d169f0bfda71b36b346566d980ab10282",
+      "size": 1255020,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.unused-resources.tool",
@@ -8904,7 +8904,7 @@
         "de": "Vue komplett: der Vue Language Server aus den Vue Language Tools (Volar; Vorlagen, Skript und Stil in Single-File-Components, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer und Befehle für create-vue, Vite und vue-tsc.",
         "en": "Vue komplett: der Vue Language Server aus den Vue Language Tools (Volar; Vorlagen, Skript und Stil in Single-File-Components, TypeScript inklusive), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer und Befehle für create-vue, Vite und vue-tsc."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8912,12 +8912,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.vue-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.vue-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.vue-suite.zip",
-      "sha256": "fe6dd4e699e2996f9f750b5a301d8cdf19ef659562d40a0d05c82b136f7d9a37",
-      "size": 72714,
+      "sha256": "19fe0f6a2b813c347bf505452e80211f369b1034504ba439e38871c29e38b295",
+      "size": 72762,
       "published": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.xml-suite",
@@ -8945,19 +8945,19 @@
         "de": "XML komplett: LemMinX (Sprachserver mit Schemas), Tree-sitter-Parser und Queries, TextMate-Grammatik, Android-Snippets (Layouts, Ressourcen, Manifest), xmllint als Formatierer, Befehle und Einstellungen unter „Sprachen“.",
         "en": "XML komplett: LemMinX (Sprachserver mit Schemas), Tree-sitter-Parser und Queries, TextMate-Grammatik, Android-Snippets (Layouts, Ressourcen, Manifest), xmllint als Formatierer, Befehle und Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
         "native"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.xml-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.xml-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.xml-suite.zip",
-      "sha256": "21dfcfeef87fe86fc6f1c0ca290ebfc748d237d2ff2843c563f05f1d2810328a",
-      "size": 35918,
+      "sha256": "786dcd19c4a6201d9e01ddec8804c7ea60b8d931933205cfe2431700e902c2e8",
+      "size": 35984,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.yaml-suite",
@@ -8985,7 +8985,7 @@
         "de": "YAML komplett: yaml-language-server (Schemas für GitHub Actions, Docker Compose, Kubernetes u. a. über `# yaml-language-server: $schema=…`), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle und Einstellungen unter „Sprachen“.",
         "en": "YAML komplett: yaml-language-server (Schemas für GitHub Actions, Docker Compose, Kubernetes u. a. über `# yaml-language-server: $schema=…`), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, Prettier als Formatierer sowie Befehle und Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -8993,12 +8993,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.yaml-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.yaml-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.yaml-suite.zip",
-      "sha256": "b5ecdc3c869a55e94b016e9e2a05a4f4377dfb662f2901d53bb7b49f7ee6586f",
-      "size": 168839,
+      "sha256": "d40bb1d8450cd6a9667672c4e398cee4fe3c546198274f1159544dd53f9745f7",
+      "size": 168908,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.yamllint.tool",
@@ -9058,7 +9058,7 @@
         "de": "Zig komplett: ZLS 0.17.0 und Zig 0.17.1 (werden geladen), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, zig fmt als Formatierer, Befehle für build, run, test und init sowie Einstellungen unter „Sprachen“.",
         "en": "Zig komplett: ZLS 0.17.0 und Zig 0.17.1 (werden geladen), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets, zig fmt als Formatierer, Befehle für build, run, test und init sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -9066,12 +9066,12 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.zig-suite-1.5.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.zig-suite-1.6.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.zig-suite.zip",
-      "sha256": "efcefcaf0d70e54e307c10db75bfb5e2c6cd7da57f36e234705559d6856cb062",
-      "size": 237704,
+      "sha256": "c88380208efc6fb9ef591edd92682378fffc06157bedda21457ea9a2bab00391",
+      "size": 237738,
       "published": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-18"
     },
     {
       "id": "com.codeforge.plugin.adb-wireless.code",

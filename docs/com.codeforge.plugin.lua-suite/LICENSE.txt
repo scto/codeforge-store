@@ -1,0 +1,8 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (lua): https://github.com/tree-sitter-grammars/tree-sitter-lua – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-lua.so und Queries: aus Commit 816840c592ab973500ae9750763c707b447e7fef gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* EmmyLua Analyzer 0.25.1 (emmylua_ls, luafmt): https://github.com/EmmyLuaLs/emmylua-analyzer-rust – MIT-Lizenz; für Android (API 24, arm64-v8a, armeabi-v7a, x86_64) gebaut mit tool-plugins/suites/build_emmylua.sh.
+* Lua 5.4.7 (lua): https://www.lua.org – MIT-Lizenz (Lua.org, PUC-Rio); für Android gebaut mit tool-plugins/suites/build_lua.sh.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer sind im Plugin enthalten (siehe oben).

@@ -1,0 +1,6 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (dart): https://github.com/UserNobody14/tree-sitter-dart – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-dart.so und Queries: aus Commit 0038280b774b65c1b89ba7fec50624d8baed9fe1 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

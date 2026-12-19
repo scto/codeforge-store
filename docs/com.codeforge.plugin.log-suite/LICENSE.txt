@@ -1,0 +1,6 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (log): eigene Grammatik aus CodeForge Mobile (tool-plugins/suites/treesitter/log), gebaut mit tool-plugins/suites/build_treesitter.sh (ABI-Version 14, Android-NDK).
+* log-lsp: eigener Sprachserver aus CodeForge Mobile (lsp-servers/log-lsp, Rust: tower-lsp-server, tokio, ropey u. a., MIT/Apache-2.0); für Android (API 24, arm64-v8a, armeabi-v7a, x86_64) gebaut mit tool-plugins/suites/build_rust_lsp.sh.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer sind im Plugin enthalten (siehe oben).

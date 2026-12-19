@@ -1,0 +1,7 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (dockerfile): https://github.com/camdencheek/tree-sitter-dockerfile – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-dockerfile.so und Queries: aus Commit 971acdd908568b4531b0ba28a445bf0bb720aba5 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatik (Dockerfile): microsoft/vscode, extensions/docker/syntaxes/docker.tmLanguage.json (https://github.com/microsoft/vscode) – MIT-Lizenz.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

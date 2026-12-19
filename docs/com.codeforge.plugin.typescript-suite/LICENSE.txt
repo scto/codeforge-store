@@ -1,0 +1,10 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (typescript): https://github.com/tree-sitter/tree-sitter-typescript – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-typescript.so und Queries: aus Commit f975a621f4e7f532fe322e13c4f79495e0a7b2e7 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* Tree-sitter-Grammatik (tsx): https://github.com/tree-sitter/tree-sitter-typescript – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-tsx.so und Queries: aus Commit f975a621f4e7f532fe322e13c4f79495e0a7b2e7 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* Tree-sitter-Grammatik (tsx): https://github.com/tree-sitter/tree-sitter-typescript – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-tsx.so und Queries: aus Commit f975a621f4e7f532fe322e13c4f79495e0a7b2e7 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

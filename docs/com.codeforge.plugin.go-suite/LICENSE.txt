@@ -1,0 +1,6 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (go): https://github.com/tree-sitter/tree-sitter-go – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-go.so und Queries: aus Commit 2346a3ab1bb3857b48b29d779a1ef9799a248cd7 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

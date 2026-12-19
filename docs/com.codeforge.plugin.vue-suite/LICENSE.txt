@@ -1,0 +1,7 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (vue): https://github.com/tree-sitter-grammars/tree-sitter-vue – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-vue.so und Queries: aus Commit ce8011a414fdf8091f4e4071752efc376f4afb08 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatik (Vue): vuejs/language-tools, extensions/vscode/syntaxes/vue.tmLanguage.json (https://github.com/vuejs/language-tools) – MIT-Lizenz.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

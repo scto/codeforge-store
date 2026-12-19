@@ -1,0 +1,7 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (groovy): https://github.com/murtaza64/tree-sitter-groovy – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-groovy.so und Queries: aus Commit 2a6ddd558b6aa39c5b77d8db9fe9baf817486b2c gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* Gradle Language Server: microsoft/vscode-gradle (https://github.com/microsoft/vscode-gradle), MIT-Lizenz; Build mit stdio-Patch in scto/codeforge-tools.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

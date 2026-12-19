@@ -1,0 +1,7 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (astro): https://github.com/virchau13/tree-sitter-astro – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-astro.so und Queries: aus Commit 213f6e6973d9b456c6e50e86f19f66877e7ef0ee gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatik (Astro): withastro/language-tools, packages/vscode/syntaxes/astro.tmLanguage.json (https://github.com/withastro/language-tools) – MIT-Lizenz.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

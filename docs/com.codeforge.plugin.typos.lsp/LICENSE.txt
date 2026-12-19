@@ -1,0 +1,3 @@
+Drittsoftware in diesem Plugin
+
+* typos-lsp 0.1.59: tekumara/typos-lsp (https://github.com/tekumara/typos-lsp) – MIT-Lizenz; für Android (API 24, arm64-v8a, armeabi-v7a) gebaut mit tool-plugins/suites/build_rust_crate.sh (cargo install --locked).

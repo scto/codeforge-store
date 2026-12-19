@@ -1,0 +1,10 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (css): https://github.com/tree-sitter/tree-sitter-css – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-css.so und Queries: aus Commit dda5cfc5722c429eaba1c910ca32c2c0c5bb1a3f gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* Tree-sitter-Grammatik (scss): https://github.com/serenadeai/tree-sitter-scss – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-scss.so und Queries: aus Commit c478c6868648eff49eb04a4df90d703dc45b312a gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* Tree-sitter-Grammatik (css): https://github.com/tree-sitter/tree-sitter-css – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-css.so und Queries: aus Commit dda5cfc5722c429eaba1c910ca32c2c0c5bb1a3f gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

@@ -1,0 +1,6 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (rust): https://github.com/tree-sitter/tree-sitter-rust – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-rust.so und Queries: aus Commit 3d087c3df25286140393ddecc339208fae107149 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

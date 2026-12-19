@@ -1,0 +1,7 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (aidl): https://github.com/amaanq/tree-sitter-aidl – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-aidl.so und Queries: aus Commit cd47fab6e1240d5b93e64e91953b9a5985e50b85 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* aidl-lsp: eigener Sprachserver aus CodeForge Mobile (lsp-servers/aidl-lsp, Rust: tower-lsp-server, tokio, ropey u. a., MIT/Apache-2.0); für Android (API 24, arm64-v8a, armeabi-v7a, x86_64) gebaut mit tool-plugins/suites/build_rust_lsp.sh.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer sind im Plugin enthalten (siehe oben).

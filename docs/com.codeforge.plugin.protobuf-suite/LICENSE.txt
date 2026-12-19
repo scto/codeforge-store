@@ -1,0 +1,9 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (proto): https://github.com/coder3101/tree-sitter-proto – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-proto.so und Queries: aus Commit 68a898a1715f1b0fce0d21ae6d1f4e24c60fcb2c gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatik und Snippets: zxh0/vscode-proto3 (https://github.com/zxh0/vscode-proto3, Commit 5563d58b), MIT-Lizenz.
+* protols 0.14.1: https://github.com/coder3101/protols – MIT-Lizenz; für Android (API 24, arm64-v8a, armeabi-v7a, x86_64) gebaut mit tool-plugins/suites/build_rust_crate.sh (cargo install --locked).
+  Angepasste Abhängigkeit waitpid-any (MIT OR Apache-2.0): tool-plugins/suites/patches/waitpid-any-0.3.0, siehe PATCH.md.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer sind im Plugin enthalten (siehe oben).

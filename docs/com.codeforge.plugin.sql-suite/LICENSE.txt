@@ -1,0 +1,6 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (sql): https://github.com/DerekStride/tree-sitter-sql – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-sql.so und Queries: aus Commit 4cd7224bfcf1fee23227c4d626760341c9b26772 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

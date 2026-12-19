@@ -1,0 +1,7 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (svelte): https://github.com/tree-sitter-grammars/tree-sitter-svelte – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-svelte.so und Queries: aus Commit ae5199db47757f785e43a14b332118a5474de1a2 gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* TextMate-Grammatik (Svelte): sveltejs/language-tools, packages/svelte-vscode/syntaxes/svelte.tmLanguage.src.yaml, nach JSON gewandelt (https://github.com/sveltejs/language-tools) – MIT-Lizenz.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

@@ -1,0 +1,8 @@
+Drittsoftware in diesem Plugin
+
+* Tree-sitter-Grammatik (c): https://github.com/tree-sitter/tree-sitter-c – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-c.so: android-tree-sitter 4.3.2 (https://github.com/AndroidIDEOfficial/android-tree-sitter), LGPL-2.1; unverändert aus dem Maven-Paket com.itsaky.androidide.treesitter:tree-sitter-c.
+* Tree-sitter-Grammatik (cpp): https://github.com/tree-sitter/tree-sitter-cpp – MIT-Lizenz.
+  Native Bibliothek libtree-sitter-cpp.so: android-tree-sitter 4.3.2 (https://github.com/AndroidIDEOfficial/android-tree-sitter), LGPL-2.1; unverändert aus dem Maven-Paket com.itsaky.androidide.treesitter:tree-sitter-cpp.
+* TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
+* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).

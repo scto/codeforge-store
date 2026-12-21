@@ -8045,20 +8045,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Werkzeuge für den KI-Agenten (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben.",
         "en": "Projektvorlage für Plugin-Autoren: Werkzeuge für den KI-Agenten (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-agent-tool.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-agent-tool.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-agent-tool.template.zip",
-      "sha256": "b652dfad42610742a5d3335e64a03812b274a1eca636e6cd8b36fe1d4dae1517",
-      "size": 10946,
+      "sha256": "78fa106f594e84f4a292e78fd38136a3ba5ffc373fafed6550155b644b35bebe",
+      "size": 10947,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8084,7 +8088,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-agent-tool.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8108,20 +8112,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin mit Befehl, Menü und Ereignissen (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben.",
         "en": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin mit Befehl, Menü und Ereignissen (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-plugin.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-plugin.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-code-plugin.template.zip",
-      "sha256": "8258b33a08a87eb55c35f7227e37eb761ae5d84b1e57270c440d62e0056f42e5",
-      "size": 199896,
+      "sha256": "f81dd77a178afbbf90182265bc2f60e6ac96ca07a46693dc72d460a9d7140407",
+      "size": 254752,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8147,9 +8155,9 @@
           "date": "2026-11-25"
         }
       ],
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-code-plugin.template.svg",
-      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE",
-      "builtAt": "2026-12-13"
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
     {
       "id": "com.codeforge.plugin.plugin-code-sandbox.template",
@@ -8171,20 +8179,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin (API 5) mit Editor-Aktion, Befehl, Menüs, Tastenkürzel und Statusleiste, läuft isoliert – Store-fähig. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin (API 5) mit Editor-Aktion, Befehl, Menüs, Tastenkürzel und Statusleiste, läuft isoliert – Store-fähig. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-sandbox.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-sandbox.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-code-sandbox.template.zip",
-      "sha256": "40e338f39c12fd3a92fbbd464aee58500d8a0c606724f0ae62230816809635f9",
-      "size": 200473,
+      "sha256": "c41ef32d0313f62cba871de1dc382efd06337fac1ab10012efd3bf69994430a1",
+      "size": 255328,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8210,9 +8222,52 @@
           "date": "2026-11-25"
         }
       ],
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-code-sandbox.template.svg",
-      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE",
-      "builtAt": "2026-12-13"
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
+    },
+    {
+      "id": "com.codeforge.plugin.plugin-code-workbench.template",
+      "category": "template",
+      "categories": [
+        "templates",
+        "templates/jvm"
+      ],
+      "tags": [
+        "kotlin",
+        "template"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Plugin · Werkbank (API 9) (Projektvorlage)",
+        "en": "Plugin · Werkbank (API 9) (Projektvorlage)"
+      },
+      "summary": {
+        "de": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin mit Werkbank-Beiträgen: Befehl mit Bedingung, Kontextmenü, Farbschema mit Schrift und Formen, Layout-Vorlage, Ereignisse (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben.",
+        "en": "Projektvorlage für Plugin-Autoren: Kotlin-Plugin mit Werkbank-Beiträgen: Befehl mit Bedingung, Kontextmenü, Farbschema mit Schrift und Formen, Layout-Vorlage, Ereignisse (nur Sideload). Anpassen, mit ./gradlew packagePlugin bauen, installieren und als ZIP weitergeben."
+      },
+      "version": "1.5.0",
+      "author": "codeforge",
+      "apiVersion": 2,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-code-workbench.template-1.5.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-code-workbench.template.zip",
+      "sha256": "cd2c9da62253644ebe00740da0742f0a031d24b7634407648eb5d3098a4d1f9f",
+      "size": 256680,
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "GPL-3.0",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        }
+      ],
+      "builtAt": "2026-12-21",
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-code-workbench.template.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
     {
       "id": "com.codeforge.plugin.plugin-color-theme.template",
@@ -8234,20 +8289,24 @@
         "de": "Projektvorlage für Plugin-Autoren: App-Farbschema (Material-3-Rollen) mit TextMate-Editor-Theme. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: App-Farbschema (Material-3-Rollen) mit TextMate-Editor-Theme. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-color-theme.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-color-theme.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-color-theme.template.zip",
-      "sha256": "61cbb16d39bec2328a9ee0229c62ca12481ee2eed15a95bc4a984ffdc5ba12aa",
-      "size": 12145,
+      "sha256": "d40e1343d839bfcfa5ef0f177e579de1803d89764fe4c240d3fd7ece219df2be",
+      "size": 12146,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8273,7 +8332,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-color-theme.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8297,20 +8356,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Paket, das mehrere Plugins gemeinsam installiert. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Paket, das mehrere Plugins gemeinsam installiert. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-extension-pack.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-extension-pack.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-extension-pack.template.zip",
-      "sha256": "aedd2ba45683be03c73c18ec7c8e65edd8b56c1f094832f110e2febb03c0c409",
+      "sha256": "dcf3459446160b7545063e8c0144909c9be92ea7013c24cf4d2920eaabc602c9",
       "size": 11557,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8336,7 +8399,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-extension-pack.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8360,20 +8423,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Externer Code-Formatierer (stdin → stdout). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Externer Code-Formatierer (stdin → stdout). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-formatter.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-formatter.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-formatter.template.zip",
-      "sha256": "6a64d48868e8d600959f6dca58eca5e118cab306069272de9407e7b64298e2cc",
-      "size": 9486,
+      "sha256": "ad2cd036d5e303c3f63ddaefa4c8f07133897ebf030f15f17e15961d043f4475",
+      "size": 9487,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8399,7 +8466,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-formatter.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8423,20 +8490,24 @@
         "de": "Projektvorlage für Plugin-Autoren: TextMate-Grammatik: Syntaxfarben für einen eigenen Dateityp. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: TextMate-Grammatik: Syntaxfarben für einen eigenen Dateityp. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-grammar.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-grammar.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-grammar.template.zip",
-      "sha256": "fa4e0046bf6af406c1ea97b0cc8f1bd174e464bd359029a9a0d86c3ef4f132e6",
+      "sha256": "dd3f5ab440cbc8df8d05e5b7033efaa3bad6b2b223e8c3f53693ef5f330991c3",
       "size": 10855,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8462,7 +8533,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-grammar.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8486,20 +8557,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Datei- und Ordner-Icons nach Endung, Name und Ordner. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Datei- und Ordner-Icons nach Endung, Name und Ordner. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-icon-theme.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-icon-theme.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-icon-theme.template.zip",
-      "sha256": "43958ac5baf34b1fa10bf0d4bf64560759a46d48eb5453a4e64d73e9390017db",
+      "sha256": "676bbdda46a3ca682c194a37c4afc1d02f600f34d5c51045e3328d6c3f425933",
       "size": 11782,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8525,7 +8600,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-icon-theme.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8549,20 +8624,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Übersetzung der App-Oberfläche. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Übersetzung der App-Oberfläche. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-language-pack.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-language-pack.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-language-pack.template.zip",
-      "sha256": "7e99b42417bd6f55479dc779507c2784cec2acc46bc1e4ba469ab68cb5e8abe4",
-      "size": 9728,
+      "sha256": "1084819ecff4324782aaa3076a9edd08353da030888df7696b1fda7746d1ae58",
+      "size": 9729,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8588,7 +8667,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-language-pack.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8612,20 +8691,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Anbindung eines Language Servers (LSP) inklusive Installation. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Anbindung eines Language Servers (LSP) inklusive Installation. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-lsp-server.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-lsp-server.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-lsp-server.template.zip",
-      "sha256": "173ba6f96898297820b4e8af67c5f04a5821a1b48ed0f1596304e22d6c9a386a",
-      "size": 10750,
+      "sha256": "516ad45b0d51d91e1549ade460323c44a137d72cd8c5b44173b349003fb9c96e",
+      "size": 10751,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8651,7 +8734,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-lsp-server.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8675,20 +8758,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Eigene Vorlage für den Projekt-Assistenten. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Eigene Vorlage für den Projekt-Assistenten. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-project-template.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-project-template.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-project-template.template.zip",
-      "sha256": "c41d710d2b12e78d9c8760a8b1960042e2211628d0983af590bf15ca30d0008c",
+      "sha256": "78574f1735fa90cbf8b04609584642ced42abe0547fbe5c636943459596fbe0c",
       "size": 11098,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8714,7 +8801,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-project-template.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8738,20 +8825,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Code-Bausteine mit Kürzel und Platzhaltern. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Code-Bausteine mit Kürzel und Platzhaltern. Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-snippets.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-snippets.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-snippets.template.zip",
-      "sha256": "5fffb68107afa836a4b733de0c59d82267d05c22391323c6ca98e844f47bad90",
-      "size": 10743,
+      "sha256": "f64ec62533ee9f651203dd9d481d0387fd802ba512ae251c24f72523ef952b07",
+      "size": 10744,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8777,7 +8868,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-snippets.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8801,20 +8892,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Farben des Terminals (Termux colors.properties). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Farben des Terminals (Termux colors.properties). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-terminal-theme.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-terminal-theme.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-terminal-theme.template.zip",
-      "sha256": "93d98c54ee90020c92e39c106c0cea51c8ece0c1481511f9baa5ea606c8a0e6b",
+      "sha256": "9f7bf92e75aec5a4c2005ce1b74a6f6b925e7aad1085e57a9678078b862b5d2a",
       "size": 12192,
       "published": "2026-11-26",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8836,7 +8931,7 @@
           "date": "2026-11-26"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-terminal-theme.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -8860,20 +8955,24 @@
         "de": "Projektvorlage für Plugin-Autoren: Befehl im PT-Menü des Dateibaums (Skript, Eingabe, Zeitlimit). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen.",
         "en": "Projektvorlage für Plugin-Autoren: Befehl im PT-Menü des Dateibaums (Skript, Eingabe, Zeitlimit). Anpassen, mit ./gradlew packagePlugin bauen, installieren und im Store einreichen."
       },
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-tool.template-1.4.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.plugin-tool.template-1.5.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.plugin-tool.template.zip",
-      "sha256": "d7e12b113b31dee9d947502515c1e85e7ca2cbdeefec9b18cddffedb6d7d2cb1",
-      "size": 11329,
+      "sha256": "b088e5a633cbe0da9f3de41fac6f5f1d378059a8173356620790921a77ac7097",
+      "size": 11330,
       "published": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-21"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-13"
@@ -8899,7 +8998,7 @@
           "date": "2026-11-25"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2026-12-21",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-tool.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },

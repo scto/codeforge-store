@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "categories": [
     {
       "id": "plugin",
@@ -81,6 +81,50 @@
     }
   ],
   "items": [
+    {
+      "id": "com.codeforge.plugin.android-studio.style",
+      "category": "theme",
+      "categories": [
+        "themes",
+        "themes/dark"
+      ],
+      "tags": [
+        "dark",
+        "light",
+        "theme"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "Android Studio (Werkbank-Stil)",
+        "en": "Android Studio (Werkbank-Stil)"
+      },
+      "summary": {
+        "de": "Stellt CodeForgeMobile auf einen Schlag auf Android Studio um: Flächen, Editor-Farben, Schrift und Seitenleiste.",
+        "en": "Stellt CodeForgeMobile auf einen Schlag auf Android Studio um: Flächen, Editor-Farben, Schrift und Seitenleiste."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.android-studio.style-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.android-studio.style.zip",
+      "sha256": "fb4a46b1e4317a79a556b25a1f212ebbdc4e947fef84c010999defac38cd8758",
+      "size": 3451,
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "Apache-2.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21"
+        }
+      ],
+      "builtAt": "2026-12-20",
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.android-studio.style.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
+    },
     {
       "id": "com.codeforge.plugin.ayu-dark.theme",
       "category": "theme",
@@ -1884,6 +1928,50 @@
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.vscode-dark-plus.theme.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE",
       "builtAt": "2026-10-31"
+    },
+    {
+      "id": "com.codeforge.plugin.vscode.style",
+      "category": "theme",
+      "categories": [
+        "themes",
+        "themes/dark"
+      ],
+      "tags": [
+        "dark",
+        "light",
+        "theme"
+      ],
+      "kind": "declarative",
+      "name": {
+        "de": "VS Code (Werkbank-Stil)",
+        "en": "VS Code (Werkbank-Stil)"
+      },
+      "summary": {
+        "de": "Stellt CodeForgeMobile auf einen Schlag auf VS Code um: Flächen, Editor-Farben, Schrift und Seitenleiste.",
+        "en": "Stellt CodeForgeMobile auf einen Schlag auf VS Code um: Flächen, Editor-Farben, Schrift und Seitenleiste."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.vscode.style-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.vscode.style.zip",
+      "sha256": "5d604f461282f5caacb8814224531e397b9750378900812159eb82ee6643b1fd",
+      "size": 3381,
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "Apache-2.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21"
+        }
+      ],
+      "builtAt": "2026-12-20",
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.vscode.style.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
     {
       "id": "com.codeforge.plugin.aurora.icons",

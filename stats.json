@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T23:23:10Z",
+ "updated": "2026-12-22T04:03:51Z",
  "totals": {
   "downloads": 3356,
   "ratings": 0
@@ -884,6 +884,9 @@
   },
   "com.codeforge.plugin.github-prs.code": {
    "downloads": 5
+  },
+  "com.codeforge.plugin.gitlens.code": {
+   "downloads": 0
   },
   "com.codeforge.plugin.gradle-tasks.code": {
    "downloads": 32

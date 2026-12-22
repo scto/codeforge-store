@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "plugin",
@@ -13840,7 +13840,7 @@
         "de": "Nach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht.",
         "en": "Nach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht."
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "codeforge",
       "apiVersion": 9,
       "permissions": [
@@ -13851,15 +13851,19 @@
         "git.credentials"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-actions.code-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-actions.code-1.1.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.github-actions.code.zip",
-      "sha256": "4f1b7ff519897dd45ec0af46d0a1e92a8b3ee3dc4887eae281f247ee807708f5",
-      "size": 44967,
+      "sha256": "8520bfa8da9b31b4777292788c08e677fac4390c60e9cd237e3fbf3e92680663",
+      "size": 46073,
       "published": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-22"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-21"
@@ -13899,7 +13903,7 @@
         "de": "Nach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse.",
         "en": "Nach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse."
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "codeforge",
       "apiVersion": 9,
       "permissions": [
@@ -13912,15 +13916,19 @@
         "git.credentials"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-prs.code-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-prs.code-1.1.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.github-prs.code.zip",
-      "sha256": "265332a1f54ae213da7615eb1932f1b76c2a462d7a2ae44b186f2fba4787c9c9",
-      "size": 57884,
+      "sha256": "9e98d4bb7a55e7e511c074c5192b1f8bb8f852e296b3db90b0f20bcce98fa57b",
+      "size": 58340,
       "published": "2026-12-17",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-22"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-21"

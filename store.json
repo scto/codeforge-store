@@ -13569,30 +13569,35 @@
         "en": "Error Lens"
       },
       "summary": {
-        "de": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile – farbig nach Schweregrad, mit Quelle und Anzahl weiterer Meldungen. Schweregrad, Quelle und Länge einstellbar.",
-        "en": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile – farbig nach Schweregrad, mit Quelle und Anzahl weiterer Meldungen. Schweregrad, Quelle und Länge einstellbar."
+        "de": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Wahlweise alle Zeilen, nur die Cursorzeile oder nur das nächste Problem; eigene Vorlage ($message, $source, $code, $severity, $count) und Ausschlussfilter für Meldungen und Quellen.",
+        "en": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Wahlweise alle Zeilen, nur die Cursorzeile oder nur das nächste Problem; eigene Vorlage ($message, $source, $code, $severity, $count) und Ausschlussfilter für Meldungen und Quellen."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
-      "apiVersion": 7,
+      "apiVersion": 8,
       "permissions": [
         "editor"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.error-lens.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.error-lens.code-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.error-lens.code.zip",
-      "sha256": "343a3487ed9e3c22c54122b5fb460ebd581c386688a62f3f59006ef920f8317b",
-      "size": 8032,
+      "sha256": "0678f822257efcb0def5c0e5c6eae1cfae3e95c2641160692497ad05103a5311",
+      "size": 13300,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-22"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-15",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.error-lens.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13930,6 +13935,60 @@
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
     {
+      "id": "com.codeforge.plugin.gitlens.code",
+      "category": "plugin",
+      "categories": [
+        "git",
+        "git/history"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "git",
+        "blame",
+        "history",
+        "diff",
+        "gitlens",
+        "annotations",
+        "inline"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "GitLens",
+        "en": "GitLens"
+      },
+      "summary": {
+        "de": "Nach dem Vorbild von GitLens (eamodio.gitlens): zeigt am Ende der Cursorzeile, wer sie wann mit welchem Commit geändert hat („Autor, vor 3 Tagen • Nachricht“), mit vollständiger Commit-Nachricht als Hover. Geänderte Zeilen gegenüber HEAD werden farbig hinterlegt – hinzugefügt grün, geändert blau, gelöscht rot – auch bevor die Datei gespeichert ist. Die Seitenleiste zeigt den Commit der Zeile, den Verlauf genau dieser Zeile (git log -L) und den Dateiverlauf; jeder Commit öffnet seinen Diff oder den Vergleich mit dem aktuellen Stand.",
+        "en": "Nach dem Vorbild von GitLens (eamodio.gitlens): zeigt am Ende der Cursorzeile, wer sie wann mit welchem Commit geändert hat („Autor, vor 3 Tagen • Nachricht“), mit vollständiger Commit-Nachricht als Hover. Geänderte Zeilen gegenüber HEAD werden farbig hinterlegt – hinzugefügt grün, geändert blau, gelöscht rot – auch bevor die Datei gespeichert ist. Die Seitenleiste zeigt den Commit der Zeile, den Verlauf genau dieser Zeile (git log -L) und den Dateiverlauf; jeder Commit öffnet seinen Diff oder den Vergleich mit dem aktuellen Stand."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 8,
+      "permissions": [
+        "editor",
+        "shell",
+        "ui",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gitlens.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gitlens.code.zip",
+      "sha256": "ed64655ea215a786a14613d0d90068bce6bc1cb4f6bb1b5d7308197020f69dee",
+      "size": 53731,
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "GPL-3.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22"
+        }
+      ],
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.gitlens.code.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
+    },
+    {
       "id": "com.codeforge.plugin.gradle-tasks.code",
       "category": "plugin",
       "categories": [
@@ -14006,9 +14065,9 @@
         "de": "Hex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette.",
         "en": "Hex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
-      "apiVersion": 5,
+      "apiVersion": 9,
       "permissions": [
         "ui",
         "commands",
@@ -14017,20 +14076,25 @@
         "files.write"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.hex-editor.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.hex-editor.code-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.hex-editor.code.zip",
-      "sha256": "9d373bddb22f26fb38e3db57fec36970080210676dfaf6ff00d7c1ed9e522d28",
-      "size": 64865,
+      "sha256": "4a1ee4543ea6eb26cda5122a9260e63da931fb15aa63311d519dddbd540fbf95",
+      "size": 67224,
       "published": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-22"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-15"
         }
       ],
+      "builtAt": "2026-12-22",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.hex-editor.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },

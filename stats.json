@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-22T04:03:51Z",
+ "updated": "2026-12-22T09:39:32Z",
  "totals": {
-  "downloads": 3356,
+  "downloads": 3376,
   "ratings": 0
  },
  "items": {
@@ -52,7 +52,7 @@
    "downloads": 15
   },
   "com.codeforge.plugin.github.theme": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.gruvbox-dark.terminal": {
    "downloads": 14
@@ -175,7 +175,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.lang-da.language": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.lang-es.language": {
    "downloads": 10
@@ -448,7 +448,7 @@
    "downloads": 1
   },
   "com.codeforge.plugin.neocmakelsp.lsp": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.pyright.lsp": {
    "downloads": 11
@@ -520,10 +520,10 @@
    "downloads": 4
   },
   "com.codeforge.plugin.compose-notes.template": {
-   "downloads": 22
+   "downloads": 23
   },
   "com.codeforge.plugin.compose-podcast.template": {
-   "downloads": 23
+   "downloads": 24
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
    "downloads": 15
@@ -607,7 +607,7 @@
    "downloads": 15
   },
   "com.codeforge.plugin.prettier.formatter": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.ruff-format.formatter": {
    "downloads": 15
@@ -649,7 +649,7 @@
    "downloads": 6
   },
   "com.codeforge.plugin.cpp-pack.bundle": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.flutter-full.bundle": {
    "downloads": 17
@@ -676,13 +676,13 @@
    "downloads": 3
   },
   "com.codeforge.plugin.agp9-migrate.tool": {
-   "downloads": 19
+   "downloads": 20
   },
   "com.codeforge.plugin.aidl-suite": {
    "downloads": 2
   },
   "com.codeforge.plugin.androidx-migrate.tool": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.astro-suite": {
    "downloads": 0
@@ -721,7 +721,7 @@
    "downloads": 12
   },
   "com.codeforge.plugin.gitignore.tool": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.go-suite": {
    "downloads": 0
@@ -745,10 +745,10 @@
    "downloads": 22
   },
   "com.codeforge.plugin.ktlint.tool": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.license.tool": {
-   "downloads": 12
+   "downloads": 13
   },
   "com.codeforge.plugin.log-suite": {
    "downloads": 2
@@ -778,7 +778,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.readme.tool": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.rust-suite": {
    "downloads": 0
@@ -805,7 +805,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.unused-resources.tool": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.vscode-import.tool": {
    "downloads": 19
@@ -820,10 +820,10 @@
    "downloads": 0
   },
   "com.codeforge.plugin.yamllint.tool": {
-   "downloads": 3
+   "downloads": 4
   },
   "com.codeforge.plugin.zig-suite": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.adb-wireless.code": {
    "downloads": 2
@@ -886,7 +886,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.gitlens.code": {
-   "downloads": 0
+   "downloads": 1
   },
   "com.codeforge.plugin.gradle-tasks.code": {
    "downloads": 32
@@ -895,7 +895,7 @@
    "downloads": 6
   },
   "com.codeforge.plugin.ide-showcase.code": {
-   "downloads": 27
+   "downloads": 28
   },
   "com.codeforge.plugin.image-gallery.code": {
    "downloads": 5
@@ -976,7 +976,7 @@
    "downloads": 4
   },
   "com.codeforge.plugin.sqlite-viewer.code": {
-   "downloads": 9
+   "downloads": 10
   },
   "com.codeforge.plugin.string-editor.code": {
    "downloads": 28
@@ -985,7 +985,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.text-tools.code": {
-   "downloads": 24
+   "downloads": 25
   },
   "com.codeforge.plugin.todo-highlight.code": {
    "downloads": 6

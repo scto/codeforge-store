@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-22T09:39:32Z",
+ "updated": "2026-12-23T03:19:04Z",
  "totals": {
-  "downloads": 3376,
+  "downloads": 3379,
   "ratings": 0
  },
  "items": {
@@ -694,7 +694,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.cpp-suite": {
-   "downloads": 11
+   "downloads": 12
   },
   "com.codeforge.plugin.cspell-de.tool": {
    "downloads": 3
@@ -880,13 +880,13 @@
    "downloads": 5
   },
   "com.codeforge.plugin.github-actions.code": {
-   "downloads": 7
+   "downloads": 8
   },
   "com.codeforge.plugin.github-prs.code": {
    "downloads": 5
   },
   "com.codeforge.plugin.gitlens.code": {
-   "downloads": 1
+   "downloads": 2
   },
   "com.codeforge.plugin.gradle-tasks.code": {
    "downloads": 32

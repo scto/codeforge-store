@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated": "2026-12-23T03:19:04Z",
+ "updated": "2026-12-25T03:03:55Z",
  "totals": {
-  "downloads": 3379,
+  "downloads": 3437,
   "ratings": 0
  },
  "items": {
   "com.codeforge.plugin.android-studio.style": {
-   "downloads": 3
+   "downloads": 4
   },
   "com.codeforge.plugin.ayu-dark.theme": {
    "downloads": 13
@@ -16,7 +16,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.catppuccin-mocha.terminal": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.catppuccin.theme": {
    "downloads": 14
@@ -28,7 +28,7 @@
    "downloads": 30
   },
   "com.codeforge.plugin.dracula.terminal": {
-   "downloads": 28
+   "downloads": 29
   },
   "com.codeforge.plugin.dracula.theme": {
    "downloads": 30
@@ -46,7 +46,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.github-light.terminal": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.github-light.theme": {
    "downloads": 15
@@ -55,7 +55,7 @@
    "downloads": 16
   },
   "com.codeforge.plugin.gruvbox-dark.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.gruvbox.theme": {
    "downloads": 13
@@ -70,7 +70,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.monokai.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.monokai.theme": {
    "downloads": 13
@@ -79,7 +79,7 @@
    "downloads": 14
   },
   "com.codeforge.plugin.nord.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.nord.theme": {
    "downloads": 13
@@ -91,7 +91,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.one-dark.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.one.theme": {
    "downloads": 14
@@ -103,13 +103,13 @@
    "downloads": 13
   },
   "com.codeforge.plugin.solarized-dark.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.solarized-dark.theme": {
    "downloads": 13
   },
   "com.codeforge.plugin.solarized-light.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.solarized.theme": {
    "downloads": 13
@@ -118,7 +118,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.tokyo-night.terminal": {
-   "downloads": 14
+   "downloads": 15
   },
   "com.codeforge.plugin.tokyo-night.theme": {
    "downloads": 13
@@ -133,43 +133,43 @@
    "downloads": 13
   },
   "com.codeforge.plugin.vscode.style": {
-   "downloads": 3
+   "downloads": 4
   },
   "com.codeforge.plugin.aurora.icons": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.coral.icons": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.ember.icons": {
-   "downloads": 32
+   "downloads": 33
   },
   "com.codeforge.plugin.frost.icons": {
-   "downloads": 32
+   "downloads": 33
   },
   "com.codeforge.plugin.lagoon.icons": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.material-icon-theme.icons": {
-   "downloads": 6
+   "downloads": 7
   },
   "com.codeforge.plugin.meadow.icons": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.neon.icons": {
-   "downloads": 31
+   "downloads": 32
   },
   "com.codeforge.plugin.obsidian.icons": {
-   "downloads": 30
+   "downloads": 31
   },
   "com.codeforge.plugin.paper.icons": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.sky.icons": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.slate.icons": {
-   "downloads": 31
+   "downloads": 32
   },
   "com.codeforge.plugin.lang-cs.language": {
    "downloads": 9
@@ -487,7 +487,7 @@
    "downloads": 7
   },
   "com.codeforge.plugin.android-compose-empty.template": {
-   "downloads": 7
+   "downloads": 8
   },
   "com.codeforge.plugin.android-empty-activity.template": {
    "downloads": 3
@@ -508,22 +508,22 @@
    "downloads": 6
   },
   "com.codeforge.plugin.compose-bottomnav.template": {
-   "downloads": 17
-  },
-  "com.codeforge.plugin.compose-clean.template": {
-   "downloads": 15
-  },
-  "com.codeforge.plugin.compose-drawer.template": {
    "downloads": 18
   },
+  "com.codeforge.plugin.compose-clean.template": {
+   "downloads": 16
+  },
+  "com.codeforge.plugin.compose-drawer.template": {
+   "downloads": 19
+  },
   "com.codeforge.plugin.compose-empty.template": {
-   "downloads": 4
+   "downloads": 5
   },
   "com.codeforge.plugin.compose-notes.template": {
-   "downloads": 23
+   "downloads": 24
   },
   "com.codeforge.plugin.compose-podcast.template": {
-   "downloads": 24
+   "downloads": 25
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
    "downloads": 15
@@ -550,7 +550,7 @@
    "downloads": 6
   },
   "com.codeforge.plugin.kmp-compose-app.template": {
-   "downloads": 6
+   "downloads": 7
   },
   "com.codeforge.plugin.plugin-agent-tool.template": {
    "downloads": 11
@@ -628,7 +628,7 @@
    "downloads": 15
   },
   "com.codeforge.plugin.all-icons.bundle": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.all-languages.bundle": {
    "downloads": 11
@@ -640,7 +640,7 @@
    "downloads": 15
   },
   "com.codeforge.plugin.all-terminal-themes.bundle": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.all-themes.bundle": {
    "downloads": 14
@@ -694,7 +694,7 @@
    "downloads": 13
   },
   "com.codeforge.plugin.cpp-suite": {
-   "downloads": 12
+   "downloads": 14
   },
   "com.codeforge.plugin.cspell-de.tool": {
    "downloads": 3
@@ -706,7 +706,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.debugger.feature": {
-   "downloads": 29
+   "downloads": 30
   },
   "com.codeforge.plugin.dockerfile-suite": {
    "downloads": 1
@@ -736,13 +736,13 @@
    "downloads": 0
   },
   "com.codeforge.plugin.java-suite": {
-   "downloads": 12
+   "downloads": 15
   },
   "com.codeforge.plugin.json-suite": {
    "downloads": 4
   },
   "com.codeforge.plugin.kotlin-suite": {
-   "downloads": 22
+   "downloads": 25
   },
   "com.codeforge.plugin.ktlint.tool": {
    "downloads": 6
@@ -814,7 +814,7 @@
    "downloads": 0
   },
   "com.codeforge.plugin.xml-suite": {
-   "downloads": 13
+   "downloads": 16
   },
   "com.codeforge.plugin.yaml-suite": {
    "downloads": 0
@@ -835,7 +835,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.auto-rename-tag.code": {
-   "downloads": 7
+   "downloads": 8
   },
   "com.codeforge.plugin.better-comments.code": {
    "downloads": 6
@@ -865,13 +865,13 @@
    "downloads": 6
   },
   "com.codeforge.plugin.error-lens.code": {
-   "downloads": 6
+   "downloads": 7
   },
   "com.codeforge.plugin.flutter-generators.code": {
    "downloads": 0
   },
   "com.codeforge.plugin.git-blame.code": {
-   "downloads": 6
+   "downloads": 7
   },
   "com.codeforge.plugin.git-file-history.code": {
    "downloads": 5
@@ -880,19 +880,19 @@
    "downloads": 5
   },
   "com.codeforge.plugin.github-actions.code": {
-   "downloads": 8
+   "downloads": 9
   },
   "com.codeforge.plugin.github-prs.code": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.gitlens.code": {
-   "downloads": 2
+   "downloads": 3
   },
   "com.codeforge.plugin.gradle-tasks.code": {
    "downloads": 32
   },
   "com.codeforge.plugin.hex-editor.code": {
-   "downloads": 6
+   "downloads": 7
   },
   "com.codeforge.plugin.ide-showcase.code": {
    "downloads": 28
@@ -901,7 +901,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.indent-rainbow.code": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.json-to-code.code": {
    "downloads": 3
@@ -913,7 +913,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.log-helper.code": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.markdown-preview.code": {
    "downloads": 17
@@ -934,10 +934,10 @@
    "downloads": 5
   },
   "com.codeforge.plugin.paste-image.code": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.path-intellisense.code": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.pdf-viewer.code": {
    "downloads": 2
@@ -958,7 +958,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.rainbow-brackets.code": {
-   "downloads": 5
+   "downloads": 6
   },
   "com.codeforge.plugin.regex-tester.code": {
    "downloads": 4

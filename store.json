@@ -13786,7 +13786,7 @@
         "de": "Nach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage).",
         "en": "Nach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage)."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -13797,20 +13797,25 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-graph.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-graph.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-graph.code.zip",
-      "sha256": "49f4e99733213d6bb52043f5e2d7993e917567df953c101637a5b8ac5b13146b",
-      "size": 45148,
+      "sha256": "e3c68ee2ddb4c830a91b8f3b6c5373477edf7b378639642b5b9162a9a13c4aa2",
+      "size": 45232,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-25",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-25"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-25",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.git-graph.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },

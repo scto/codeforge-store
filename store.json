@@ -11403,7 +11403,7 @@
         "de": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“.",
         "en": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.6.2",
+      "version": "1.6.3",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -11411,15 +11411,19 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.2.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.3.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kotlin-suite.zip",
-      "sha256": "f9d34e0c2b12d2eb75effa1a51f513b5de44a5a91115e539c6e4b9db418f9613",
-      "size": 1428939,
+      "sha256": "05ad4d36bb3a7c1e124976563e11bd44b5916489259cdf6574b8a893a993df31",
+      "size": 1429447,
       "published": "2026-12-13",
-      "updated": "2026-12-18",
+      "updated": "2026-12-26",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.6.2",
           "date": "2026-12-18"
@@ -11437,9 +11441,9 @@
           "date": "2026-12-13"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.kotlin-suite.svg",
-      "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.kotlin-suite/LICENSE.txt",
-      "builtAt": "2026-12-17"
+      "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.kotlin-suite/LICENSE.txt"
     },
     {
       "id": "com.codeforge.plugin.ktlint.tool",

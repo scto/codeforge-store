@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "plugin",
@@ -13202,7 +13202,7 @@
         "de": "Nach dem Vorbild von Bookmarks (alefragnani.Bookmarks): Zeilen markieren und zwischen den Markierungen springen – auch über Dateien hinweg. Markierte Zeilen zeigen am Ende ein 🔖, die Seitenleiste „Lesezeichen“ listet alle nach Datei mit Zeilentext. Verschobene Zeilen werden über ihren Inhalt nachgeführt; gespeichert je Projekt außerhalb des Projektordners.",
         "en": "Nach dem Vorbild von Bookmarks (alefragnani.Bookmarks): Zeilen markieren und zwischen den Markierungen springen – auch über Dateien hinweg. Markierte Zeilen zeigen am Ende ein 🔖, die Seitenleiste „Lesezeichen“ listet alle nach Datei mit Zeilentext. Verschobene Zeilen werden über ihren Inhalt nachgeführt; gespeichert je Projekt außerhalb des Projektordners."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 7,
       "permissions": [
@@ -13212,20 +13212,29 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.bookmarks.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.bookmarks.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.bookmarks.code.zip",
-      "sha256": "059f4f93a3ba6ce63e67481b41b93ce24370b33b6f3f66e7cfe15601e934fce8",
-      "size": 25864,
+      "sha256": "f6199fbb198da22ab2f5f551636705539efec4388909dba5f1449c520d6d9d0d",
+      "size": 26983,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Lesezeichen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 7 · ab CodeForgeMobile 3.14.0\n\n`com.codeforge.plugin.bookmarks.code`\n\nNach dem Vorbild von Bookmarks (alefragnani.Bookmarks): Zeilen markieren und zwischen den Markierungen springen – auch über Dateien hinweg. Markierte Zeilen zeigen am Ende ein 🔖, die Seitenleiste „Lesezeichen“ listet alle nach Datei mit Zeilentext. Verschobene Zeilen werden über ihren Inhalt nachgeführt; gespeichert je Projekt außerhalb des Projektordners.\n\nKategorien: `tools/navigation`, `editors/annotations`  \nSchlagwörter: bookmarks, navigation, marks, jump, lines\n\n## Bedienung\n\n* **Ansicht „Lesezeichen“** als Reiter im Panel „Suche“.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Lesezeichen setzen/entfernen | Befehlspalette | – |\n| Nächstes Lesezeichen | Befehlspalette | – |\n| Vorheriges Lesezeichen | Befehlspalette | – |\n| Lesezeichen der Datei entfernen | Befehlspalette | – |\n| Alle Lesezeichen entfernen | Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Lesezeichen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:bookmarks:packagePlugin` → `code-plugins/out/bookmarks/`.\n",
+        "en": "# Lesezeichen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 7 · ab CodeForgeMobile 3.14.0\n\n`com.codeforge.plugin.bookmarks.code`\n\nNach dem Vorbild von Bookmarks (alefragnani.Bookmarks): Zeilen markieren und zwischen den Markierungen springen – auch über Dateien hinweg. Markierte Zeilen zeigen am Ende ein 🔖, die Seitenleiste „Lesezeichen“ listet alle nach Datei mit Zeilentext. Verschobene Zeilen werden über ihren Inhalt nachgeführt; gespeichert je Projekt außerhalb des Projektordners.\n\nKategorien: `tools/navigation`, `editors/annotations`  \nSchlagwörter: bookmarks, navigation, marks, jump, lines\n\n## Bedienung\n\n* **Ansicht „Lesezeichen“** als Reiter im Panel „Suche“.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Lesezeichen setzen/entfernen | Befehlspalette | – |\n| Nächstes Lesezeichen | Befehlspalette | – |\n| Vorheriges Lesezeichen | Befehlspalette | – |\n| Lesezeichen der Datei entfernen | Befehlspalette | – |\n| Alle Lesezeichen entfernen | Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Lesezeichen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:bookmarks:packagePlugin` → `code-plugins/out/bookmarks/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.bookmarks.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13733,7 +13742,7 @@
         "de": "Nach dem Vorbild von Git History und dem Dateiverlauf von GitLens: Seitenleiste mit allen Commits der aktiven Datei – auch über Umbenennungen hinweg (git log --follow) – mit Autor, Zeit und Nachricht. Antippen zeigt die Änderungen des Commits als farbigen Diff, ein Knopf vergleicht die Version mit dem aktuellen Stand, ein weiterer setzt die Datei nach Rückfrage auf diese Version zurück. Wechselt automatisch mit der aktiven Datei.",
         "en": "Nach dem Vorbild von Git History und dem Dateiverlauf von GitLens: Seitenleiste mit allen Commits der aktiven Datei – auch über Umbenennungen hinweg (git log --follow) – mit Autor, Zeit und Nachricht. Antippen zeigt die Änderungen des Commits als farbigen Diff, ein Knopf vergleicht die Version mit dem aktuellen Stand, ein weiterer setzt die Datei nach Rückfrage auf diese Version zurück. Wechselt automatisch mit der aktiven Datei."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -13743,20 +13752,29 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-file-history.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-file-history.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-file-history.code.zip",
-      "sha256": "a2977dccbd992e04c70d7142cc5fc14809151059b7ddf455b187e177ed326215",
-      "size": 29113,
+      "sha256": "70752b3aaac66a29891154f55880dedfdee7a6c635479bb90500e933aa2c710b",
+      "size": 30424,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Dateiverlauf\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.git-file-history.code`\n\nNach dem Vorbild von Git History und dem Dateiverlauf von GitLens: Seitenleiste mit allen Commits der aktiven Datei – auch über Umbenennungen hinweg (git log --follow) – mit Autor, Zeit und Nachricht. Antippen zeigt die Änderungen des Commits als farbigen Diff, ein Knopf vergleicht die Version mit dem aktuellen Stand, ein weiterer setzt die Datei nach Rückfrage auf diese Version zurück. Wechselt automatisch mit der aktiven Datei.\n\nKategorien: `git/history`  \nSchlagwörter: git, history, log, diff, restore, gitlens\n\n## Bedienung\n\n* **Ansicht „Dateiverlauf“** als Reiter im Git-Panel.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Dateiverlauf**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `max` | Höchstens so viele Commits laden (10–1000) | Text | 100 |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Dateiverlauf“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:git-file-history:packagePlugin` → `code-plugins/out/git-file-history/`.\n",
+        "en": "# Dateiverlauf\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.git-file-history.code`\n\nNach dem Vorbild von Git History und dem Dateiverlauf von GitLens: Seitenleiste mit allen Commits der aktiven Datei – auch über Umbenennungen hinweg (git log --follow) – mit Autor, Zeit und Nachricht. Antippen zeigt die Änderungen des Commits als farbigen Diff, ein Knopf vergleicht die Version mit dem aktuellen Stand, ein weiterer setzt die Datei nach Rückfrage auf diese Version zurück. Wechselt automatisch mit der aktiven Datei.\n\nKategorien: `git/history`  \nSchlagwörter: git, history, log, diff, restore, gitlens\n\n## Bedienung\n\n* **Ansicht „Dateiverlauf“** als Reiter im Git-Panel.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Dateiverlauf**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `max` | Höchstens so viele Commits laden (10–1000) | Text | 100 |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Dateiverlauf“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:git-file-history:packagePlugin` → `code-plugins/out/git-file-history/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.git-file-history.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13786,7 +13804,7 @@
         "de": "Nach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage).",
         "en": "Nach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage)."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -13797,15 +13815,23 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-graph.code-1.0.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.git-graph.code-1.0.2.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.git-graph.code.zip",
-      "sha256": "e3c68ee2ddb4c830a91b8f3b6c5373477edf7b378639642b5b9162a9a13c4aa2",
-      "size": 45232,
+      "sha256": "6ff71495ac719e6e9aa013a4bbdd893fd721cfe43ceca6a69bba061be06318ee",
+      "size": 46481,
       "published": "2026-12-16",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Git Graph\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.2 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.git-graph.code`\n\nNach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage).\n\nKategorien: `tools/vcs`  \nSchlagwörter: git, graph, history, branches, commits, cherry-pick\n\n## Bedienung\n\n* **Ansicht „Git Graph“** als Reiter im Git-Panel.\n* **Vollbild-Ansicht „Commit“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Git Graph aktualisieren | Befehlspalette | – |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Git Graph“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:git-graph:packagePlugin` → `code-plugins/out/git-graph/`.\n",
+        "en": "# Git Graph\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.2 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.git-graph.code`\n\nNach dem Vorbild von Git Graph (mhutchie.git-graph): Commit-Graph des Repositorys mit farbigen Spuren für Branches und Merges, Schildchen für HEAD, Branches, Remotes und Tags, umschaltbar auf den aktuellen Branch. Antippen eines Commits zeigt Nachricht, Autor, Datum und geänderte Dateien und bietet Auschecken, Branch oder Tag erstellen, Cherry-Pick, Revert und Reset (soft, mixed, hard – mit Rückfrage).\n\nKategorien: `tools/vcs`  \nSchlagwörter: git, graph, history, branches, commits, cherry-pick\n\n## Bedienung\n\n* **Ansicht „Git Graph“** als Reiter im Git-Panel.\n* **Vollbild-Ansicht „Commit“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Git Graph aktualisieren | Befehlspalette | – |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Git Graph“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:git-graph:packagePlugin` → `code-plugins/out/git-graph/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-25"
@@ -13815,7 +13841,7 @@
           "date": "2026-12-16"
         }
       ],
-      "builtAt": "2026-12-25",
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.git-graph.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13845,7 +13871,7 @@
         "de": "Nach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht.",
         "en": "Nach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht."
       },
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "codeforge",
       "apiVersion": 9,
       "permissions": [
@@ -13856,15 +13882,23 @@
         "git.credentials"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-actions.code-1.1.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-actions.code-1.1.2.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.github-actions.code.zip",
-      "sha256": "8520bfa8da9b31b4777292788c08e677fac4390c60e9cd237e3fbf3e92680663",
-      "size": 46073,
+      "sha256": "b12fd95b14cb117eba4a5566e67c84fca4b33f5567559abe9651ea97de90cc96",
+      "size": 47424,
       "published": "2026-12-16",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# GitHub Actions\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.2 · API 9 · ab CodeForgeMobile 3.15.18\n\n`com.codeforge.plugin.github-actions.code`\n\nNach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht.\n\nKategorien: `git/github`, `build/ci`  \nSchlagwörter: github, actions, ci, workflow, runs, logs\n\n## Bedienung\n\n* **Ansicht „Actions“** als Reiter im Git-Panel – nur bei `gitRepository`.\n* **Vollbild-Ansicht „Workflow-Lauf“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| GitHub Actions öffnen | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → GitHub Actions**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `token` | GitHub-Token (leer = Token aus den App-Einstellungen) | Text | – |\n| `repository` | Repository (owner/name, leer = aus origin) | Text | – |\n| `apiUrl` | API-Adresse (für github.com so lassen) | Text | https://api.github.com |\n| `perPage` | Läufe pro Abruf | Zahl 5–100 | 30 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `git.credentials` – gespeicherte Git-Zugangsdaten verwenden\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „GitHub Actions“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:github-actions:packagePlugin` → `code-plugins/out/github-actions/`.\n",
+        "en": "# GitHub Actions\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.2 · API 9 · ab CodeForgeMobile 3.15.18\n\n`com.codeforge.plugin.github-actions.code`\n\nNach dem Vorbild von GitHub Actions (GitHub.vscode-github-actions, MIT): zeigt die Workflow-Läufe des Repositorys (aus dem Git-Remote „origin“) mit Status, Branch und Auslöser, die Jobs und Schritte eines Laufs und das Log eines Jobs; Läufe neu starten (alle oder nur fehlgeschlagene Jobs) oder abbrechen. Braucht ein GitHub-Token (Einstellungen) mit Leserecht für Actions, für Neustart/Abbruch Schreibrecht.\n\nKategorien: `git/github`, `build/ci`  \nSchlagwörter: github, actions, ci, workflow, runs, logs\n\n## Bedienung\n\n* **Ansicht „Actions“** als Reiter im Git-Panel – nur bei `gitRepository`.\n* **Vollbild-Ansicht „Workflow-Lauf“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| GitHub Actions öffnen | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → GitHub Actions**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `token` | GitHub-Token (leer = Token aus den App-Einstellungen) | Text | – |\n| `repository` | Repository (owner/name, leer = aus origin) | Text | – |\n| `apiUrl` | API-Adresse (für github.com so lassen) | Text | https://api.github.com |\n| `perPage` | Läufe pro Abruf | Zahl 5–100 | 30 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `git.credentials` – gespeicherte Git-Zugangsdaten verwenden\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „GitHub Actions“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:github-actions:packagePlugin` → `code-plugins/out/github-actions/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.1.1",
           "date": "2026-12-22"
@@ -13878,7 +13912,7 @@
           "date": "2026-12-16"
         }
       ],
-      "builtAt": "2026-12-21",
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.github-actions.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13908,7 +13942,7 @@
         "de": "Nach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse.",
         "en": "Nach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse."
       },
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "codeforge",
       "apiVersion": 9,
       "permissions": [
@@ -13921,15 +13955,23 @@
         "git.credentials"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-prs.code-1.1.1.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.github-prs.code-1.1.2.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.github-prs.code.zip",
-      "sha256": "9e98d4bb7a55e7e511c074c5192b1f8bb8f852e296b3db90b0f20bcce98fa57b",
-      "size": 58340,
+      "sha256": "78a92c5a51bf1875de8b1e1e5ec549204fd2d3408a88cfd07c4fadb913291ca0",
+      "size": 59950,
       "published": "2026-12-17",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# GitHub Pull Requests und Issues\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.2 · API 9 · ab CodeForgeMobile 3.15.18\n\n`com.codeforge.plugin.github-prs.code`\n\nNach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse.\n\nKategorien: `git/github`  \nSchlagwörter: github, pull-request, issues, review, pr, checkout\n\n## Bedienung\n\n* **Ansicht „Pull Requests“** als Reiter im Git-Panel – nur bei `gitRepository`.\n* **Vollbild-Ansicht „Pull Request / Issue“** – erscheint nach dem Aktivieren des Plugins.\n* **Vollbild-Ansicht „Neues Issue“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Pull Requests und Issues neu laden | Befehlspalette | – |\n| Neues Issue … | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → GitHub Pull Requests und Issues**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `token` | GitHub-Token (leer = Token aus den App-Einstellungen) | Text | – |\n| `apiUrl` | API-Adresse (für github.com so lassen) | Text | https://api.github.com |\n| `repo` | Repository owner/name (leer = aus Git-Remote „origin“) | Text | – |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n* `git.credentials` – gespeicherte Git-Zugangsdaten verwenden\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „GitHub Pull Requests und Issues“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:github-prs:packagePlugin` → `code-plugins/out/github-prs/`.\n",
+        "en": "# GitHub Pull Requests und Issues\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.2 · API 9 · ab CodeForgeMobile 3.15.18\n\n`com.codeforge.plugin.github-prs.code`\n\nNach dem Vorbild von GitHub Pull Requests and Issues: Seitenleiste mit den offenen oder geschlossenen Pull Requests und Issues des Repositorys (aus dem Git-Remote erkannt). Antippen zeigt Beschreibung, Labels, Status der Prüfungen, Kommentare und bei Pull Requests die geänderten Dateien als Diff. Kommentieren, Issues anlegen und schließen, Pull-Request-Branch auschecken (git fetch origin pull/N/head). Braucht ein GitHub-Token (Fine-grained, Lesen/Schreiben für Issues und Pull Requests); funktioniert auch mit GitHub Enterprise über eine eigene API-Adresse.\n\nKategorien: `git/github`  \nSchlagwörter: github, pull-request, issues, review, pr, checkout\n\n## Bedienung\n\n* **Ansicht „Pull Requests“** als Reiter im Git-Panel – nur bei `gitRepository`.\n* **Vollbild-Ansicht „Pull Request / Issue“** – erscheint nach dem Aktivieren des Plugins.\n* **Vollbild-Ansicht „Neues Issue“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Pull Requests und Issues neu laden | Befehlspalette | – |\n| Neues Issue … | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → GitHub Pull Requests und Issues**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `token` | GitHub-Token (leer = Token aus den App-Einstellungen) | Text | – |\n| `apiUrl` | API-Adresse (für github.com so lassen) | Text | https://api.github.com |\n| `repo` | Repository owner/name (leer = aus Git-Remote „origin“) | Text | – |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n* `git.credentials` – gespeicherte Git-Zugangsdaten verwenden\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „GitHub Pull Requests und Issues“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:github-prs:packagePlugin` → `code-plugins/out/github-prs/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.1.1",
           "date": "2026-12-22"
@@ -13943,7 +13985,7 @@
           "date": "2026-12-17"
         }
       ],
-      "builtAt": "2026-12-21",
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.github-prs.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13974,7 +14016,7 @@
         "de": "Nach dem Vorbild von GitLens (eamodio.gitlens): zeigt am Ende der Cursorzeile, wer sie wann mit welchem Commit geändert hat („Autor, vor 3 Tagen • Nachricht“), mit vollständiger Commit-Nachricht als Hover. Geänderte Zeilen gegenüber HEAD werden farbig hinterlegt – hinzugefügt grün, geändert blau, gelöscht rot – auch bevor die Datei gespeichert ist. Die Seitenleiste zeigt den Commit der Zeile, den Verlauf genau dieser Zeile (git log -L) und den Dateiverlauf; jeder Commit öffnet seinen Diff oder den Vergleich mit dem aktuellen Stand.",
         "en": "Nach dem Vorbild von GitLens (eamodio.gitlens): zeigt am Ende der Cursorzeile, wer sie wann mit welchem Commit geändert hat („Autor, vor 3 Tagen • Nachricht“), mit vollständiger Commit-Nachricht als Hover. Geänderte Zeilen gegenüber HEAD werden farbig hinterlegt – hinzugefügt grün, geändert blau, gelöscht rot – auch bevor die Datei gespeichert ist. Die Seitenleiste zeigt den Commit der Zeile, den Verlauf genau dieser Zeile (git log -L) und den Dateiverlauf; jeder Commit öffnet seinen Diff oder den Vergleich mit dem aktuellen Stand."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 8,
       "permissions": [
@@ -13984,20 +14026,29 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gitlens.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.gitlens.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.gitlens.code.zip",
-      "sha256": "ed64655ea215a786a14613d0d90068bce6bc1cb4f6bb1b5d7308197020f69dee",
-      "size": 53731,
+      "sha256": "c8e1dfc86f21deaaf7a27f5f9d8d367b91ecc3690f272acd8b2b557ae2d45027",
+      "size": 55313,
       "published": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# GitLens\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 8 · ab CodeForgeMobile 3.15.0\n\n`com.codeforge.plugin.gitlens.code`\n\nNach dem Vorbild von GitLens (eamodio.gitlens): zeigt am Ende der Cursorzeile, wer sie wann mit welchem Commit geändert hat („Autor, vor 3 Tagen • Nachricht“), mit vollständiger Commit-Nachricht als Hover. Geänderte Zeilen gegenüber HEAD werden farbig hinterlegt – hinzugefügt grün, geändert blau, gelöscht rot – auch bevor die Datei gespeichert ist. Die Seitenleiste zeigt den Commit der Zeile, den Verlauf genau dieser Zeile (git log -L) und den Dateiverlauf; jeder Commit öffnet seinen Diff oder den Vergleich mit dem aktuellen Stand.\n\nKategorien: `git/history`, `editors/annotations`  \nSchlagwörter: git, blame, history, diff, gitlens, annotations, inline\n\n## Bedienung\n\n* **Ansicht „GitLens“** als Reiter im Git-Panel.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → GitLens**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `currentLine` | Blame der Cursorzeile anzeigen | Ja/Nein | true |\n| `format` | Vorlage des Zeilenhinweises | Text | $author, $date • $summary |\n| `relativeDate` | Relative Zeit (vor 3 Tagen) | Ja/Nein | true |\n| `showUncommitted` | Auch für noch nicht committete Zeilen | Ja/Nein | true |\n| `hover` | Commit-Details als Hover | Ja/Nein | true |\n| `changes` | Geänderte Zeilen gegenüber HEAD hinterlegen | Ja/Nein | true |\n| `maxCommits` | Höchstens so viele Commits im Verlauf (10–1000) | Text | 100 |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „GitLens“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:gitlens:packagePlugin` → `code-plugins/out/gitlens/`.\n",
+        "en": "# GitLens\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 8 · ab CodeForgeMobile 3.15.0\n\n`com.codeforge.plugin.gitlens.code`\n\nNach dem Vorbild von GitLens (eamodio.gitlens): zeigt am Ende der Cursorzeile, wer sie wann mit welchem Commit geändert hat („Autor, vor 3 Tagen • Nachricht“), mit vollständiger Commit-Nachricht als Hover. Geänderte Zeilen gegenüber HEAD werden farbig hinterlegt – hinzugefügt grün, geändert blau, gelöscht rot – auch bevor die Datei gespeichert ist. Die Seitenleiste zeigt den Commit der Zeile, den Verlauf genau dieser Zeile (git log -L) und den Dateiverlauf; jeder Commit öffnet seinen Diff oder den Vergleich mit dem aktuellen Stand.\n\nKategorien: `git/history`, `editors/annotations`  \nSchlagwörter: git, blame, history, diff, gitlens, annotations, inline\n\n## Bedienung\n\n* **Ansicht „GitLens“** als Reiter im Git-Panel.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → GitLens**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `currentLine` | Blame der Cursorzeile anzeigen | Ja/Nein | true |\n| `format` | Vorlage des Zeilenhinweises | Text | $author, $date • $summary |\n| `relativeDate` | Relative Zeit (vor 3 Tagen) | Ja/Nein | true |\n| `showUncommitted` | Auch für noch nicht committete Zeilen | Ja/Nein | true |\n| `hover` | Commit-Details als Hover | Ja/Nein | true |\n| `changes` | Geänderte Zeilen gegenüber HEAD hinterlegen | Ja/Nein | true |\n| `maxCommits` | Höchstens so viele Commits im Verlauf (10–1000) | Text | 100 |\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `git` über `pkg` (geprüft über `git`)\n\n## Berechtigungen\n\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `shell` – Programme im Terminal-Umfeld ausführen (Termux/Ubuntu)\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „GitLens“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:gitlens:packagePlugin` → `code-plugins/out/gitlens/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-22"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.gitlens.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -14202,7 +14253,7 @@
         "de": "Nach dem Vorbild von Image Asset Manager (svg-icon-manager) und Flutter Asset Viewer: zeigt alle Bilder des Projekts (PNG, JPG, WebP, GIF, BMP, ICO, SVG und Vector-Drawables) als Raster in der Seitenleiste „Bilder“ – mit Suche, Format-Filter und großer Vorschau samt Abmessungen und Größe. Pfad kopieren oder die passende Referenz (R.drawable.x, @drawable/x, Asset- oder Projektpfad) an der Cursorposition einfügen. Build-, Git- und Abhängigkeitsordner werden übersprungen.",
         "en": "Nach dem Vorbild von Image Asset Manager (svg-icon-manager) und Flutter Asset Viewer: zeigt alle Bilder des Projekts (PNG, JPG, WebP, GIF, BMP, ICO, SVG und Vector-Drawables) als Raster in der Seitenleiste „Bilder“ – mit Suche, Format-Filter und großer Vorschau samt Abmessungen und Größe. Pfad kopieren oder die passende Referenz (R.drawable.x, @drawable/x, Asset- oder Projektpfad) an der Cursorposition einfügen. Build-, Git- und Abhängigkeitsordner werden übersprungen."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -14213,20 +14264,29 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.image-gallery.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.image-gallery.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.image-gallery.code.zip",
-      "sha256": "8ffa7bfe53177f60ef0c8a7354f20de486bc6f6b2c6936d5d9df132f4e534e82",
-      "size": 39596,
+      "sha256": "4a2180a1d2561b25473b35732a80ed735e9dc080638cc58527efb33bfc3e9228",
+      "size": 40672,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Bilder-Galerie\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.image-gallery.code`\n\nNach dem Vorbild von Image Asset Manager (svg-icon-manager) und Flutter Asset Viewer: zeigt alle Bilder des Projekts (PNG, JPG, WebP, GIF, BMP, ICO, SVG und Vector-Drawables) als Raster in der Seitenleiste „Bilder“ – mit Suche, Format-Filter und großer Vorschau samt Abmessungen und Größe. Pfad kopieren oder die passende Referenz (R.drawable.x, @drawable/x, Asset- oder Projektpfad) an der Cursorposition einfügen. Build-, Git- und Abhängigkeitsordner werden übersprungen.\n\nKategorien: `tools/assets`, `viewers/images`  \nSchlagwörter: images, gallery, assets, drawable, svg, png, viewer\n\n## Bedienung\n\n* **Ansicht „Bilder“** als Reiter im Panel „Dateien“.\n* **Vollbild-Ansicht „Bild“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Bilder-Galerie öffnen | Befehlspalette | – |\n| Bilder-Galerie: neu durchsuchen | Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Bilder-Galerie“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:image-gallery:packagePlugin` → `code-plugins/out/image-gallery/`.\n",
+        "en": "# Bilder-Galerie\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.image-gallery.code`\n\nNach dem Vorbild von Image Asset Manager (svg-icon-manager) und Flutter Asset Viewer: zeigt alle Bilder des Projekts (PNG, JPG, WebP, GIF, BMP, ICO, SVG und Vector-Drawables) als Raster in der Seitenleiste „Bilder“ – mit Suche, Format-Filter und großer Vorschau samt Abmessungen und Größe. Pfad kopieren oder die passende Referenz (R.drawable.x, @drawable/x, Asset- oder Projektpfad) an der Cursorposition einfügen. Build-, Git- und Abhängigkeitsordner werden übersprungen.\n\nKategorien: `tools/assets`, `viewers/images`  \nSchlagwörter: images, gallery, assets, drawable, svg, png, viewer\n\n## Bedienung\n\n* **Ansicht „Bilder“** als Reiter im Panel „Dateien“.\n* **Vollbild-Ansicht „Bild“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Bilder-Galerie öffnen | Befehlspalette | – |\n| Bilder-Galerie: neu durchsuchen | Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Bilder-Galerie“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:image-gallery:packagePlugin` → `code-plugins/out/image-gallery/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.image-gallery.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -14363,7 +14423,7 @@
         "de": "Nach dem Vorbild des SARIF Viewer: liest die Berichte von Android Lint (lint-results*.xml), Detekt und ktlint (Checkstyle-XML) sowie SARIF-Dateien aus build/reports aller Module. Funde erscheinen als Hinweis an der betroffenen Zeile (Fehler rot, Warnung gelb) und gesammelt in der Seitenleiste „Berichte“ – nach Werkzeug filterbar, nach Datei gruppiert, Antippen springt an die Stelle. Lädt nach jedem Build automatisch neu.",
         "en": "Nach dem Vorbild des SARIF Viewer: liest die Berichte von Android Lint (lint-results*.xml), Detekt und ktlint (Checkstyle-XML) sowie SARIF-Dateien aus build/reports aller Module. Funde erscheinen als Hinweis an der betroffenen Zeile (Fehler rot, Warnung gelb) und gesammelt in der Seitenleiste „Berichte“ – nach Werkzeug filterbar, nach Datei gruppiert, Antippen springt an die Stelle. Lädt nach jedem Build automatisch neu."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 7,
       "permissions": [
@@ -14374,20 +14434,29 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lint-reports.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.lint-reports.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.lint-reports.code.zip",
-      "sha256": "3f5c0e80305bf833ab7dbb524bc299c8641add1ff5bf86f4ec4f749b4409f70f",
-      "size": 30238,
+      "sha256": "05374ec94a310a1f5b8c4593156e7d8d7205a92237939c064505eab0ee325215",
+      "size": 31544,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Lint-Berichte\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 7 · ab CodeForgeMobile 3.14.0\n\n`com.codeforge.plugin.lint-reports.code`\n\nNach dem Vorbild des SARIF Viewer: liest die Berichte von Android Lint (lint-results*.xml), Detekt und ktlint (Checkstyle-XML) sowie SARIF-Dateien aus build/reports aller Module. Funde erscheinen als Hinweis an der betroffenen Zeile (Fehler rot, Warnung gelb) und gesammelt in der Seitenleiste „Berichte“ – nach Werkzeug filterbar, nach Datei gruppiert, Antippen springt an die Stelle. Lädt nach jedem Build automatisch neu.\n\nKategorien: `tools/quality`, `editors/annotations`  \nSchlagwörter: lint, detekt, ktlint, sarif, checkstyle, problems, code-quality\n\n## Bedienung\n\n* **Ansicht „Berichte“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an) – nur bei `gradleProject`.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Berichte neu laden | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Lint-Berichte**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `inline` | Funde in der Zeile anzeigen | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Lint-Berichte“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:lint-reports:packagePlugin` → `code-plugins/out/lint-reports/`.\n",
+        "en": "# Lint-Berichte\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 7 · ab CodeForgeMobile 3.14.0\n\n`com.codeforge.plugin.lint-reports.code`\n\nNach dem Vorbild des SARIF Viewer: liest die Berichte von Android Lint (lint-results*.xml), Detekt und ktlint (Checkstyle-XML) sowie SARIF-Dateien aus build/reports aller Module. Funde erscheinen als Hinweis an der betroffenen Zeile (Fehler rot, Warnung gelb) und gesammelt in der Seitenleiste „Berichte“ – nach Werkzeug filterbar, nach Datei gruppiert, Antippen springt an die Stelle. Lädt nach jedem Build automatisch neu.\n\nKategorien: `tools/quality`, `editors/annotations`  \nSchlagwörter: lint, detekt, ktlint, sarif, checkstyle, problems, code-quality\n\n## Bedienung\n\n* **Ansicht „Berichte“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an) – nur bei `gradleProject`.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Berichte neu laden | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Lint-Berichte**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `inline` | Funde in der Zeile anzeigen | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Lint-Berichte“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:lint-reports:packagePlugin` → `code-plugins/out/lint-reports/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.lint-reports.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -14417,7 +14486,7 @@
         "de": "Nach dem Vorbild von Local History (xyz.local-history, MIT): legt bei jedem Speichern automatisch einen Stand der Datei an – außerhalb des Projekts, ohne Git – und zeigt die Stände der aktiven Datei in der Seitenleiste „Historie“: Zeit, Größe, Änderungen bis jetzt, Diff mit Zeilennummern und Wiederherstellen (der jetzige Inhalt bleibt dabei als Stand erhalten). Anzahl, Alter, Dateigröße und ausgeschlossene Ordner einstellbar.",
         "en": "Nach dem Vorbild von Local History (xyz.local-history, MIT): legt bei jedem Speichern automatisch einen Stand der Datei an – außerhalb des Projekts, ohne Git – und zeigt die Stände der aktiven Datei in der Seitenleiste „Historie“: Zeit, Größe, Änderungen bis jetzt, Diff mit Zeilennummern und Wiederherstellen (der jetzige Inhalt bleibt dabei als Stand erhalten). Anzahl, Alter, Dateigröße und ausgeschlossene Ordner einstellbar."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -14429,20 +14498,29 @@
         "file-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.local-history.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.local-history.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.local-history.code.zip",
-      "sha256": "5c332ffdcd53f060481daa8d446305cdb129a9e9a753ceafe73d04d932dbcffb",
-      "size": 48429,
+      "sha256": "f3cc92432d47afef20658cf49f19780be372a8429c1e094d2cd5205dd1e357fe",
+      "size": 49829,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Lokale Historie\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.local-history.code`\n\nNach dem Vorbild von Local History (xyz.local-history, MIT): legt bei jedem Speichern automatisch einen Stand der Datei an – außerhalb des Projekts, ohne Git – und zeigt die Stände der aktiven Datei in der Seitenleiste „Historie“: Zeit, Größe, Änderungen bis jetzt, Diff mit Zeilennummern und Wiederherstellen (der jetzige Inhalt bleibt dabei als Stand erhalten). Anzahl, Alter, Dateigröße und ausgeschlossene Ordner einstellbar.\n\nKategorien: `tools/vcs`, `editors/history`  \nSchlagwörter: history, local-history, backup, diff, restore, undo\n\n## Bedienung\n\n* **Ansicht „Historie“** als Reiter im Panel „Dateien“.\n* **Vollbild-Ansicht „Lokale Historie“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Lokale Historie: Stand jetzt sichern | Befehlspalette | – |\n| Lokale Historie öffnen | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Lokale Historie**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `enabled` | Beim Speichern Stände anlegen | Ja/Nein | true |\n| `maxEntries` | Stände je Datei (höchstens) | Zahl 5–500 | 50 |\n| `maxAgeDays` | Stände aufbewahren (Tage) | Zahl 1–365 | 30 |\n| `maxFileKb` | Größte gesicherte Datei (KB) | Zahl 16–8192 | 1024 |\n| `exclude` | Ausgeschlossene Ordner | Text | build,.git,.gradle,node_modules,.idea,.kotlin,.cxx,target |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n* `file-events` – auf Öffnen, Speichern und Ändern von Dateien reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Lokale Historie“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:local-history:packagePlugin` → `code-plugins/out/local-history/`.\n",
+        "en": "# Lokale Historie\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.local-history.code`\n\nNach dem Vorbild von Local History (xyz.local-history, MIT): legt bei jedem Speichern automatisch einen Stand der Datei an – außerhalb des Projekts, ohne Git – und zeigt die Stände der aktiven Datei in der Seitenleiste „Historie“: Zeit, Größe, Änderungen bis jetzt, Diff mit Zeilennummern und Wiederherstellen (der jetzige Inhalt bleibt dabei als Stand erhalten). Anzahl, Alter, Dateigröße und ausgeschlossene Ordner einstellbar.\n\nKategorien: `tools/vcs`, `editors/history`  \nSchlagwörter: history, local-history, backup, diff, restore, undo\n\n## Bedienung\n\n* **Ansicht „Historie“** als Reiter im Panel „Dateien“.\n* **Vollbild-Ansicht „Lokale Historie“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Lokale Historie: Stand jetzt sichern | Befehlspalette | – |\n| Lokale Historie öffnen | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Lokale Historie**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `enabled` | Beim Speichern Stände anlegen | Ja/Nein | true |\n| `maxEntries` | Stände je Datei (höchstens) | Zahl 5–500 | 50 |\n| `maxAgeDays` | Stände aufbewahren (Tage) | Zahl 1–365 | 30 |\n| `maxFileKb` | Größte gesicherte Datei (KB) | Zahl 16–8192 | 1024 |\n| `exclude` | Ausgeschlossene Ordner | Text | build,.git,.gradle,node_modules,.idea,.kotlin,.cxx,target |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n* `file-events` – auf Öffnen, Speichern und Ändern von Dateien reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Lokale Historie“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:local-history:packagePlugin` → `code-plugins/out/local-history/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.local-history.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -15630,7 +15708,7 @@
         "de": "Visueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose.",
         "en": "Visueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -15642,20 +15720,29 @@
         "events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.string-editor.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.string-editor.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.string-editor.code.zip",
-      "sha256": "f94966eb0a32b44156ed786f874a603ec289f0a8dbffffcd97f2938985037ab9",
-      "size": 84375,
+      "sha256": "8ee2c32ac482cd23edde5a71c1dce22e64254c4caeb0be48ca3092ff22c3252a",
+      "size": 84911,
       "published": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# String-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.string-editor.code`\n\nVisueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose.\n\nKategorien: `tools/android`, `languages/data/xml`  \nSchlagwörter: strings, resources, translation, i18n, android, xml, editor\n\n## Bedienung\n\n* **Ansicht „Strings“** als Reiter im Panel „Dateien“ – nur bei `gradleProject`.\n* **Vollbild-Ansicht „String-Editor“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im String-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → String-Editor**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `sortOnSave` | Beim Speichern alphabetisch sortieren | Ja/Nein | false |\n| `showDefault` | Bei Übersetzungen den Standardtext anzeigen | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `events` – allgemeine IDE-Ereignisse empfangen\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „String-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:string-editor:packagePlugin` → `code-plugins/out/string-editor/`.\n",
+        "en": "# String-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.string-editor.code`\n\nVisueller Editor für strings.xml: alle String-Dateien des Projekts in der Seitenleiste (nach Modul und Sprache), Bearbeiten in Listenansicht oder als XML, Suchen, Sortieren, Verschieben, Kopieren als @string/R.string, nicht übersetzbar markieren und fehlende Übersetzungen ergänzen. Kommentare, Arrays und Plurals bleiben unverändert. Portiert aus StringEditor (raredeveloperofc, GPL-3.0) nach Kotlin/Compose.\n\nKategorien: `tools/android`, `languages/data/xml`  \nSchlagwörter: strings, resources, translation, i18n, android, xml, editor\n\n## Bedienung\n\n* **Ansicht „Strings“** als Reiter im Panel „Dateien“ – nur bei `gradleProject`.\n* **Vollbild-Ansicht „String-Editor“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im String-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → String-Editor**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `sortOnSave` | Beim Speichern alphabetisch sortieren | Ja/Nein | false |\n| `showDefault` | Bei Übersetzungen den Standardtext anzeigen | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `events` – allgemeine IDE-Ereignisse empfangen\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „String-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:string-editor:packagePlugin` → `code-plugins/out/string-editor/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-11-27"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.string-editor.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -15836,7 +15923,7 @@
         "de": "Nach dem Vorbild von Todo Tree (Gruntfuggly.todo-tree, MIT): sammelt TODO, FIXME, HACK, BUG, XXX und NOTE aus allen Kommentaren des Projekts in einer Seitenleiste – nach Datei gruppiert, mit Filter je Markierung, Suche und Sprung an die Zeile. Markierungen und ausgeschlossene Ordner einstellbar.",
         "en": "Nach dem Vorbild von Todo Tree (Gruntfuggly.todo-tree, MIT): sammelt TODO, FIXME, HACK, BUG, XXX und NOTE aus allen Kommentaren des Projekts in einer Seitenleiste – nach Datei gruppiert, mit Filter je Markierung, Suche und Sprung an die Zeile. Markierungen und ausgeschlossene Ordner einstellbar."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -15848,20 +15935,29 @@
         "project-events"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.todo-tree.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.todo-tree.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.todo-tree.code.zip",
-      "sha256": "2c10c3a1b7dd6d0ee1a55a5dc1be9d7735afaabaf73247e26043002c916593ee",
-      "size": 31672,
+      "sha256": "1b85f39677a7e4fd9e6d325197b19616750b83ed43064f4fc4c40addcf28f102",
+      "size": 33001,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Todo Tree\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.todo-tree.code`\n\nNach dem Vorbild von Todo Tree (Gruntfuggly.todo-tree, MIT): sammelt TODO, FIXME, HACK, BUG, XXX und NOTE aus allen Kommentaren des Projekts in einer Seitenleiste – nach Datei gruppiert, mit Filter je Markierung, Suche und Sprung an die Zeile. Markierungen und ausgeschlossene Ordner einstellbar.\n\nKategorien: `tools/navigation`, `editors/annotations`  \nSchlagwörter: todo, fixme, hack, tasks, comments, todo tree\n\n## Bedienung\n\n* **Ansicht „TODOs“** als Reiter im Panel „Suche“.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| TODOs neu einlesen | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Todo Tree**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `tags` | Markierungen (durch Komma getrennt) | Text | TODO,FIXME,HACK,BUG,XXX,NOTE |\n| `exclude` | Ausgeschlossene Ordner | Text | build,.git,.gradle,node_modules,.idea,.kotlin,.cxx,target |\n| `maxFileKb` | Größte durchsuchte Datei (KB) | Zahl 16–8192 | 512 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `file-events` – auf Öffnen, Speichern und Ändern von Dateien reagieren\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Todo Tree“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:todo-tree:packagePlugin` → `code-plugins/out/todo-tree/`.\n",
+        "en": "# Todo Tree\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.todo-tree.code`\n\nNach dem Vorbild von Todo Tree (Gruntfuggly.todo-tree, MIT): sammelt TODO, FIXME, HACK, BUG, XXX und NOTE aus allen Kommentaren des Projekts in einer Seitenleiste – nach Datei gruppiert, mit Filter je Markierung, Suche und Sprung an die Zeile. Markierungen und ausgeschlossene Ordner einstellbar.\n\nKategorien: `tools/navigation`, `editors/annotations`  \nSchlagwörter: todo, fixme, hack, tasks, comments, todo tree\n\n## Bedienung\n\n* **Ansicht „TODOs“** als Reiter im Panel „Suche“.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| TODOs neu einlesen | Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Todo Tree**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `tags` | Markierungen (durch Komma getrennt) | Text | TODO,FIXME,HACK,BUG,XXX,NOTE |\n| `exclude` | Ausgeschlossene Ordner | Text | build,.git,.gradle,node_modules,.idea,.kotlin,.cxx,target |\n| `maxFileKb` | Größte durchsuchte Datei (KB) | Zahl 16–8192 | 512 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `commands` – Befehle in Befehlspalette und Menüs\n* `file-events` – auf Öffnen, Speichern und Ändern von Dateien reagieren\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Todo Tree“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:todo-tree:packagePlugin` → `code-plugins/out/todo-tree/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-26"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.todo-tree.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -15973,6 +16069,69 @@
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.web-preview.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE",
       "builtAt": "2026-12-08"
+    },
+    {
+      "id": "com.codeforge.plugin.composable-map.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/diagrams"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "compose",
+        "composable",
+        "jetpack compose",
+        "graph",
+        "svg",
+        "png",
+        "overview",
+        "architecture"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Composable Map",
+        "en": "Composable Map"
+      },
+      "summary": {
+        "de": "Visuelle Übersicht aller @Composable-Funktionen eines Projekts: Seitenleiste mit Aufrufbaum (Wurzeln oben, aufklappbar), Suche, Filter nach Modul und Sprung an die Definition. Export als SVG und PNG – Spalten von den Einstiegs-Composables bis zu den kleinsten Bausteinen, farbig nach Modul, mit Kurven für jeden Aufruf. Vorschauen und private Composables ein- oder ausblendbar, helles oder dunkles Bild.",
+        "en": "Visuelle Übersicht aller @Composable-Funktionen eines Projekts: Seitenleiste mit Aufrufbaum (Wurzeln oben, aufklappbar), Suche, Filter nach Modul und Sprung an die Definition. Export als SVG und PNG – Spalten von den Einstiegs-Composables bis zu den kleinsten Bausteinen, farbig nach Modul, mit Kurven für jeden Aufruf. Vorschauen und private Composables ein- oder ausblendbar, helles oder dunkles Bild."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "editor",
+        "files.read",
+        "files.write",
+        "commands",
+        "file-events",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.composable-map.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.composable-map.code.zip",
+      "sha256": "ed3a61c4bc51d3b5255c8d0f9d4e2818f27267bac81e9b6b9be8b1d75846fe18",
+      "size": 60558,
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "readme": {
+        "de": "# Composable Map\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.composable-map.code`\n\nVisuelle Übersicht aller @Composable-Funktionen eines Projekts: Seitenleiste mit Aufrufbaum (Wurzeln oben, aufklappbar), Suche, Filter nach Modul und Sprung an die Definition. Export als SVG und PNG – Spalten von den Einstiegs-Composables bis zu den kleinsten Bausteinen, farbig nach Modul, mit Kurven für jeden Aufruf. Vorschauen und private Composables ein- oder ausblendbar, helles oder dunkles Bild.\n\nKategorien: `tools/diagrams`, `tools/navigation`  \nSchlagwörter: compose, composable, jetpack compose, graph, svg, png, overview, architecture\n\n## Bedienung\n\n* **Ansicht „Composables“** als Reiter im Panel „Dateien“ – nur bei `gradleProject`.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Composables neu einlesen | Befehlspalette | – |\n| Composable-Übersicht als SVG und PNG exportieren | Befehlspalette | – |\n\n### So funktioniert es\n\n1. Projekt öffnen und in der Seitenleiste **Composables** antippen. Das Plugin liest alle `.kt`-Dateien\n   (ohne `build`, `.git` usw.) und findet jede Funktion mit `@Composable`.\n2. Der Baum beginnt bei den **Wurzeln** – Composables, die kein anderes Composable aufruft (Screens, Routen,\n   Dialoge). Pfeil antippen klappt die aufgerufenen Composables auf, die Zeile selbst öffnet die Definition.\n3. Suche nach Name oder Datei liefert eine flache Trefferliste; die Chips filtern nach Modul (Ordner vor `/src/`).\n4. Das Bild-Symbol im Kopf (oder Befehl „Composable-Übersicht als SVG und PNG exportieren“) schreibt\n   `composables.svg` und `composables.png` in den Zielordner, mit Modulfilter `composables-<modul>.svg/png`.\n   Beim Speichern einer `.kt`-Datei wird neu eingelesen.\n\nDas Bild ordnet die Composables in Spalten: links die Wurzeln, rechts davon jeweils die aufgerufenen Bausteine,\njede Kurve ist ein Aufruf, die Farbe zeigt das Modul. Das PNG hat doppelte Auflösung und wird bei großen Projekten\nauf höchstens 8192 px Seitenlänge verkleinert; das SVG bleibt verlustfrei und eignet sich für README und Wiki.\n\n![Beispiel: feature/git von CodeForgeMobile](docs/beispiel-feature-git.svg)\n\n**Grenzen:** Die Erkennung arbeitet auf dem Quelltext (ohne Compiler). Aufrufe über Variablen\n(`content()`-Lambdas, Slot-Parameter) und Composables aus Bibliotheken erscheinen nicht als Kante; gleichnamige\nFunktionen werden zuerst in derselben Datei, dann im selben Modul aufgelöst.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Composable Map**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `outputDir` | Zielordner (relativ zum Projekt) | Text | docs/composables |\n| `theme` | Bild | Auswahl: `light` (Hell), `dark` (Dunkel) | light |\n| `includePreviews` | @Preview-Funktionen zeigen | Ja/Nein | false |\n| `includePrivate` | Private Composables zeigen | Ja/Nein | true |\n| `includeTests` | Testordner durchsuchen | Ja/Nein | false |\n| `exclude` | Ausgeschlossene Ordner | Text | build,.git,.gradle,node_modules,.idea,.kotlin,.cxx,out |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n* `file-events` – auf Öffnen, Speichern und Ändern von Dateien reagieren\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Composable Map“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:composable-map:packagePlugin` → `code-plugins/out/composable-map/`.\n",
+        "en": "# Composable Map\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.composable-map.code`\n\nVisuelle Übersicht aller @Composable-Funktionen eines Projekts: Seitenleiste mit Aufrufbaum (Wurzeln oben, aufklappbar), Suche, Filter nach Modul und Sprung an die Definition. Export als SVG und PNG – Spalten von den Einstiegs-Composables bis zu den kleinsten Bausteinen, farbig nach Modul, mit Kurven für jeden Aufruf. Vorschauen und private Composables ein- oder ausblendbar, helles oder dunkles Bild.\n\nKategorien: `tools/diagrams`, `tools/navigation`  \nSchlagwörter: compose, composable, jetpack compose, graph, svg, png, overview, architecture\n\n## Bedienung\n\n* **Ansicht „Composables“** als Reiter im Panel „Dateien“ – nur bei `gradleProject`.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Composables neu einlesen | Befehlspalette | – |\n| Composable-Übersicht als SVG und PNG exportieren | Befehlspalette | – |\n\n### So funktioniert es\n\n1. Projekt öffnen und in der Seitenleiste **Composables** antippen. Das Plugin liest alle `.kt`-Dateien\n   (ohne `build`, `.git` usw.) und findet jede Funktion mit `@Composable`.\n2. Der Baum beginnt bei den **Wurzeln** – Composables, die kein anderes Composable aufruft (Screens, Routen,\n   Dialoge). Pfeil antippen klappt die aufgerufenen Composables auf, die Zeile selbst öffnet die Definition.\n3. Suche nach Name oder Datei liefert eine flache Trefferliste; die Chips filtern nach Modul (Ordner vor `/src/`).\n4. Das Bild-Symbol im Kopf (oder Befehl „Composable-Übersicht als SVG und PNG exportieren“) schreibt\n   `composables.svg` und `composables.png` in den Zielordner, mit Modulfilter `composables-<modul>.svg/png`.\n   Beim Speichern einer `.kt`-Datei wird neu eingelesen.\n\nDas Bild ordnet die Composables in Spalten: links die Wurzeln, rechts davon jeweils die aufgerufenen Bausteine,\njede Kurve ist ein Aufruf, die Farbe zeigt das Modul. Das PNG hat doppelte Auflösung und wird bei großen Projekten\nauf höchstens 8192 px Seitenlänge verkleinert; das SVG bleibt verlustfrei und eignet sich für README und Wiki.\n\n![Beispiel: feature/git von CodeForgeMobile](docs/beispiel-feature-git.svg)\n\n**Grenzen:** Die Erkennung arbeitet auf dem Quelltext (ohne Compiler). Aufrufe über Variablen\n(`content()`-Lambdas, Slot-Parameter) und Composables aus Bibliotheken erscheinen nicht als Kante; gleichnamige\nFunktionen werden zuerst in derselben Datei, dann im selben Modul aufgelöst.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Composable Map**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `outputDir` | Zielordner (relativ zum Projekt) | Text | docs/composables |\n| `theme` | Bild | Auswahl: `light` (Hell), `dark` (Dunkel) | light |\n| `includePreviews` | @Preview-Funktionen zeigen | Ja/Nein | false |\n| `includePrivate` | Private Composables zeigen | Ja/Nein | true |\n| `includeTests` | Testordner durchsuchen | Ja/Nein | false |\n| `exclude` | Ausgeschlossene Ordner | Text | build,.git,.gradle,node_modules,.idea,.kotlin,.cxx,out |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n* `file-events` – auf Öffnen, Speichern und Ändern von Dateien reagieren\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Composable Map“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:composable-map:packagePlugin` → `code-plugins/out/composable-map/`.\n"
+      },
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "GPL-3.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-26"
+        }
+      ],
+      "builtAt": "2026-12-26",
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.composable-map.code.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     }
   ],
   "tree": [

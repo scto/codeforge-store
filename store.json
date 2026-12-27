@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "plugin",
@@ -6175,23 +6175,31 @@
         "en": "kmp-lsp (Kotlin/Java/Swift) (Language Server)"
       },
       "summary": {
-        "de": "Bindet kmp-lsp (Kotlin/Java/Swift) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download kmp-lsp termux-2 von GitHub (aarch64/x86_64)).",
-        "en": "Bindet kmp-lsp (Kotlin/Java/Swift) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download kmp-lsp termux-2 von GitHub (aarch64/x86_64))."
+        "de": "Bindet kmp-lsp (Kotlin/Java/Swift) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download kmp-lsp termux-6 von GitHub (aarch64/x86_64)).",
+        "en": "Bindet kmp-lsp (Kotlin/Java/Swift) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download kmp-lsp termux-6 von GitHub (aarch64/x86_64))."
       },
-      "version": "1.0.2",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kmp-lsp.lsp-1.0.2.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kmp-lsp.lsp-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kmp-lsp.lsp.zip",
-      "sha256": "dfc524a8c699eafc59ed7b13bb4a061a53d6b73df572621c359d933fdb83b5a6",
-      "size": 970,
+      "sha256": "f08643b9256fb46ec6c3e52500a16cd7be7165567af2177d2f6d0b69c67f1eb6",
+      "size": 1770,
       "published": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-27",
+      "readme": {
+        "de": "# kmp-lsp (Kotlin/Java/Swift) (Language Server)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Sprachserver** · Version 1.1.0 · API 2\n\n`com.codeforge.plugin.kmp-lsp.lsp`\n\nBindet kmp-lsp (Kotlin/Java/Swift) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download kmp-lsp termux-6 von GitHub (aarch64/x86_64)).\n\n## Bedienung\n\n* Sprachserver **kmp-lsp (Kotlin/Java/Swift)** für kotlin, java, swift (Start: `${deps}/kmp-lsp/kmp-lsp`) – startet automatisch beim Öffnen einer passenden Datei. Pfad, Argumente und Umgebung lassen sich in `~/.codeforge/lsp.json` überschreiben.\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `kmp-lsp` über `download` (geprüft über `kmp-lsp`)\n* `kmp-lsp` über `download` (geprüft über `kmp-lsp`)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „kmp-lsp (Kotlin/Java/Swift) (Language Server)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `tool-plugins/src/com.codeforge.plugin.kmp-lsp.lsp` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n",
+        "en": "# kmp-lsp (Kotlin/Java/Swift) (Language Server)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Sprachserver** · Version 1.1.0 · API 2\n\n`com.codeforge.plugin.kmp-lsp.lsp`\n\nBindet kmp-lsp (Kotlin/Java/Swift) ein. Fehlende Programme installiert die App nach Bestätigung (sonst: Download kmp-lsp termux-6 von GitHub (aarch64/x86_64)).\n\n## Bedienung\n\n* Sprachserver **kmp-lsp (Kotlin/Java/Swift)** für kotlin, java, swift (Start: `${deps}/kmp-lsp/kmp-lsp`) – startet automatisch beim Öffnen einer passenden Datei. Pfad, Argumente und Umgebung lassen sich in `~/.codeforge/lsp.json` überschreiben.\n\n## Voraussetzungen\n\nFehlende Programme installiert die App nach dem Plugin automatisch (Termux-Paket bzw. passende Ubuntu-Quelle); ein roter Punkt in der Plugin-Verwaltung zeigt, was noch fehlt.\n\n* `kmp-lsp` über `download` (geprüft über `kmp-lsp`)\n* `kmp-lsp` über `download` (geprüft über `kmp-lsp`)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „kmp-lsp (Kotlin/Java/Swift) (Language Server)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `tool-plugins/src/com.codeforge.plugin.kmp-lsp.lsp` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-27"
+        },
         {
           "version": "1.0.2",
           "date": "2026-11-15"
@@ -6201,9 +6209,9 @@
           "date": "2026-11-15"
         }
       ],
+      "builtAt": "2026-12-27",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.kmp-lsp.lsp.svg",
-      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE",
-      "builtAt": "2026-11-15"
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
     {
       "id": "com.codeforge.plugin.kotlin-language-server.lsp",
@@ -11403,7 +11411,7 @@
         "de": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“.",
         "en": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.6.4",
+      "version": "1.6.5",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -11411,15 +11419,19 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.4.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.5.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kotlin-suite.zip",
-      "sha256": "8f32795da63ce2fc6b955e0d04b5499cb216446f9cba92c42145e635159e221b",
-      "size": 1429696,
+      "sha256": "47eeb718848900fecf7b6e63b3bf5b649456e74ed810a88841feb6d90b0648dd",
+      "size": 1429692,
       "published": "2026-12-13",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.6.5",
+          "date": "2026-12-27"
+        },
         {
           "version": "1.6.4",
           "date": "2026-12-26"

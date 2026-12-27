@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-27T17:33:41Z",
   "categories": [
     {
       "id": "plugin",
@@ -15785,13 +15785,15 @@
         "code-plugin",
         "sideload",
         "svg",
-        "vector",
-        "vector-drawable",
+        "ai",
+        "drawing",
+        "editor",
         "imagevector",
-        "png",
         "minify",
+        "png",
         "preview",
-        "editor"
+        "vector",
+        "vector-drawable"
       ],
       "kind": "code",
       "name": {
@@ -15799,33 +15801,38 @@
         "en": "SVG-Studio"
       },
       "summary": {
-        "de": "SVG ansehen, bearbeiten und anlegen: Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.",
-        "en": "SVG ansehen, bearbeiten und anlegen: Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive."
+        "de": "SVG ansehen, bearbeiten und anlegen – mit KI-Auftrag („Erzeuge ein SVG …“) und grafischem Editor (Auswahl, Verschieben, Größe, Rechteck, Ellipse, Linie, Stift, Text, Füllung, Kontur, Dicke, Deckkraft, Verläufe, Reihenfolge, Gruppen): Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.",
+        "en": "SVG ansehen, bearbeiten und anlegen – mit KI-Auftrag („Erzeuge ein SVG …“) und grafischem Editor (Auswahl, Verschieben, Größe, Rechteck, Ellipse, Linie, Stift, Text, Füllung, Kontur, Dicke, Deckkraft, Verläufe, Reihenfolge, Gruppen): Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive."
       },
-      "version": "2.0.3",
+      "version": "2.1.0",
       "author": "codeforge",
-      "apiVersion": 9,
+      "apiVersion": 11,
       "permissions": [
         "ui",
         "editor",
         "commands",
         "files.read",
-        "files.write"
+        "files.write",
+        "ai"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svg-tools.code-2.0.3.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svg-tools.code-2.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.svg-tools.code.zip",
-      "sha256": "96e43b69d1001252da45ced500c0d766cf4258b84a1d655ac53c312617848b4a",
-      "size": 166098,
+      "sha256": "e317ec601c41b5848246c191abb94f65e366fb6e680115909141e6ecb7b815f6",
+      "size": 232071,
       "published": "2026-12-16",
       "updated": "2026-12-27",
       "readme": {
-        "de": "# SVG-Studio\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 2.0.2 · API 9 · ab CodeForgeMobile 3.15.19\n\n`com.codeforge.plugin.svg-tools.code`\n\nSVG ansehen, bearbeiten und anlegen: Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.\n\nKategorien: `languages/svg`, `tools/assets`, `editors/visual`  \nSchlagwörter: svg, vector, vector-drawable, imagevector, png, minify, preview, editor\n\n## Bedienung\n\n* **Vollbild-Ansicht „SVG-Studio“** – erscheint nach dem Aktivieren des Plugins.\n* **Vollbild-Ansicht „Neue SVG-Datei“** – erscheint nach dem Aktivieren des Plugins.\n* **Editor-Ansicht (Tab)** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im SVG-Studio öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neue SVG-Datei | Kontextmenü im Dateibaum, Befehlspalette | – |\n| SVG verkleinern | Editor-Kontextmenü, Befehlspalette | – |\n| SVG formatieren | Editor-Kontextmenü, Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → SVG-Studio**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `openDirectly` | .svg-Dateien direkt im SVG-Studio öffnen | Ja/Nein | true |\n| `precision` | Nachkommastellen beim Verkleinern | Zahl 0–8 | 3 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „SVG-Studio“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:svg-tools:packagePlugin` → `code-plugins/out/svg-tools/`.\n",
-        "en": "# SVG-Studio\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 2.0.2 · API 9 · ab CodeForgeMobile 3.15.19\n\n`com.codeforge.plugin.svg-tools.code`\n\nSVG ansehen, bearbeiten und anlegen: Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.\n\nKategorien: `languages/svg`, `tools/assets`, `editors/visual`  \nSchlagwörter: svg, vector, vector-drawable, imagevector, png, minify, preview, editor\n\n## Bedienung\n\n* **Vollbild-Ansicht „SVG-Studio“** – erscheint nach dem Aktivieren des Plugins.\n* **Vollbild-Ansicht „Neue SVG-Datei“** – erscheint nach dem Aktivieren des Plugins.\n* **Editor-Ansicht (Tab)** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im SVG-Studio öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neue SVG-Datei | Kontextmenü im Dateibaum, Befehlspalette | – |\n| SVG verkleinern | Editor-Kontextmenü, Befehlspalette | – |\n| SVG formatieren | Editor-Kontextmenü, Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → SVG-Studio**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `openDirectly` | .svg-Dateien direkt im SVG-Studio öffnen | Ja/Nein | true |\n| `precision` | Nachkommastellen beim Verkleinern | Zahl 0–8 | 3 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „SVG-Studio“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:svg-tools:packagePlugin` → `code-plugins/out/svg-tools/`.\n"
+        "de": "# SVG-Studio\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 2.1.0 · API 11 · ab CodeForgeMobile 3.15.34\n\n`com.codeforge.plugin.svg-tools.code`\n\nSVG ansehen, bearbeiten und anlegen – mit KI-Auftrag („Erzeuge ein SVG …“) und grafischem Editor (Auswahl, Verschieben, Größe, Rechteck, Ellipse, Linie, Stift, Text, Füllung, Kontur, Dicke, Deckkraft, Verläufe, Reihenfolge, Gruppen): Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.\n\nKategorien: `languages/svg`, `tools/assets`, `editors/visual`  \nSchlagwörter: ai, drawing, editor, imagevector, minify, png, preview, svg, vector, vector-drawable\n\n## Bedienung\n\n* **Vollbild-Ansicht „SVG-Studio“** – erscheint nach dem Aktivieren des Plugins.\n* **Vollbild-Ansicht „Neue SVG-Datei“** – erscheint nach dem Aktivieren des Plugins.\n* **Editor-Ansicht (Tab)** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im SVG-Studio öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neue SVG-Datei | Kontextmenü im Dateibaum, Befehlspalette | – |\n| SVG verkleinern | Editor-Kontextmenü, Befehlspalette | – |\n| SVG formatieren | Editor-Kontextmenü, Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → SVG-Studio**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `openDirectly` | .svg-Dateien direkt im SVG-Studio öffnen | Ja/Nein | true |\n| `precision` | Nachkommastellen beim Verkleinern | Zahl 0–8 | 3 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `ai` – die in der App eingestellte KI nutzen (zählt aufs Tageslimit)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „SVG-Studio“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:svg-tools:packagePlugin` → `code-plugins/out/svg-tools/`.\n",
+        "en": "# SVG-Studio\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 2.1.0 · API 11 · ab CodeForgeMobile 3.15.34\n\n`com.codeforge.plugin.svg-tools.code`\n\nSVG ansehen, bearbeiten und anlegen – mit KI-Auftrag („Erzeuge ein SVG …“) und grafischem Editor (Auswahl, Verschieben, Größe, Rechteck, Ellipse, Linie, Stift, Text, Füllung, Kontur, Dicke, Deckkraft, Verläufe, Reihenfolge, Gruppen): Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.\n\nKategorien: `languages/svg`, `tools/assets`, `editors/visual`  \nSchlagwörter: ai, drawing, editor, imagevector, minify, png, preview, svg, vector, vector-drawable\n\n## Bedienung\n\n* **Vollbild-Ansicht „SVG-Studio“** – erscheint nach dem Aktivieren des Plugins.\n* **Vollbild-Ansicht „Neue SVG-Datei“** – erscheint nach dem Aktivieren des Plugins.\n* **Editor-Ansicht (Tab)** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im SVG-Studio öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neue SVG-Datei | Kontextmenü im Dateibaum, Befehlspalette | – |\n| SVG verkleinern | Editor-Kontextmenü, Befehlspalette | – |\n| SVG formatieren | Editor-Kontextmenü, Befehlspalette | – |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → SVG-Studio**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `openDirectly` | .svg-Dateien direkt im SVG-Studio öffnen | Ja/Nein | true |\n| `precision` | Nachkommastellen beim Verkleinern | Zahl 0–8 | 3 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `ai` – die in der App eingestellte KI nutzen (zählt aufs Tageslimit)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „SVG-Studio“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :code-plugins:svg-tools:packagePlugin` → `code-plugins/out/svg-tools/`.\n"
       },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-27"
+        },
         {
           "version": "2.0.3",
           "date": "2026-12-27"
@@ -16189,6 +16196,69 @@
       ],
       "builtAt": "2026-12-26",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.composable-map.code.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
+    },
+    {
+      "id": "com.codeforge.plugin.design-studio.code",
+      "category": "plugin",
+      "categories": [
+        "editors",
+        "editors/visual"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "design",
+        "figma",
+        "frames",
+        "mockup",
+        "pdf",
+        "png",
+        "prototype",
+        "svg",
+        "ui",
+        "wireframe"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Design-Studio",
+        "en": "Design-Studio"
+      },
+      "summary": {
+        "de": "Designs wie in Figma direkt auf dem Smartphone: Frames in festen Größen (Smartphone, Tablet, Desktop, Web, App-Icon, Social-Post, Story, A4, Präsentation oder frei), Formen, Text, Stift, Bilder, Verläufe, Kontur und Deckkraft, Ebenen-Reihenfolge und Gruppen; Lage und Größe per Zahl; Frames anlegen, umbenennen, drehen, in der Größe ändern und löschen; Vorschau je Frame mit Zoom; Quellcode als SVG (bearbeitbar), Vector Drawable, Compose-ImageVector und HTML; Import von SVG (als Frame), PNG, JPG, WebP und GIF; Export als SVG, PDF (alle Frames), HTML, PNG (frei und je Dichte), Vector Drawable und Compose; KI-Entwurf eines Frames. Gespeichert wird als .cfdesign (lesbares SVG), das aus dem Dateibaum direkt im Design-Studio öffnet.",
+        "en": "Designs wie in Figma direkt auf dem Smartphone: Frames in festen Größen (Smartphone, Tablet, Desktop, Web, App-Icon, Social-Post, Story, A4, Präsentation oder frei), Formen, Text, Stift, Bilder, Verläufe, Kontur und Deckkraft, Ebenen-Reihenfolge und Gruppen; Lage und Größe per Zahl; Frames anlegen, umbenennen, drehen, in der Größe ändern und löschen; Vorschau je Frame mit Zoom; Quellcode als SVG (bearbeitbar), Vector Drawable, Compose-ImageVector und HTML; Import von SVG (als Frame), PNG, JPG, WebP und GIF; Export als SVG, PDF (alle Frames), HTML, PNG (frei und je Dichte), Vector Drawable und Compose; KI-Entwurf eines Frames. Gespeichert wird als .cfdesign (lesbares SVG), das aus dem Dateibaum direkt im Design-Studio öffnet."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 11,
+      "permissions": [
+        "ui",
+        "editor",
+        "commands",
+        "files.read",
+        "files.write",
+        "ai"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.design-studio.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.design-studio.code.zip",
+      "sha256": "7dfc2effc721ba73574b71b50ef828e3cbe05816510796342de0848edc3aa1d4",
+      "size": 296614,
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "readme": {
+        "de": "# Design-Studio\n\nDesigns wie in Figma direkt in CodeForgeMobile.\n\n- **Frames** in festen Größen (Smartphone 360×800, Tablet, Desktop, Web, App-Icon, Social-Post, Story, A4, Präsentation) oder frei; anlegen, umbenennen, drehen, Größe ändern, löschen.\n- **Zeichnen**: Auswahl, Frame, Rechteck, Ellipse, Linie, Stift, Text; Füllung, Kontur, Dicke, Deckkraft, Eckenradius, Verläufe, Reihenfolge, Gruppen; Lage und Größe (X, Y, B, H) per Zahl.\n- **Vorschau** je Frame mit Zoom und Vollbild.\n- **Code**: Design-SVG (bearbeitbar mit Live-Vorschau), Frame als SVG, Vector Drawable, Compose-ImageVector und HTML.\n- **Import**: SVG als neuer Frame, PNG/JPG/WebP/GIF in den gewählten Frame, `.cfdesign` öffnen.\n- **Export**: Frame als SVG/HTML, Design als SVG, PDF mit einer Seite je Frame, dazu Vector Drawable, Compose, PNG (frei und je Dichte) und Data-URI.\n- **KI-Entwurf**: Beschreibung eingeben, das Ergebnis wird ein neuer Frame (KI-Anbieter in den Einstellungen nötig).\n\nDateiformat `.cfdesign`: ein SVG mit `data-cfdesign=\"1\"`; jeder Frame ist ein `<svg data-frame=\"Name\" x y width height>`.\nDie Datei lässt sich in jedem Browser oder Vektorprogramm öffnen.\n\nBefehle: „Neues Design“, „Im Design-Studio öffnen“. Mindestversion der App: 3.15.34 (Plugin-API 11).\n",
+        "en": "# Design-Studio\n\nDesigns wie in Figma direkt in CodeForgeMobile.\n\n- **Frames** in festen Größen (Smartphone 360×800, Tablet, Desktop, Web, App-Icon, Social-Post, Story, A4, Präsentation) oder frei; anlegen, umbenennen, drehen, Größe ändern, löschen.\n- **Zeichnen**: Auswahl, Frame, Rechteck, Ellipse, Linie, Stift, Text; Füllung, Kontur, Dicke, Deckkraft, Eckenradius, Verläufe, Reihenfolge, Gruppen; Lage und Größe (X, Y, B, H) per Zahl.\n- **Vorschau** je Frame mit Zoom und Vollbild.\n- **Code**: Design-SVG (bearbeitbar mit Live-Vorschau), Frame als SVG, Vector Drawable, Compose-ImageVector und HTML.\n- **Import**: SVG als neuer Frame, PNG/JPG/WebP/GIF in den gewählten Frame, `.cfdesign` öffnen.\n- **Export**: Frame als SVG/HTML, Design als SVG, PDF mit einer Seite je Frame, dazu Vector Drawable, Compose, PNG (frei und je Dichte) und Data-URI.\n- **KI-Entwurf**: Beschreibung eingeben, das Ergebnis wird ein neuer Frame (KI-Anbieter in den Einstellungen nötig).\n\nDateiformat `.cfdesign`: ein SVG mit `data-cfdesign=\"1\"`; jeder Frame ist ein `<svg data-frame=\"Name\" x y width height>`.\nDie Datei lässt sich in jedem Browser oder Vektorprogramm öffnen.\n\nBefehle: „Neues Design“, „Im Design-Studio öffnen“. Mindestversion der App: 3.15.34 (Plugin-API 11).\n"
+      },
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "GPL-3.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27"
+        }
+      ],
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.design-studio.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     }
   ],

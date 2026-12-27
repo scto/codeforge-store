@@ -15802,7 +15802,7 @@
         "de": "SVG ansehen, bearbeiten und anlegen: Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive.",
         "en": "SVG ansehen, bearbeiten und anlegen: Vorschau mit Zoom, Hintergrund (Schachbrett/hell/dunkel), Vollbild und Infozeile; Code mit XML-Farben, Live-Vorschau und Formen zum Einfügen; alle Farben auflisten und überall ersetzen; Elementbaum mit Attribut-Editor; Export als Android Vector Drawable (res/drawable), Compose-ImageVector (.kt), PNG in freier Größe oder je Dichte (mdpi–xxxhdpi) und Data-URI; Verkleinern und Formatieren; neue Dateien aus Vorlagen. .svg-Dateien öffnen direkt im Studio (abschaltbar), Rückgängig/Wiederholen und Speichern inklusive."
       },
-      "version": "2.0.2",
+      "version": "2.0.3",
       "author": "codeforge",
       "apiVersion": 9,
       "permissions": [
@@ -15813,10 +15813,10 @@
         "files.write"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svg-tools.code-2.0.2.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.svg-tools.code-2.0.3.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.svg-tools.code.zip",
-      "sha256": "7e7f70b8cc19a1443b9f7ea833bd170f2b8aa80f6c74313ccf82731bdd579848",
-      "size": 166063,
+      "sha256": "96e43b69d1001252da45ced500c0d766cf4258b84a1d655ac53c312617848b4a",
+      "size": 166098,
       "published": "2026-12-16",
       "updated": "2026-12-27",
       "readme": {
@@ -15826,6 +15826,10 @@
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-27"
+        },
         {
           "version": "2.0.2",
           "date": "2026-12-27"

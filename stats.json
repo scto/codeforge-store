@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-27T10:13:33Z",
+ "updated": "2026-12-27T17:34:38Z",
  "totals": {
-  "downloads": 4454,
+  "downloads": 4455,
   "ratings": 0
  },
  "items": {
@@ -982,7 +982,7 @@
    "downloads": 36
   },
   "com.codeforge.plugin.svg-tools.code": {
-   "downloads": 18
+   "downloads": 19
   },
   "com.codeforge.plugin.text-tools.code": {
    "downloads": 31
@@ -1001,6 +1001,9 @@
   },
   "com.codeforge.plugin.composable-map.code": {
    "downloads": 2
+  },
+  "com.codeforge.plugin.design-studio.code": {
+   "downloads": 0
   }
  }
 }

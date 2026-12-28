@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-27T17:34:38Z",
+ "updated": "2026-12-28T02:51:14Z",
  "totals": {
-  "downloads": 4455,
+  "downloads": 4460,
   "ratings": 0
  },
  "items": {
@@ -982,7 +982,7 @@
    "downloads": 36
   },
   "com.codeforge.plugin.svg-tools.code": {
-   "downloads": 19
+   "downloads": 22
   },
   "com.codeforge.plugin.text-tools.code": {
    "downloads": 31
@@ -1003,7 +1003,7 @@
    "downloads": 2
   },
   "com.codeforge.plugin.design-studio.code": {
-   "downloads": 0
+   "downloads": 2
   }
  }
 }

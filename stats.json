@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28T02:51:14Z",
+ "updated": "2026-12-28T04:04:25Z",
  "totals": {
   "downloads": 4460,
   "ratings": 0
@@ -1004,6 +1004,9 @@
   },
   "com.codeforge.plugin.design-studio.code": {
    "downloads": 2
+  },
+  "com.codeforge.plugin.plugin-code-ui.template": {
+   "downloads": 0
   }
  }
 }

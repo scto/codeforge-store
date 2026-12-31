@@ -11302,10 +11302,10 @@
         "en": "Groovy Suite"
       },
       "summary": {
-        "de": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
-        "en": "Groovy komplett: Groovy Language Server (wie in VS Code, mit Groovy 4 – führt auch Skripte aus), Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
+        "de": "Groovy komplett: Groovy Language Server als schneller Rust-Port (Nexus-SvK, im Plugin enthalten, ohne JVM-Start: Diagnosen, Hover, Vervollständigung, Definition, Verwendungen, Umbenennen, Symbole, Signaturhilfe), Groovy 4 für Skripte, Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
+        "en": "Groovy komplett: Groovy Language Server als schneller Rust-Port (Nexus-SvK, im Plugin enthalten, ohne JVM-Start: Diagnosen, Hover, Vervollständigung, Definition, Verwendungen, Umbenennen, Symbole, Signaturhilfe), Groovy 4 für Skripte, Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.6.0",
+      "version": "1.8.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -11313,15 +11313,19 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.6.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.8.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.groovy-suite.zip",
-      "sha256": "00b067ad0e4e26fa6214f8885fa1a111ade3c2f1f29f694bd451e01b08333575",
-      "size": 411188,
+      "sha256": "68f29708e09ea7673d77de33db4c2b9c4d3ee7555188d2f5d5f424f35faf7084",
+      "size": 7294113,
       "published": "2026-12-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-31",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.6.0",
           "date": "2026-12-18"
@@ -11335,9 +11339,9 @@
           "date": "2026-12-15"
         }
       ],
+      "builtAt": "2026-12-29",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.groovy-suite.svg",
-      "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.groovy-suite/LICENSE.txt",
-      "builtAt": "2026-12-17"
+      "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.groovy-suite/LICENSE.txt"
     },
     {
       "id": "com.codeforge.plugin.html-suite",
@@ -12373,6 +12377,7 @@
         "tool",
         "dalvik",
         "baksmali",
+        "apktool",
         "reverse-engineering"
       ],
       "kind": "declarative",
@@ -12381,10 +12386,10 @@
         "en": "Smali Suite"
       },
       "summary": {
-        "de": "Smali komplett: eigener Sprachserver smali-lsp (Rust, im Plugin enthalten) mit statischer Prüfung des Dalvik-Registermodells (.registers/.locals, Parameterregister, Wide-Paare), Labels und Formatgrenzen, Hover, Sprung zu Klassen und Membern über Dateien und Umbenennen von Labels; TextMate-Grammatik, Snippets und Befehle.",
-        "en": "Smali komplett: eigener Sprachserver smali-lsp (Rust, im Plugin enthalten) mit statischer Prüfung des Dalvik-Registermodells (.registers/.locals, Parameterregister, Wide-Paare), Labels und Formatgrenzen, Hover, Sprung zu Klassen und Membern über Dateien und Umbenennen von Labels; TextMate-Grammatik, Snippets und Befehle."
+        "de": "Smali komplett: der offizielle Sprachserver smali-lsp 2.2.0 (surendrajat/smali-lsp, Java) mit Diagnosen und Quick-Fixes, Hover, Sprung zu Definition und Verwendungen, Aufruf- und Typhierarchie, Code Lens, Inlay-Hinweisen, Semantic Tokens, Vervollständigung, Umbenennen, Symbolen und Formatieren; TextMate-Grammatik, Snippets und Befehle.",
+        "en": "Smali komplett: der offizielle Sprachserver smali-lsp 2.2.0 (surendrajat/smali-lsp, Java) mit Diagnosen und Quick-Fixes, Hover, Sprung zu Definition und Verwendungen, Aufruf- und Typhierarchie, Code Lens, Inlay-Hinweisen, Semantic Tokens, Vervollständigung, Umbenennen, Symbolen und Formatieren; TextMate-Grammatik, Snippets und Befehle."
       },
-      "version": "1.6.0",
+      "version": "1.8.0",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -12392,15 +12397,19 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.smali-suite-1.6.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.smali-suite-1.8.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.smali-suite.zip",
-      "sha256": "800be61f4961a27f4019fc7b0992bfa6c8ea88341368779648a0a8743de0b29a",
-      "size": 4766211,
+      "sha256": "cee72470521de3ae4210e107bf907b05e7b6a7d664a59678426e0c865536a73f",
+      "size": 228745,
       "published": "2026-12-13",
-      "updated": "2026-12-18",
+      "updated": "2026-12-31",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.6.0",
           "date": "2026-12-18"
@@ -12410,9 +12419,9 @@
           "date": "2026-12-13"
         }
       ],
+      "builtAt": "2026-12-29",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.smali-suite.svg",
-      "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.smali-suite/LICENSE.txt",
-      "builtAt": "2026-12-17"
+      "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.smali-suite/LICENSE.txt"
     },
     {
       "id": "com.codeforge.plugin.sql-suite",

@@ -1,6 +1,7 @@
 Drittsoftware in diesem Plugin
 
 * Tree-sitter-Grammatik (groovy): https://github.com/murtaza64/tree-sitter-groovy – MIT-Lizenz.
-  Native Bibliothek libtree-sitter-groovy.so und Queries: aus Commit 2a6ddd558b6aa39c5b77d8db9fe9baf817486b2c gebaut (tool-plugins/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+  Native Bibliothek libtree-sitter-groovy.so und Queries: aus Commit 2a6ddd558b6aa39c5b77d8db9fe9baf817486b2c gebaut (plugins/tools/suites/build_treesitter.sh, ABI-Version 14, Android-NDK).
+* groovy-language-server 0.1.0-58a84d4: https://github.com/Nexus-SvK/groovy-language-server (Rust-Port, Commit 58a84d4) – Apache-2.0-Lizenz; für Android (API 24, arm64-v8a, armeabi-v7a, x86_64) gebaut mit plugins/tools/suites/build_rust_crate.sh (cargo install --locked, aus Git).
 * TextMate-Grammatiken: aus CodeForge Mobile (feature/editor/src/main/assets/textmate), Lizenz der jeweiligen Grammatik.
-* Sprachserver und Formatierer werden nicht mitgeliefert; die App lädt sie nach Bestätigung (contributes.requires).
+* Sprachserver und Formatierer sind im Plugin enthalten (siehe oben).

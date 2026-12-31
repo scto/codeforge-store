@@ -13420,28 +13420,38 @@
         "de": "Nach dem Vorbild von Code Runner (formulahendry.code-runner): führt die aktive Datei mit einem Tipp im Terminal aus – Python, JavaScript, TypeScript, Kotlin-Skript, Kotlin, Java, C, C++, Go, Rust, Dart, Bash, Lua, PHP, Ruby, Perl, R, Swift und mehr. Vorher wird gespeichert; Befehle je Endung lassen sich in den Einstellungen überschreiben (Platzhalter $file, $dir, $name, $nameNoExt).",
         "en": "Nach dem Vorbild von Code Runner (formulahendry.code-runner): führt die aktive Datei mit einem Tipp im Terminal aus – Python, JavaScript, TypeScript, Kotlin-Skript, Kotlin, Java, C, C++, Go, Rust, Dart, Bash, Lua, PHP, Ruby, Perl, R, Swift und mehr. Vorher wird gespeichert; Befehle je Endung lassen sich in den Einstellungen überschreiben (Platzhalter $file, $dir, $name, $nameNoExt)."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
         "editor",
-        "commands"
+        "commands",
+        "ui"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.code-runner.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.code-runner.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.code-runner.code.zip",
-      "sha256": "8cf6b4adfe2b8aca906302470ad19d078eac6d3c076332279f258f62c3be5b5b",
-      "size": 7776,
+      "sha256": "b92b65124e8db67f21583502ce6e0791e03e6e9295ee9c14021ba3c4d90b18e7",
+      "size": 8980,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Code Runner\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.code-runner.code`\n\nNach dem Vorbild von Code Runner (formulahendry.code-runner): führt die aktive Datei mit einem Tipp im Terminal aus – Python, JavaScript, TypeScript, Kotlin-Skript, Kotlin, Java, C, C++, Go, Rust, Dart, Bash, Lua, PHP, Ruby, Perl, R, Swift und mehr. Vorher wird gespeichert; Befehle je Endung lassen sich in den Einstellungen überschreiben (Platzhalter $file, $dir, $name, $nameNoExt).\n\nKategorien: `tools/run`  \nSchlagwörter: run, runner, execute, script, terminal\n\n## Bedienung\n\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Code ausführen | Editor-Kontextmenü, Befehlspalette | `ctrl+alt+n` |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Code Runner**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `saveFirst` | Vor dem Ausführen speichern | Ja/Nein | true |\n| `overrides` | Eigene Befehle (endung=befehl; …) | Text | – |\n\n## Berechtigungen\n\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Code Runner“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:code-runner:packagePlugin` → `plugins/code/out/code-runner/`.\n",
+        "en": "# Code Runner\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.code-runner.code`\n\nNach dem Vorbild von Code Runner (formulahendry.code-runner): führt die aktive Datei mit einem Tipp im Terminal aus – Python, JavaScript, TypeScript, Kotlin-Skript, Kotlin, Java, C, C++, Go, Rust, Dart, Bash, Lua, PHP, Ruby, Perl, R, Swift und mehr. Vorher wird gespeichert; Befehle je Endung lassen sich in den Einstellungen überschreiben (Platzhalter $file, $dir, $name, $nameNoExt).\n\nKategorien: `tools/run`  \nSchlagwörter: run, runner, execute, script, terminal\n\n## Bedienung\n\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Code ausführen | Editor-Kontextmenü, Befehlspalette | `ctrl+alt+n` |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Code Runner**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `saveFirst` | Vor dem Ausführen speichern | Ja/Nein | true |\n| `overrides` | Eigene Befehle (endung=befehl; …) | Text | – |\n\n## Berechtigungen\n\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Code Runner“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:code-runner:packagePlugin` → `plugins/code/out/code-runner/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.code-runner.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13631,7 +13641,7 @@
         "de": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.",
         "en": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht."
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -13639,22 +13649,27 @@
         "network",
         "files.read",
         "files.write",
-        "commands"
+        "commands",
+        "editor"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.drawio-editor.code-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.drawio-editor.code-1.1.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.drawio-editor.code.zip",
-      "sha256": "191f72dd732effc13c47a0b4d7d524670b68738107b6326981d1ab22d8b73745",
-      "size": 37494,
+      "sha256": "fe030b5fb2d1055878e03b750ecf457d8727885c798740a44e1e1bca156539d9",
+      "size": 37539,
       "published": "2026-12-16",
       "updated": "2026-12-31",
       "readme": {
-        "de": "# draw.io-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.0 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.drawio-editor.code`\n\nNach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.\n\nKategorien: `tools/diagrams`, `editors/visual`  \nSchlagwörter: architecture, bpmn, diagram, diagrams.net, drawio, erd, flowchart, png, svg, uml\n\n## Bedienung\n\n* **Vollbild-Ansicht „draw.io“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im draw.io-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neues draw.io-Diagramm | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares SVG | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares PNG | Kontextmenü im Dateibaum, Befehlspalette | – |\n\n## Formate\n\n| Datei | Inhalt | Speichern |\n|---|---|---|\n| `.drawio`, `.dio` | Diagramm-XML | XML direkt |\n| `.drawio.svg` | SVG mit Diagramm im `content`-Attribut – überall als Bild sichtbar (GitHub, Markdown) | draw.io erzeugt das SVG neu |\n| `.drawio.png` | PNG mit Diagramm im Textblock `mxfile` | draw.io erzeugt das PNG neu |\n\nExport (Symbol oben rechts): SVG, PNG, bearbeitbares SVG oder PNG – als neue Datei neben dem Diagramm.\n\n## Einstellungen\n\nThema (folgt sonst hell/dunkel der App), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken\n(HTTPS-URLs, erscheinen in draw.io unter „Bibliotheken“). Änderungen gelten beim nächsten Öffnen.\n\nNicht enthalten (gegenüber der VS-Code-Erweiterung): Offline-Modus mit gebündeltem draw.io, Live Share und\nCode-Links (`#Symbol` im Label).\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → draw.io**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `autosave` | Automatisch speichern | Ja/Nein | false |\n| `theme` | Thema | Auswahl: `auto` (Automatisch (App)), `kennedy` (Kennedy), `min` (Minimal), `atlas` (Atlas), `dark` (Dunkel), `simple` (Einfach), `sketch` (Skizze) | auto |\n| `sketch` | Skizzen-Stil (handgezeichnet) | Ja/Nein | false |\n| `grid` | Raster anzeigen | Ja/Nein | true |\n| `math` | LaTeX-Formeln | Ja/Nein | false |\n| `libraries` | Eigene Bibliotheken | Text | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „draw.io-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:drawio-editor:packagePlugin` → `plugins/code/out/drawio-editor/`.\n",
-        "en": "# draw.io-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.0 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.drawio-editor.code`\n\nNach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.\n\nKategorien: `tools/diagrams`, `editors/visual`  \nSchlagwörter: architecture, bpmn, diagram, diagrams.net, drawio, erd, flowchart, png, svg, uml\n\n## Bedienung\n\n* **Vollbild-Ansicht „draw.io“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im draw.io-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neues draw.io-Diagramm | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares SVG | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares PNG | Kontextmenü im Dateibaum, Befehlspalette | – |\n\n## Formate\n\n| Datei | Inhalt | Speichern |\n|---|---|---|\n| `.drawio`, `.dio` | Diagramm-XML | XML direkt |\n| `.drawio.svg` | SVG mit Diagramm im `content`-Attribut – überall als Bild sichtbar (GitHub, Markdown) | draw.io erzeugt das SVG neu |\n| `.drawio.png` | PNG mit Diagramm im Textblock `mxfile` | draw.io erzeugt das PNG neu |\n\nExport (Symbol oben rechts): SVG, PNG, bearbeitbares SVG oder PNG – als neue Datei neben dem Diagramm.\n\n## Einstellungen\n\nThema (folgt sonst hell/dunkel der App), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken\n(HTTPS-URLs, erscheinen in draw.io unter „Bibliotheken“). Änderungen gelten beim nächsten Öffnen.\n\nNicht enthalten (gegenüber der VS-Code-Erweiterung): Offline-Modus mit gebündeltem draw.io, Live Share und\nCode-Links (`#Symbol` im Label).\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → draw.io**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `autosave` | Automatisch speichern | Ja/Nein | false |\n| `theme` | Thema | Auswahl: `auto` (Automatisch (App)), `kennedy` (Kennedy), `min` (Minimal), `atlas` (Atlas), `dark` (Dunkel), `simple` (Einfach), `sketch` (Skizze) | auto |\n| `sketch` | Skizzen-Stil (handgezeichnet) | Ja/Nein | false |\n| `grid` | Raster anzeigen | Ja/Nein | true |\n| `math` | LaTeX-Formeln | Ja/Nein | false |\n| `libraries` | Eigene Bibliotheken | Text | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „draw.io-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:drawio-editor:packagePlugin` → `plugins/code/out/drawio-editor/`.\n"
+        "de": "# draw.io-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.drawio-editor.code`\n\nNach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.\n\nKategorien: `tools/diagrams`, `editors/visual`  \nSchlagwörter: architecture, bpmn, diagram, diagrams.net, drawio, erd, flowchart, png, svg, uml\n\n## Bedienung\n\n* **Vollbild-Ansicht „draw.io“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im draw.io-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neues draw.io-Diagramm | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares SVG | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares PNG | Kontextmenü im Dateibaum, Befehlspalette | – |\n\n## Formate\n\n| Datei | Inhalt | Speichern |\n|---|---|---|\n| `.drawio`, `.dio` | Diagramm-XML | XML direkt |\n| `.drawio.svg` | SVG mit Diagramm im `content`-Attribut – überall als Bild sichtbar (GitHub, Markdown) | draw.io erzeugt das SVG neu |\n| `.drawio.png` | PNG mit Diagramm im Textblock `mxfile` | draw.io erzeugt das PNG neu |\n\nExport (Symbol oben rechts): SVG, PNG, bearbeitbares SVG oder PNG – als neue Datei neben dem Diagramm.\n\n## Einstellungen\n\nThema (folgt sonst hell/dunkel der App), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken\n(HTTPS-URLs, erscheinen in draw.io unter „Bibliotheken“). Änderungen gelten beim nächsten Öffnen.\n\nNicht enthalten (gegenüber der VS-Code-Erweiterung): Offline-Modus mit gebündeltem draw.io, Live Share und\nCode-Links (`#Symbol` im Label).\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → draw.io**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `autosave` | Automatisch speichern | Ja/Nein | false |\n| `theme` | Thema | Auswahl: `auto` (Automatisch (App)), `kennedy` (Kennedy), `min` (Minimal), `atlas` (Atlas), `dark` (Dunkel), `simple` (Einfach), `sketch` (Skizze) | auto |\n| `sketch` | Skizzen-Stil (handgezeichnet) | Ja/Nein | false |\n| `grid` | Raster anzeigen | Ja/Nein | true |\n| `math` | LaTeX-Formeln | Ja/Nein | false |\n| `libraries` | Eigene Bibliotheken | Text | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „draw.io-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:drawio-editor:packagePlugin` → `plugins/code/out/drawio-editor/`.\n",
+        "en": "# draw.io-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.drawio-editor.code`\n\nNach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.\n\nKategorien: `tools/diagrams`, `editors/visual`  \nSchlagwörter: architecture, bpmn, diagram, diagrams.net, drawio, erd, flowchart, png, svg, uml\n\n## Bedienung\n\n* **Vollbild-Ansicht „draw.io“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im draw.io-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neues draw.io-Diagramm | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares SVG | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares PNG | Kontextmenü im Dateibaum, Befehlspalette | – |\n\n## Formate\n\n| Datei | Inhalt | Speichern |\n|---|---|---|\n| `.drawio`, `.dio` | Diagramm-XML | XML direkt |\n| `.drawio.svg` | SVG mit Diagramm im `content`-Attribut – überall als Bild sichtbar (GitHub, Markdown) | draw.io erzeugt das SVG neu |\n| `.drawio.png` | PNG mit Diagramm im Textblock `mxfile` | draw.io erzeugt das PNG neu |\n\nExport (Symbol oben rechts): SVG, PNG, bearbeitbares SVG oder PNG – als neue Datei neben dem Diagramm.\n\n## Einstellungen\n\nThema (folgt sonst hell/dunkel der App), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken\n(HTTPS-URLs, erscheinen in draw.io unter „Bibliotheken“). Änderungen gelten beim nächsten Öffnen.\n\nNicht enthalten (gegenüber der VS-Code-Erweiterung): Offline-Modus mit gebündeltem draw.io, Live Share und\nCode-Links (`#Symbol` im Label).\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → draw.io**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `autosave` | Automatisch speichern | Ja/Nein | false |\n| `theme` | Thema | Auswahl: `auto` (Automatisch (App)), `kennedy` (Kennedy), `min` (Minimal), `atlas` (Atlas), `dark` (Dunkel), `simple` (Einfach), `sketch` (Skizze) | auto |\n| `sketch` | Skizzen-Stil (handgezeichnet) | Ja/Nein | false |\n| `grid` | Raster anzeigen | Ja/Nein | true |\n| `math` | LaTeX-Formeln | Ja/Nein | false |\n| `libraries` | Eigene Bibliotheken | Text | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „draw.io-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:drawio-editor:packagePlugin` → `plugins/code/out/drawio-editor/`.\n"
       },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-31"
@@ -14312,7 +14327,7 @@
         "de": "Hex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette.",
         "en": "Hex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette."
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "codeforge",
       "apiVersion": 9,
       "permissions": [
@@ -14320,18 +14335,27 @@
         "commands",
         "editor",
         "files.read",
-        "files.write"
+        "files.write",
+        "commands.execute"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.hex-editor.code-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.hex-editor.code-1.1.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.hex-editor.code.zip",
-      "sha256": "4a1ee4543ea6eb26cda5122a9260e63da931fb15aa63311d519dddbd540fbf95",
-      "size": 67224,
+      "sha256": "5421f9cc31c83fa0e4a8a89eda970301a50a4193fc8a9d0570820d6eec421f5b",
+      "size": 68634,
       "published": "2026-12-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Hex-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.1 · API 9 · ab CodeForgeMobile 3.15.19\n\n`com.codeforge.plugin.hex-editor.code`\n\nHex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette.\n\nKategorien: `editors/binary`, `tools/files`  \nSchlagwörter: hex, binary, bytes, inspector, editor\n\n## Bedienung\n\n* **Vollbild-Ansicht** – erscheint nach dem Aktivieren des Plugins.\n* **Editor-Ansicht (Tab)** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im Hex-Editor öffnen | Kontextmenü im Dateibaum | – |\n| Aktive Datei im Hex-Editor öffnen | Editor-Kontextmenü, Befehlspalette | `ctrl+alt+h` |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Hex-Editor**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `bytesPerRow` | Bytes pro Zeile | Auswahl: `4` (4), `8` (8), `16` (16) | 8 |\n| `uppercase` | Hex in Großbuchstaben | Ja/Nein | true |\n| `littleEndian` | Little Endian im Daten-Inspektor | Ja/Nein | true |\n| `maxFileMb` | Max. Dateigröße zum Bearbeiten (MB) | Zahl 1–256 | 32 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands.execute` – Befehle der App und anderer Plugins ausführen\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Hex-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:hex-editor:packagePlugin` → `plugins/code/out/hex-editor/`.\n",
+        "en": "# Hex-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.1 · API 9 · ab CodeForgeMobile 3.15.19\n\n`com.codeforge.plugin.hex-editor.code`\n\nHex-Editor nach dem Vorbild von VS Code Hex Editor: Binärdateien als Hex und Text ansehen und bearbeiten (Ersetzen, Einfügen, Löschen, Rückgängig), Daten-Inspektor (Ganzzahlen, Gleitkomma, UTF-8/16, Little/Big Endian), Suche nach Text oder Byte-Mustern mit ??-Platzhaltern und Sprung zu Offset. Öffnen über das Kontextmenü des Dateibaums, das Editor-Menü oder die Befehlspalette.\n\nKategorien: `editors/binary`, `tools/files`  \nSchlagwörter: hex, binary, bytes, inspector, editor\n\n## Bedienung\n\n* **Vollbild-Ansicht** – erscheint nach dem Aktivieren des Plugins.\n* **Editor-Ansicht (Tab)** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im Hex-Editor öffnen | Kontextmenü im Dateibaum | – |\n| Aktive Datei im Hex-Editor öffnen | Editor-Kontextmenü, Befehlspalette | `ctrl+alt+h` |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Hex-Editor**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `bytesPerRow` | Bytes pro Zeile | Auswahl: `4` (4), `8` (8), `16` (16) | 8 |\n| `uppercase` | Hex in Großbuchstaben | Ja/Nein | true |\n| `littleEndian` | Little Endian im Daten-Inspektor | Ja/Nein | true |\n| `maxFileMb` | Max. Dateigröße zum Bearbeiten (MB) | Zahl 1–256 | 32 |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands.execute` – Befehle der App und anderer Plugins ausführen\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Hex-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:hex-editor:packagePlugin` → `plugins/code/out/hex-editor/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-22"
@@ -14341,7 +14365,7 @@
           "date": "2026-12-15"
         }
       ],
-      "builtAt": "2026-12-22",
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.hex-editor.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -14886,29 +14910,39 @@
         "de": "Nach dem Vorbild von omni-viewer: spielt Audio (MP3, WAV, OGG, M4A, AAC, FLAC, OPUS) und Video (MP4, WEBM, MKV, 3GP, MOV) direkt in der App ab und zeigt Dauer, Auflösung, Bitrate, Codec und Titel.",
         "en": "Nach dem Vorbild von omni-viewer: spielt Audio (MP3, WAV, OGG, M4A, AAC, FLAC, OPUS) und Video (MP4, WEBM, MKV, 3GP, MOV) direkt in der App ab und zeigt Dauer, Auflösung, Bitrate, Codec und Titel."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
         "ui",
         "commands",
-        "files.read"
+        "files.read",
+        "editor"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.media-viewer.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.media-viewer.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.media-viewer.code.zip",
-      "sha256": "b4f3a4ce9b834ea9a352c05ce29a46980a3ca1db33d7204ff3fd7bfe2876d314",
-      "size": 15420,
+      "sha256": "73730883effc496afa442fd7294803af3cddd0611060fbe57711ee25573e36af",
+      "size": 16416,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Medien-Viewer\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.media-viewer.code`\n\nNach dem Vorbild von omni-viewer: spielt Audio (MP3, WAV, OGG, M4A, AAC, FLAC, OPUS) und Video (MP4, WEBM, MKV, 3GP, MOV) direkt in der App ab und zeigt Dauer, Auflösung, Bitrate, Codec und Titel.\n\nKategorien: `viewers/media`  \nSchlagwörter: audio, video, mp3, mp4, player, media\n\n## Bedienung\n\n* **Vollbild-Ansicht „Medien“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im Medien-Viewer öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Medien-Viewer“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:media-viewer:packagePlugin` → `plugins/code/out/media-viewer/`.\n",
+        "en": "# Medien-Viewer\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.media-viewer.code`\n\nNach dem Vorbild von omni-viewer: spielt Audio (MP3, WAV, OGG, M4A, AAC, FLAC, OPUS) und Video (MP4, WEBM, MKV, 3GP, MOV) direkt in der App ab und zeigt Dauer, Auflösung, Bitrate, Codec und Titel.\n\nKategorien: `viewers/media`  \nSchlagwörter: audio, video, mp3, mp4, player, media\n\n## Bedienung\n\n* **Vollbild-Ansicht „Medien“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im Medien-Viewer öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Medien-Viewer“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:media-viewer:packagePlugin` → `plugins/code/out/media-viewer/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.media-viewer.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -14990,29 +15024,39 @@
         "de": "Nach dem Vorbild von Office Viewer (cweijan.vscode-office): DOCX (Absätze, Überschriften, Listen, Tabellen als Text), XLSX (Tabellenblätter als Raster mit gemeinsamen Zeichenketten, Zahlen und Formeln als Werte) und PPTX (Texte je Folie) lesen – ohne Netz und ohne Office-App.",
         "en": "Nach dem Vorbild von Office Viewer (cweijan.vscode-office): DOCX (Absätze, Überschriften, Listen, Tabellen als Text), XLSX (Tabellenblätter als Raster mit gemeinsamen Zeichenketten, Zahlen und Formeln als Werte) und PPTX (Texte je Folie) lesen – ohne Netz und ohne Office-App."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
         "ui",
         "commands",
-        "files.read"
+        "files.read",
+        "editor"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.office-viewer.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.office-viewer.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.office-viewer.code.zip",
-      "sha256": "7c7472646fdbdc5627146655ada40018fc8bb72d606f2093e5162fd4d1b66d52",
-      "size": 37004,
+      "sha256": "3a030c82ef3bc264bfc722c8085b4f6af923c9649c18c686185b3970893fbbde",
+      "size": 37873,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Office-Viewer\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.office-viewer.code`\n\nNach dem Vorbild von Office Viewer (cweijan.vscode-office): DOCX (Absätze, Überschriften, Listen, Tabellen als Text), XLSX (Tabellenblätter als Raster mit gemeinsamen Zeichenketten, Zahlen und Formeln als Werte) und PPTX (Texte je Folie) lesen – ohne Netz und ohne Office-App.\n\nKategorien: `viewers/documents`  \nSchlagwörter: docx, xlsx, pptx, office, word, excel, viewer\n\n## Bedienung\n\n* **Vollbild-Ansicht „Office“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im Office-Viewer öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Office-Viewer“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:office-viewer:packagePlugin` → `plugins/code/out/office-viewer/`.\n",
+        "en": "# Office-Viewer\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.office-viewer.code`\n\nNach dem Vorbild von Office Viewer (cweijan.vscode-office): DOCX (Absätze, Überschriften, Listen, Tabellen als Text), XLSX (Tabellenblätter als Raster mit gemeinsamen Zeichenketten, Zahlen und Formeln als Werte) und PPTX (Texte je Folie) lesen – ohne Netz und ohne Office-App.\n\nKategorien: `viewers/documents`  \nSchlagwörter: docx, xlsx, pptx, office, word, excel, viewer\n\n## Bedienung\n\n* **Vollbild-Ansicht „Office“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im Office-Viewer öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Office-Viewer“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:office-viewer:packagePlugin` → `plugins/code/out/office-viewer/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.office-viewer.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -15197,29 +15241,39 @@
         "de": "Nach dem Vorbild von vscode-pdf (tomoki1207.pdf): zeigt PDF-Dateien mit dem eingebauten PDF-Renderer von Android – Seiten untereinander, Zoom, Sprung zu Seite, Seitenzahl. Ohne Netz, ohne zusätzliche Bibliothek.",
         "en": "Nach dem Vorbild von vscode-pdf (tomoki1207.pdf): zeigt PDF-Dateien mit dem eingebauten PDF-Renderer von Android – Seiten untereinander, Zoom, Sprung zu Seite, Seitenzahl. Ohne Netz, ohne zusätzliche Bibliothek."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
         "ui",
         "commands",
-        "files.read"
+        "files.read",
+        "editor"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.pdf-viewer.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.pdf-viewer.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.pdf-viewer.code.zip",
-      "sha256": "833cb9fe090f83530bf3e323ab98b745697b74cf20c4266364645f2bc2bb2d13",
-      "size": 24682,
+      "sha256": "148b705d32bcc4679059edb3dbba2affb3eb9f5395d61cc49b5b591d9585bc93",
+      "size": 25634,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# PDF-Viewer\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.pdf-viewer.code`\n\nNach dem Vorbild von vscode-pdf (tomoki1207.pdf): zeigt PDF-Dateien mit dem eingebauten PDF-Renderer von Android – Seiten untereinander, Zoom, Sprung zu Seite, Seitenzahl. Ohne Netz, ohne zusätzliche Bibliothek.\n\nKategorien: `viewers/documents`  \nSchlagwörter: pdf, viewer, document\n\n## Bedienung\n\n* **Vollbild-Ansicht „PDF“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im PDF-Viewer öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „PDF-Viewer“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:pdf-viewer:packagePlugin` → `plugins/code/out/pdf-viewer/`.\n",
+        "en": "# PDF-Viewer\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.pdf-viewer.code`\n\nNach dem Vorbild von vscode-pdf (tomoki1207.pdf): zeigt PDF-Dateien mit dem eingebauten PDF-Renderer von Android – Seiten untereinander, Zoom, Sprung zu Seite, Seitenzahl. Ohne Netz, ohne zusätzliche Bibliothek.\n\nKategorien: `viewers/documents`  \nSchlagwörter: pdf, viewer, document\n\n## Bedienung\n\n* **Vollbild-Ansicht „PDF“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im PDF-Viewer öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „PDF-Viewer“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:pdf-viewer:packagePlugin` → `plugins/code/out/pdf-viewer/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.pdf-viewer.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -16489,7 +16543,7 @@
         "de": "Wie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.",
         "en": "Wie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -16497,22 +16551,27 @@
         "commands",
         "files.read",
         "files.write",
-        "project-events"
+        "project-events",
+        "commands.execute"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.recommendations.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.recommendations.code-1.0.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.recommendations.code.zip",
-      "sha256": "8b28f726e451df4e7044bd8dca60b0ff66c983b6e36e66ff3ff785bd076632eb",
-      "size": 47024,
+      "sha256": "8663312460906a9181c27bf62f9cd6c1e1fb34f99e46d11fb9be038c907f4da8",
+      "size": 47062,
       "published": "2026-12-31",
       "updated": "2026-12-31",
       "readme": {
-        "de": "# Empfehlungen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.recommendations.code`\n\nWie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.\n\nKategorien: `tools/project`, `tools/productivity`  \nSchlagwörter: recommendations, extensions, workspace, store, suggestions, vscode\n\n## Bedienung\n\n* **Ansicht „Empfohlen“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an).\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Empfohlene Plugins anzeigen | Befehlspalette | – |\n| Empfehlungen neu ermitteln | Befehlspalette | – |\n\n## Woher die Vorschläge kommen\n\n1. **Workspace** – `.codeforge/extensions.json` (`recommendations`, `unwantedRecommendations`), wie `.vscode/extensions.json`.\n2. **Aus VS Code** – `.vscode/extensions.json`; bekannte Erweiterungen (Error Lens, GitLens, Draw.io Integration,\n   REST Client, Todo Tree, Dart/Flutter, rust-analyzer, Pylance, Red Hat Java/YAML/XML …) werden auf das passende\n   CodeForge-Plugin abgebildet.\n3. **Passend zum Projekt** – Dateien im Workspace (ohne `build`, `node_modules`, versteckte Ordner): z. B.\n   `build.gradle.kts` → Gradle-Aufgaben, kmp-lsp; `androidx.compose` in den Build-Dateien → Composable Map;\n   `pubspec.yaml` → Dart-Server, Flutter-Generatoren; `Cargo.toml` → rust-analyzer; `*.drawio` → draw.io-Editor.\n   Wird ein Sprachserver empfohlen, kommt Error Lens dazu.\n\n**Holen** öffnet den Store mit dem Plugin (Befehl `cfm.store.open`). **Für Workspace empfehlen** schreibt die ID in\n`.codeforge/extensions.json` (für alle, die das Projekt öffnen), **Ausblenden** trägt sie unter\n`unwantedRecommendations` ein. Installierte Plugins erkennt die App über `cfm.plugins.installed`.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Empfehlungen**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `statusBar` | Zähler in der Statusleiste | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Empfehlungen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:recommendations:packagePlugin` → `plugins/code/out/recommendations/`.\n",
-        "en": "# Empfehlungen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.recommendations.code`\n\nWie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.\n\nKategorien: `tools/project`, `tools/productivity`  \nSchlagwörter: recommendations, extensions, workspace, store, suggestions, vscode\n\n## Bedienung\n\n* **Ansicht „Empfohlen“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an).\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Empfohlene Plugins anzeigen | Befehlspalette | – |\n| Empfehlungen neu ermitteln | Befehlspalette | – |\n\n## Woher die Vorschläge kommen\n\n1. **Workspace** – `.codeforge/extensions.json` (`recommendations`, `unwantedRecommendations`), wie `.vscode/extensions.json`.\n2. **Aus VS Code** – `.vscode/extensions.json`; bekannte Erweiterungen (Error Lens, GitLens, Draw.io Integration,\n   REST Client, Todo Tree, Dart/Flutter, rust-analyzer, Pylance, Red Hat Java/YAML/XML …) werden auf das passende\n   CodeForge-Plugin abgebildet.\n3. **Passend zum Projekt** – Dateien im Workspace (ohne `build`, `node_modules`, versteckte Ordner): z. B.\n   `build.gradle.kts` → Gradle-Aufgaben, kmp-lsp; `androidx.compose` in den Build-Dateien → Composable Map;\n   `pubspec.yaml` → Dart-Server, Flutter-Generatoren; `Cargo.toml` → rust-analyzer; `*.drawio` → draw.io-Editor.\n   Wird ein Sprachserver empfohlen, kommt Error Lens dazu.\n\n**Holen** öffnet den Store mit dem Plugin (Befehl `cfm.store.open`). **Für Workspace empfehlen** schreibt die ID in\n`.codeforge/extensions.json` (für alle, die das Projekt öffnen), **Ausblenden** trägt sie unter\n`unwantedRecommendations` ein. Installierte Plugins erkennt die App über `cfm.plugins.installed`.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Empfehlungen**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `statusBar` | Zähler in der Statusleiste | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Empfehlungen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:recommendations:packagePlugin` → `plugins/code/out/recommendations/`.\n"
+        "de": "# Empfehlungen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.recommendations.code`\n\nWie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.\n\nKategorien: `tools/project`, `tools/productivity`  \nSchlagwörter: recommendations, extensions, workspace, store, suggestions, vscode\n\n## Bedienung\n\n* **Ansicht „Empfohlen“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an).\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Empfohlene Plugins anzeigen | Befehlspalette | – |\n| Empfehlungen neu ermitteln | Befehlspalette | – |\n\n## Woher die Vorschläge kommen\n\n1. **Workspace** – `.codeforge/extensions.json` (`recommendations`, `unwantedRecommendations`), wie `.vscode/extensions.json`.\n2. **Aus VS Code** – `.vscode/extensions.json`; bekannte Erweiterungen (Error Lens, GitLens, Draw.io Integration,\n   REST Client, Todo Tree, Dart/Flutter, rust-analyzer, Pylance, Red Hat Java/YAML/XML …) werden auf das passende\n   CodeForge-Plugin abgebildet.\n3. **Passend zum Projekt** – Dateien im Workspace (ohne `build`, `node_modules`, versteckte Ordner): z. B.\n   `build.gradle.kts` → Gradle-Aufgaben, kmp-lsp; `androidx.compose` in den Build-Dateien → Composable Map;\n   `pubspec.yaml` → Dart-Server, Flutter-Generatoren; `Cargo.toml` → rust-analyzer; `*.drawio` → draw.io-Editor.\n   Wird ein Sprachserver empfohlen, kommt Error Lens dazu.\n\n**Holen** öffnet den Store mit dem Plugin (Befehl `cfm.store.open`). **Für Workspace empfehlen** schreibt die ID in\n`.codeforge/extensions.json` (für alle, die das Projekt öffnen), **Ausblenden** trägt sie unter\n`unwantedRecommendations` ein. Installierte Plugins erkennt die App über `cfm.plugins.installed`.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Empfehlungen**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `statusBar` | Zähler in der Statusleiste | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n* `commands.execute` – Befehle der App und anderer Plugins ausführen\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Empfehlungen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:recommendations:packagePlugin` → `plugins/code/out/recommendations/`.\n",
+        "en": "# Empfehlungen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.1 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.recommendations.code`\n\nWie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.\n\nKategorien: `tools/project`, `tools/productivity`  \nSchlagwörter: recommendations, extensions, workspace, store, suggestions, vscode\n\n## Bedienung\n\n* **Ansicht „Empfohlen“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an).\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Empfohlene Plugins anzeigen | Befehlspalette | – |\n| Empfehlungen neu ermitteln | Befehlspalette | – |\n\n## Woher die Vorschläge kommen\n\n1. **Workspace** – `.codeforge/extensions.json` (`recommendations`, `unwantedRecommendations`), wie `.vscode/extensions.json`.\n2. **Aus VS Code** – `.vscode/extensions.json`; bekannte Erweiterungen (Error Lens, GitLens, Draw.io Integration,\n   REST Client, Todo Tree, Dart/Flutter, rust-analyzer, Pylance, Red Hat Java/YAML/XML …) werden auf das passende\n   CodeForge-Plugin abgebildet.\n3. **Passend zum Projekt** – Dateien im Workspace (ohne `build`, `node_modules`, versteckte Ordner): z. B.\n   `build.gradle.kts` → Gradle-Aufgaben, kmp-lsp; `androidx.compose` in den Build-Dateien → Composable Map;\n   `pubspec.yaml` → Dart-Server, Flutter-Generatoren; `Cargo.toml` → rust-analyzer; `*.drawio` → draw.io-Editor.\n   Wird ein Sprachserver empfohlen, kommt Error Lens dazu.\n\n**Holen** öffnet den Store mit dem Plugin (Befehl `cfm.store.open`). **Für Workspace empfehlen** schreibt die ID in\n`.codeforge/extensions.json` (für alle, die das Projekt öffnen), **Ausblenden** trägt sie unter\n`unwantedRecommendations` ein. Installierte Plugins erkennt die App über `cfm.plugins.installed`.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Empfehlungen**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `statusBar` | Zähler in der Statusleiste | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n* `commands.execute` – Befehle der App und anderer Plugins ausführen\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Empfehlungen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:recommendations:packagePlugin` → `plugins/code/out/recommendations/`.\n"
       },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-31"

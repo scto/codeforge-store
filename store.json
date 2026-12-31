@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "plugin",
@@ -13602,12 +13602,16 @@
       "tags": [
         "code-plugin",
         "sideload",
-        "drawio",
-        "diagrams.net",
+        "architecture",
+        "bpmn",
         "diagram",
+        "diagrams.net",
+        "drawio",
+        "erd",
         "flowchart",
-        "uml",
-        "architecture"
+        "png",
+        "svg",
+        "uml"
       ],
       "kind": "code",
       "name": {
@@ -13615,10 +13619,10 @@
         "en": "draw.io-Editor"
       },
       "summary": {
-        "de": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio- und .dio-Dateien im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken, Seiten, Ebenen und Export wie in draw.io. Speichern schreibt das Diagramm-XML zurück in die Datei, auf Wunsch automatisch. Neue Diagramme per Befehl, Öffnen aus dem Dateibaum. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.",
-        "en": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio- und .dio-Dateien im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken, Seiten, Ebenen und Export wie in draw.io. Speichern schreibt das Diagramm-XML zurück in die Datei, auf Wunsch automatisch. Neue Diagramme per Befehl, Öffnen aus dem Dateibaum. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht."
+        "de": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.",
+        "en": "Nach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht."
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "codeforge",
       "apiVersion": 5,
       "permissions": [
@@ -13629,20 +13633,29 @@
         "commands"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.drawio-editor.code-1.0.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.drawio-editor.code-1.1.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.drawio-editor.code.zip",
-      "sha256": "5fc47d014d063fd8993abb86bce4d6b19fda82f20292b9d4340e559fc63d259d",
-      "size": 20163,
+      "sha256": "191f72dd732effc13c47a0b4d7d524670b68738107b6326981d1ab22d8b73745",
+      "size": 37494,
       "published": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# draw.io-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.0 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.drawio-editor.code`\n\nNach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.\n\nKategorien: `tools/diagrams`, `editors/visual`  \nSchlagwörter: architecture, bpmn, diagram, diagrams.net, drawio, erd, flowchart, png, svg, uml\n\n## Bedienung\n\n* **Vollbild-Ansicht „draw.io“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im draw.io-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neues draw.io-Diagramm | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares SVG | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares PNG | Kontextmenü im Dateibaum, Befehlspalette | – |\n\n## Formate\n\n| Datei | Inhalt | Speichern |\n|---|---|---|\n| `.drawio`, `.dio` | Diagramm-XML | XML direkt |\n| `.drawio.svg` | SVG mit Diagramm im `content`-Attribut – überall als Bild sichtbar (GitHub, Markdown) | draw.io erzeugt das SVG neu |\n| `.drawio.png` | PNG mit Diagramm im Textblock `mxfile` | draw.io erzeugt das PNG neu |\n\nExport (Symbol oben rechts): SVG, PNG, bearbeitbares SVG oder PNG – als neue Datei neben dem Diagramm.\n\n## Einstellungen\n\nThema (folgt sonst hell/dunkel der App), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken\n(HTTPS-URLs, erscheinen in draw.io unter „Bibliotheken“). Änderungen gelten beim nächsten Öffnen.\n\nNicht enthalten (gegenüber der VS-Code-Erweiterung): Offline-Modus mit gebündeltem draw.io, Live Share und\nCode-Links (`#Symbol` im Label).\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → draw.io**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `autosave` | Automatisch speichern | Ja/Nein | false |\n| `theme` | Thema | Auswahl: `auto` (Automatisch (App)), `kennedy` (Kennedy), `min` (Minimal), `atlas` (Atlas), `dark` (Dunkel), `simple` (Einfach), `sketch` (Skizze) | auto |\n| `sketch` | Skizzen-Stil (handgezeichnet) | Ja/Nein | false |\n| `grid` | Raster anzeigen | Ja/Nein | true |\n| `math` | LaTeX-Formeln | Ja/Nein | false |\n| `libraries` | Eigene Bibliotheken | Text | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „draw.io-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:drawio-editor:packagePlugin` → `plugins/code/out/drawio-editor/`.\n",
+        "en": "# draw.io-Editor\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.1.0 · API 5 · ab CodeForgeMobile 3.6.1\n\n`com.codeforge.plugin.drawio-editor.code`\n\nNach dem Vorbild von Draw.io Integration (hediet.vscode-drawio): .drawio/.dio sowie bearbeitbare Bilder .drawio.svg und .drawio.png im eingebetteten draw.io-Editor (embed.diagrams.net) bearbeiten – Formen, Bibliotheken (General, UML, Flowchart, Entity Relation …), Seiten, Ebenen. Speichern schreibt XML bzw. das Bild mit eingebettetem Diagramm zurück, auf Wunsch automatisch. Themen (Kennedy, Minimal, Atlas, Dunkel, Einfach, Skizze), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken (URLs) einstellbar; Export als SVG, PNG oder bearbeitbares Bild neben die Datei; neue Diagramme in allen drei Formaten. Braucht eine Internetverbindung; die Ansicht lässt nur diagrams.net zu, Diagramme verlassen das Gerät nicht.\n\nKategorien: `tools/diagrams`, `editors/visual`  \nSchlagwörter: architecture, bpmn, diagram, diagrams.net, drawio, erd, flowchart, png, svg, uml\n\n## Bedienung\n\n* **Vollbild-Ansicht „draw.io“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Im draw.io-Editor öffnen | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n| Neues draw.io-Diagramm | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares SVG | Kontextmenü im Dateibaum, Befehlspalette | – |\n| Neues draw.io-Diagramm als bearbeitbares PNG | Kontextmenü im Dateibaum, Befehlspalette | – |\n\n## Formate\n\n| Datei | Inhalt | Speichern |\n|---|---|---|\n| `.drawio`, `.dio` | Diagramm-XML | XML direkt |\n| `.drawio.svg` | SVG mit Diagramm im `content`-Attribut – überall als Bild sichtbar (GitHub, Markdown) | draw.io erzeugt das SVG neu |\n| `.drawio.png` | PNG mit Diagramm im Textblock `mxfile` | draw.io erzeugt das PNG neu |\n\nExport (Symbol oben rechts): SVG, PNG, bearbeitbares SVG oder PNG – als neue Datei neben dem Diagramm.\n\n## Einstellungen\n\nThema (folgt sonst hell/dunkel der App), Skizzen-Stil, Raster, LaTeX-Formeln und eigene Bibliotheken\n(HTTPS-URLs, erscheinen in draw.io unter „Bibliotheken“). Änderungen gelten beim nächsten Öffnen.\n\nNicht enthalten (gegenüber der VS-Code-Erweiterung): Offline-Modus mit gebündeltem draw.io, Live Share und\nCode-Links (`#Symbol` im Label).\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → draw.io**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `autosave` | Automatisch speichern | Ja/Nein | false |\n| `theme` | Thema | Auswahl: `auto` (Automatisch (App)), `kennedy` (Kennedy), `min` (Minimal), `atlas` (Atlas), `dark` (Dunkel), `simple` (Einfach), `sketch` (Skizze) | auto |\n| `sketch` | Skizzen-Stil (handgezeichnet) | Ja/Nein | false |\n| `grid` | Raster anzeigen | Ja/Nein | true |\n| `math` | LaTeX-Formeln | Ja/Nein | false |\n| `libraries` | Eigene Bibliotheken | Text | – |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `network` – Netzwerkzugriff\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `commands` – Befehle in Befehlspalette und Menüs\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „draw.io-Editor“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:drawio-editor:packagePlugin` → `plugins/code/out/drawio-editor/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-16"
         }
       ],
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.drawio-editor.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -13714,11 +13727,14 @@
         "code-plugin",
         "sideload",
         "diagnostics",
+        "error lens",
         "errors",
-        "warnings",
+        "ignore",
         "inline",
         "lint",
-        "error lens"
+        "problems",
+        "statusbar",
+        "warnings"
       ],
       "kind": "code",
       "name": {
@@ -13726,25 +13742,35 @@
         "en": "Error Lens"
       },
       "summary": {
-        "de": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Wahlweise alle Zeilen, nur die Cursorzeile oder nur das nächste Problem; eigene Vorlage ($message, $source, $code, $severity, $count) und Ausschlussfilter für Meldungen und Quellen.",
-        "en": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Wahlweise alle Zeilen, nur die Cursorzeile oder nur das nächste Problem; eigene Vorlage ($message, $source, $code, $severity, $count) und Ausschlussfilter für Meldungen und Quellen."
+        "de": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Statusleiste mit Zählern und der Meldung am Cursor (Tippen springt zum nächsten Problem); Befehle zum Umschalten (gesamt und je Schweregrad), nächstes/vorheriges Problem, Meldung anzeigen und Problem per Kommentar ignorieren (ESLint, Ruff/Flake8, Pylint, mypy, ShellCheck, TypeScript, Dart, Clippy, ktlint, Detekt/Kotlin, Stylelint, markdownlint). Anzeige für alle Zeilen, alle außer der Cursorzeile, die Cursorzeile, Zeilen um den Cursor oder nur das nächste Problem; eigene Vorlage, mehrzeilige Meldungen, Ausschlussfilter für Meldungen, Quellen und Dateien.",
+        "en": "Nach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Statusleiste mit Zählern und der Meldung am Cursor (Tippen springt zum nächsten Problem); Befehle zum Umschalten (gesamt und je Schweregrad), nächstes/vorheriges Problem, Meldung anzeigen und Problem per Kommentar ignorieren (ESLint, Ruff/Flake8, Pylint, mypy, ShellCheck, TypeScript, Dart, Clippy, ktlint, Detekt/Kotlin, Stylelint, markdownlint). Anzeige für alle Zeilen, alle außer der Cursorzeile, die Cursorzeile, Zeilen um den Cursor oder nur das nächste Problem; eigene Vorlage, mehrzeilige Meldungen, Ausschlussfilter für Meldungen, Quellen und Dateien."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 8,
       "permissions": [
-        "editor"
+        "editor",
+        "commands",
+        "ui"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.error-lens.code-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.error-lens.code-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.error-lens.code.zip",
-      "sha256": "0678f822257efcb0def5c0e5c6eae1cfae3e95c2641160692497ad05103a5311",
-      "size": 13300,
+      "sha256": "78fcc1b21fa367953b290f06ce59f3f7831c71a6defc36793c34955cfe8d6516",
+      "size": 29736,
       "published": "2026-12-16",
-      "updated": "2026-12-22",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Error Lens\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.2.0 · API 8 · ab CodeForgeMobile 3.15.0\n\n`com.codeforge.plugin.error-lens.code`\n\nNach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Statusleiste mit Zählern und der Meldung am Cursor (Tippen springt zum nächsten Problem); Befehle zum Umschalten (gesamt und je Schweregrad), nächstes/vorheriges Problem, Meldung anzeigen und Problem per Kommentar ignorieren (ESLint, Ruff/Flake8, Pylint, mypy, ShellCheck, TypeScript, Dart, Clippy, ktlint, Detekt/Kotlin, Stylelint, markdownlint). Anzeige für alle Zeilen, alle außer der Cursorzeile, die Cursorzeile, Zeilen um den Cursor oder nur das nächste Problem; eigene Vorlage, mehrzeilige Meldungen, Ausschlussfilter für Meldungen, Quellen und Dateien.\n\nKategorien: `editors/diagnostics`, `tools/quality`  \nSchlagwörter: diagnostics, error lens, errors, ignore, inline, lint, problems, statusbar, warnings\n\n## Bedienung\n\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Error Lens ein/aus | Befehlspalette | – |\n| Error Lens: Fehler ein/aus | Befehlspalette | – |\n| Error Lens: Warnungen ein/aus | Befehlspalette | – |\n| Error Lens: Informationen ein/aus | Befehlspalette | – |\n| Error Lens: Hinweise ein/aus | Befehlspalette | – |\n| Error Lens: nächstes Problem | Editor-Kontextmenü, Befehlspalette | `f8` |\n| Error Lens: vorheriges Problem | Befehlspalette | `shift+f8` |\n| Error Lens: Meldung anzeigen | Editor-Kontextmenü, Befehlspalette | – |\n| Error Lens: Problem in dieser Zeile ignorieren | Editor-Kontextmenü, Befehlspalette | – |\n\n## Gegenüber VS Code\n\n| Error Lens (VS Code) | Hier |\n|---|---|\n| Meldung am Zeilenende, Zeilen-/Bereichs-Hinterlegung | ✅ |\n| `followCursor` (allLines, allLinesExceptActive, activeLine, closestProblem) + `followCursorMore` | ✅ (`nearbyLines`) |\n| Statusleiste (Meldung + Zähler, Klick = nächstes Problem) | ✅ |\n| `toggle`, `toggleError/Warning/Info/Hint` | ✅ (bleibt gespeichert) |\n| Nächstes/vorheriges Problem | ✅ (F8 / Umschalt+F8) |\n| `disableLine` (Ignorier-Kommentar je Linter) | ✅ 12 Vorlagen |\n| `messageTemplate`, `messageMaxChars`, mehrzeilige Meldungen | ✅ |\n| `excludeBySource`, `exclude` (Meldungen), `excludePatterns` (Dateien) | ✅ |\n| Schrift, Rahmen, Gutter-Symbole, Verzögerung beim Tippen | ❌ zeichnet die App |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Error Lens**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `enabled` | Error Lens aktiv | Ja/Nein | true |\n| `minSeverity` | Ab Schweregrad | Auswahl: `error` (Nur Fehler), `warning` (Fehler und Warnungen), `info` (Auch Informationen), `hint` (Alles (auch Hinweise)) | warning |\n| `showSource` | Quelle anzeigen (z. B. kotlin, ktlint) | Ja/Nein | true |\n| `showCount` | Weitere Meldungen der Zeile zählen (+2) | Ja/Nein | true |\n| `maxLength` | Höchstlänge der Meldung | Zahl 20–160 | 100 |\n| `followCursor` | Anzeigen für | Auswahl: `all` (Alle Zeilen), `allLinesExceptActive` (Alle außer der Cursorzeile), `activeLine` (Nur die Cursorzeile), `nearbyLines` (Zeilen um den Cursor), `closestProblem` (Nur das nächste Problem) | all |\n| `background` | Hinterlegung | Auswahl: `line` (Ganze Zeile), `range` (Nur betroffener Bereich), `none` (Keine) | line |\n| `messageTemplate` | Vorlage (leer = Standard) | Text | – |\n| `excludeMessages` | Meldungen ausblenden (reguläre Ausdrücke, mit ; getrennt) | Text | – |\n| `excludeSources` | Quellen ausblenden (mit Komma getrennt, z. B. typos, cspell) | Text | – |\n| `followCursorMore` | Zeilen um den Cursor (bei „Zeilen um den Cursor“) | Zahl 0–50 | 2 |\n| `messageEnabled` | Meldung am Zeilenende | Ja/Nein | true |\n| `replaceLinebreaks` | Mehrzeilige Meldungen in einer Zeile | Ja/Nein | false |\n| `statusBar` | Statusleiste | Auswahl: `off` (Aus), `counts` (Nur Zähler), `closestProblem` (Zähler und nächstes Problem), `activeLine` (Zähler und Problem der Cursorzeile) | closestProblem |\n| `disabledLevels` | Ausgeblendete Schweregrade | Text | – |\n| `excludeFiles` | Dateien ausnehmen (Glob) | Text | – |\n\n## Berechtigungen\n\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Error Lens“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:error-lens:packagePlugin` → `plugins/code/out/error-lens/`.\n",
+        "en": "# Error Lens\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.2.0 · API 8 · ab CodeForgeMobile 3.15.0\n\n`com.codeforge.plugin.error-lens.code`\n\nNach dem Vorbild von Error Lens (usernamehw.errorlens, MIT): zeigt Fehler, Warnungen und Hinweise der Sprachserver direkt am Ende der betroffenen Zeile und hinterlegt die Zeile (oder nur den Bereich) in der Farbe des Schweregrads. Statusleiste mit Zählern und der Meldung am Cursor (Tippen springt zum nächsten Problem); Befehle zum Umschalten (gesamt und je Schweregrad), nächstes/vorheriges Problem, Meldung anzeigen und Problem per Kommentar ignorieren (ESLint, Ruff/Flake8, Pylint, mypy, ShellCheck, TypeScript, Dart, Clippy, ktlint, Detekt/Kotlin, Stylelint, markdownlint). Anzeige für alle Zeilen, alle außer der Cursorzeile, die Cursorzeile, Zeilen um den Cursor oder nur das nächste Problem; eigene Vorlage, mehrzeilige Meldungen, Ausschlussfilter für Meldungen, Quellen und Dateien.\n\nKategorien: `editors/diagnostics`, `tools/quality`  \nSchlagwörter: diagnostics, error lens, errors, ignore, inline, lint, problems, statusbar, warnings\n\n## Bedienung\n\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Error Lens ein/aus | Befehlspalette | – |\n| Error Lens: Fehler ein/aus | Befehlspalette | – |\n| Error Lens: Warnungen ein/aus | Befehlspalette | – |\n| Error Lens: Informationen ein/aus | Befehlspalette | – |\n| Error Lens: Hinweise ein/aus | Befehlspalette | – |\n| Error Lens: nächstes Problem | Editor-Kontextmenü, Befehlspalette | `f8` |\n| Error Lens: vorheriges Problem | Befehlspalette | `shift+f8` |\n| Error Lens: Meldung anzeigen | Editor-Kontextmenü, Befehlspalette | – |\n| Error Lens: Problem in dieser Zeile ignorieren | Editor-Kontextmenü, Befehlspalette | – |\n\n## Gegenüber VS Code\n\n| Error Lens (VS Code) | Hier |\n|---|---|\n| Meldung am Zeilenende, Zeilen-/Bereichs-Hinterlegung | ✅ |\n| `followCursor` (allLines, allLinesExceptActive, activeLine, closestProblem) + `followCursorMore` | ✅ (`nearbyLines`) |\n| Statusleiste (Meldung + Zähler, Klick = nächstes Problem) | ✅ |\n| `toggle`, `toggleError/Warning/Info/Hint` | ✅ (bleibt gespeichert) |\n| Nächstes/vorheriges Problem | ✅ (F8 / Umschalt+F8) |\n| `disableLine` (Ignorier-Kommentar je Linter) | ✅ 12 Vorlagen |\n| `messageTemplate`, `messageMaxChars`, mehrzeilige Meldungen | ✅ |\n| `excludeBySource`, `exclude` (Meldungen), `excludePatterns` (Dateien) | ✅ |\n| Schrift, Rahmen, Gutter-Symbole, Verzögerung beim Tippen | ❌ zeichnet die App |\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Error Lens**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `enabled` | Error Lens aktiv | Ja/Nein | true |\n| `minSeverity` | Ab Schweregrad | Auswahl: `error` (Nur Fehler), `warning` (Fehler und Warnungen), `info` (Auch Informationen), `hint` (Alles (auch Hinweise)) | warning |\n| `showSource` | Quelle anzeigen (z. B. kotlin, ktlint) | Ja/Nein | true |\n| `showCount` | Weitere Meldungen der Zeile zählen (+2) | Ja/Nein | true |\n| `maxLength` | Höchstlänge der Meldung | Zahl 20–160 | 100 |\n| `followCursor` | Anzeigen für | Auswahl: `all` (Alle Zeilen), `allLinesExceptActive` (Alle außer der Cursorzeile), `activeLine` (Nur die Cursorzeile), `nearbyLines` (Zeilen um den Cursor), `closestProblem` (Nur das nächste Problem) | all |\n| `background` | Hinterlegung | Auswahl: `line` (Ganze Zeile), `range` (Nur betroffener Bereich), `none` (Keine) | line |\n| `messageTemplate` | Vorlage (leer = Standard) | Text | – |\n| `excludeMessages` | Meldungen ausblenden (reguläre Ausdrücke, mit ; getrennt) | Text | – |\n| `excludeSources` | Quellen ausblenden (mit Komma getrennt, z. B. typos, cspell) | Text | – |\n| `followCursorMore` | Zeilen um den Cursor (bei „Zeilen um den Cursor“) | Zahl 0–50 | 2 |\n| `messageEnabled` | Meldung am Zeilenende | Ja/Nein | true |\n| `replaceLinebreaks` | Mehrzeilige Meldungen in einer Zeile | Ja/Nein | false |\n| `statusBar` | Statusleiste | Auswahl: `off` (Aus), `counts` (Nur Zähler), `closestProblem` (Zähler und nächstes Problem), `activeLine` (Zähler und Problem der Cursorzeile) | closestProblem |\n| `disabledLevels` | Ausgeblendete Schweregrade | Text | – |\n| `excludeFiles` | Dateien ausnehmen (Glob) | Text | – |\n\n## Berechtigungen\n\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n* `commands` – Befehle in Befehlspalette und Menüs\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Error Lens“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:error-lens:packagePlugin` → `plugins/code/out/error-lens/`.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-31"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-22"
@@ -13754,7 +13780,7 @@
           "date": "2026-12-16"
         }
       ],
-      "builtAt": "2026-12-15",
+      "builtAt": "2026-12-31",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.error-lens.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -16426,6 +16452,126 @@
       ],
       "builtAt": "2026-12-28",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.plugin-code-ui.template.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
+    },
+    {
+      "id": "com.codeforge.plugin.recommendations.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/project"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "recommendations",
+        "extensions",
+        "workspace",
+        "store",
+        "suggestions",
+        "vscode"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Empfehlungen",
+        "en": "Empfehlungen"
+      },
+      "summary": {
+        "de": "Wie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.",
+        "en": "Wie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read",
+        "files.write",
+        "project-events"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.recommendations.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.recommendations.code.zip",
+      "sha256": "8b28f726e451df4e7044bd8dca60b0ff66c983b6e36e66ff3ff785bd076632eb",
+      "size": 47024,
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Empfehlungen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.recommendations.code`\n\nWie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.\n\nKategorien: `tools/project`, `tools/productivity`  \nSchlagwörter: recommendations, extensions, workspace, store, suggestions, vscode\n\n## Bedienung\n\n* **Ansicht „Empfohlen“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an).\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Empfohlene Plugins anzeigen | Befehlspalette | – |\n| Empfehlungen neu ermitteln | Befehlspalette | – |\n\n## Woher die Vorschläge kommen\n\n1. **Workspace** – `.codeforge/extensions.json` (`recommendations`, `unwantedRecommendations`), wie `.vscode/extensions.json`.\n2. **Aus VS Code** – `.vscode/extensions.json`; bekannte Erweiterungen (Error Lens, GitLens, Draw.io Integration,\n   REST Client, Todo Tree, Dart/Flutter, rust-analyzer, Pylance, Red Hat Java/YAML/XML …) werden auf das passende\n   CodeForge-Plugin abgebildet.\n3. **Passend zum Projekt** – Dateien im Workspace (ohne `build`, `node_modules`, versteckte Ordner): z. B.\n   `build.gradle.kts` → Gradle-Aufgaben, kmp-lsp; `androidx.compose` in den Build-Dateien → Composable Map;\n   `pubspec.yaml` → Dart-Server, Flutter-Generatoren; `Cargo.toml` → rust-analyzer; `*.drawio` → draw.io-Editor.\n   Wird ein Sprachserver empfohlen, kommt Error Lens dazu.\n\n**Holen** öffnet den Store mit dem Plugin (Befehl `cfm.store.open`). **Für Workspace empfehlen** schreibt die ID in\n`.codeforge/extensions.json` (für alle, die das Projekt öffnen), **Ausblenden** trägt sie unter\n`unwantedRecommendations` ein. Installierte Plugins erkennt die App über `cfm.plugins.installed`.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Empfehlungen**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `statusBar` | Zähler in der Statusleiste | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Empfehlungen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:recommendations:packagePlugin` → `plugins/code/out/recommendations/`.\n",
+        "en": "# Empfehlungen\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.recommendations.code`\n\nWie „Empfohlene Erweiterungen“ in VS Code: schlägt für den geöffneten Workspace passende Plugins vor – aus .codeforge/extensions.json, aus .vscode/extensions.json (über 50 VS-Code-Erweiterungen auf CodeForge-Plugins abgebildet) und aus den Dateien des Projekts (Gradle/Android, Compose, Flutter, Node/TypeScript, Rust, Go, Python, CMake/C++, Java, Shell, YAML/TOML, Markdown, Mermaid, PlantUML, draw.io, HTTP, SQLite, CSV, Git …). Seitenleiste „Empfohlen“ mit Gründen, „Holen“ öffnet den Store, „Für Workspace empfehlen“ und „Ausblenden“ pflegen die extensions.json; Zähler in der Statusleiste.\n\nKategorien: `tools/project`, `tools/productivity`  \nSchlagwörter: recommendations, extensions, workspace, store, suggestions, vscode\n\n## Bedienung\n\n* **Ansicht „Empfohlen“** als Kachel im Panel „Werkzeuge“ (lange drücken heftet an die Seitenleiste an).\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Empfohlene Plugins anzeigen | Befehlspalette | – |\n| Empfehlungen neu ermitteln | Befehlspalette | – |\n\n## Woher die Vorschläge kommen\n\n1. **Workspace** – `.codeforge/extensions.json` (`recommendations`, `unwantedRecommendations`), wie `.vscode/extensions.json`.\n2. **Aus VS Code** – `.vscode/extensions.json`; bekannte Erweiterungen (Error Lens, GitLens, Draw.io Integration,\n   REST Client, Todo Tree, Dart/Flutter, rust-analyzer, Pylance, Red Hat Java/YAML/XML …) werden auf das passende\n   CodeForge-Plugin abgebildet.\n3. **Passend zum Projekt** – Dateien im Workspace (ohne `build`, `node_modules`, versteckte Ordner): z. B.\n   `build.gradle.kts` → Gradle-Aufgaben, kmp-lsp; `androidx.compose` in den Build-Dateien → Composable Map;\n   `pubspec.yaml` → Dart-Server, Flutter-Generatoren; `Cargo.toml` → rust-analyzer; `*.drawio` → draw.io-Editor.\n   Wird ein Sprachserver empfohlen, kommt Error Lens dazu.\n\n**Holen** öffnet den Store mit dem Plugin (Befehl `cfm.store.open`). **Für Workspace empfehlen** schreibt die ID in\n`.codeforge/extensions.json` (für alle, die das Projekt öffnen), **Ausblenden** trägt sie unter\n`unwantedRecommendations` ein. Installierte Plugins erkennt die App über `cfm.plugins.installed`.\n\n## Einstellungen\n\nEinstellbar unter **Einstellungen → Plugins → Empfehlungen**, in `~/.codeforge/settings.json` (`plugins.<id>`) oder je Projekt in `.codeforge/workspace.json`.\n\n| Schlüssel | Bedeutung | Typ | Standard |\n|---|---|---|---|\n| `statusBar` | Zähler in der Statusleiste | Ja/Nein | true |\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `project-events` – auf Öffnen und Schließen von Projekten reagieren\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Empfehlungen“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:recommendations:packagePlugin` → `plugins/code/out/recommendations/`.\n"
+      },
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "GPL-3.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-31"
+        }
+      ],
+      "builtAt": "2026-12-31",
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.recommendations.code.svg",
+      "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
+    },
+    {
+      "id": "com.codeforge.plugin.decompiler.code",
+      "category": "plugin",
+      "categories": [
+        "tools",
+        "tools/android"
+      ],
+      "tags": [
+        "code-plugin",
+        "sideload",
+        "decompiler",
+        "jadx",
+        "cfr",
+        "dex",
+        "apk",
+        "jar",
+        "class",
+        "reverse-engineering"
+      ],
+      "kind": "code",
+      "name": {
+        "de": "Decompiler",
+        "en": "Decompiler"
+      },
+      "summary": {
+        "de": "Java-Bytecode und Android-DEX zurück in Quelltext: .class, .jar (CFR), .dex, .apk, .aar, .aab (JADX). Läuft vollständig auf dem Gerät, Ergebnis als Ordner neben der Datei; Dateien direkt im Editor öffnen. Engines und Ablauf nach dem Decompile-Modul von ZeroStudio.",
+        "en": "Java-Bytecode und Android-DEX zurück in Quelltext: .class, .jar (CFR), .dex, .apk, .aar, .aab (JADX). Läuft vollständig auf dem Gerät, Ergebnis als Ordner neben der Datei; Dateien direkt im Editor öffnen. Engines und Ablauf nach dem Decompile-Modul von ZeroStudio."
+      },
+      "version": "1.0.0",
+      "author": "codeforge",
+      "apiVersion": 5,
+      "permissions": [
+        "ui",
+        "commands",
+        "files.read",
+        "files.write",
+        "editor"
+      ],
+      "homepage": "https://github.com/scto/CodeForgeMobile",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.decompiler.code-1.0.0.zip",
+      "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.decompiler.code.zip",
+      "sha256": "c843c64dfcd47881c0c9b39281c90b4eab5d322ac0e63c3c4a3e0da0367199db",
+      "size": 3369803,
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "readme": {
+        "de": "# Decompiler\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.decompiler.code`\n\nJava-Bytecode und Android-DEX zurück in Quelltext: .class, .jar (CFR), .dex, .apk, .aar, .aab (JADX). Läuft vollständig auf dem Gerät, Ergebnis als Ordner neben der Datei; Dateien direkt im Editor öffnen. Engines und Ablauf nach dem Decompile-Modul von ZeroStudio.\n\nKategorien: `tools/android`, `tools/debug`  \nSchlagwörter: decompiler, jadx, cfr, dex, apk, jar, class, reverse-engineering\n\n## Bedienung\n\n* **Vollbild-Ansicht „Decompiler“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Dekompilieren | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Engines und Hinweise\n\n\n| Eingabe | Engine (automatisch) | Alternativ |\n|---|---|---|\n| `.class`, `.jar` | CFR 0.152 | JADX |\n| `.dex`, `.apk`, `.aab`, `.apks`, `.xapk` | JADX 1.5.3 | – |\n| `.aar` | JADX | – |\n\nAufruf: Dateibaum oder Editor → **Dekompilieren** (auch Befehlspalette). Das Ergebnis landet in einem neuen Ordner\n`<name>-quellen` neben der Datei; die Liste ist durchsuchbar, Antippen öffnet die Klasse im Editor.\n\nHinweise:\n\n- Die Art wird am Inhalt erkannt (`dex\\n`, `CAFEBABE`, Zip-Inhalt), nicht nur an der Endung. CFR bekommt nie DEX.\n- JADX braucht bei großen APKs viel Speicher und Zeit (2 Threads, nur Quellen, keine Ressourcen).\n- Benötigt CodeForge 3.15.36 oder neuer (lädt mitgelieferte Bibliotheken aus `libs/runtime.jar`).\n- Aufbau (API + Engines, Standard-Engine je Eingabe) nach dem Decompile-Modul von ZeroStudio. CFR steht unter der\n  MIT-Lizenz, JADX unter Apache-2.0.\n- Nur für Code, den du untersuchen darfst (eigene Builds, Bibliotheken mit passender Lizenz, Sicherheitsprüfung).\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Decompiler“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:decompiler:packagePlugin` → `plugins/code/out/decompiler/`.\n",
+        "en": "# Decompiler\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Code-Plugin** · Version 1.0.0 · API 5 · ab CodeForgeMobile 3.15.36\n\n`com.codeforge.plugin.decompiler.code`\n\nJava-Bytecode und Android-DEX zurück in Quelltext: .class, .jar (CFR), .dex, .apk, .aar, .aab (JADX). Läuft vollständig auf dem Gerät, Ergebnis als Ordner neben der Datei; Dateien direkt im Editor öffnen. Engines und Ablauf nach dem Decompile-Modul von ZeroStudio.\n\nKategorien: `tools/android`, `tools/debug`  \nSchlagwörter: decompiler, jadx, cfr, dex, apk, jar, class, reverse-engineering\n\n## Bedienung\n\n* **Vollbild-Ansicht „Decompiler“** – erscheint nach dem Aktivieren des Plugins.\n\n| Befehl | Wo | Tastenkürzel |\n|---|---|---|\n| Dekompilieren | Kontextmenü im Dateibaum, Editor-Kontextmenü, Befehlspalette | – |\n\n## Engines und Hinweise\n\n\n| Eingabe | Engine (automatisch) | Alternativ |\n|---|---|---|\n| `.class`, `.jar` | CFR 0.152 | JADX |\n| `.dex`, `.apk`, `.aab`, `.apks`, `.xapk` | JADX 1.5.3 | – |\n| `.aar` | JADX | – |\n\nAufruf: Dateibaum oder Editor → **Dekompilieren** (auch Befehlspalette). Das Ergebnis landet in einem neuen Ordner\n`<name>-quellen` neben der Datei; die Liste ist durchsuchbar, Antippen öffnet die Klasse im Editor.\n\nHinweise:\n\n- Die Art wird am Inhalt erkannt (`dex\\n`, `CAFEBABE`, Zip-Inhalt), nicht nur an der Endung. CFR bekommt nie DEX.\n- JADX braucht bei großen APKs viel Speicher und Zeit (2 Threads, nur Quellen, keine Ressourcen).\n- Benötigt CodeForge 3.15.36 oder neuer (lädt mitgelieferte Bibliotheken aus `libs/runtime.jar`).\n- Aufbau (API + Engines, Standard-Engine je Eingabe) nach dem Decompile-Modul von ZeroStudio. CFR steht unter der\n  MIT-Lizenz, JADX unter Apache-2.0.\n- Nur für Code, den du untersuchen darfst (eigene Builds, Bibliotheken mit passender Lizenz, Sicherheitsprüfung).\n\n## Berechtigungen\n\n* `ui` – eigene Oberflächen (Seitenleiste, Fenster, Bildschirme, Statusleiste)\n* `commands` – Befehle in Befehlspalette und Menüs\n* `files.read` – Dateien des Projekts lesen\n* `files.write` – Dateien des Projekts schreiben\n* `editor` – geöffnete Dateien lesen und ändern, Markierungen und Hinweise im Editor\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Decompiler“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* Läuft im App-Prozess: im Store als Download, danach in der Plugin-Verwaltung mit „+“ installieren (Sideload).\n* **Selbst bauen:** `./gradlew :plugins:code:decompiler:packagePlugin` → `plugins/code/out/decompiler/`.\n"
+      },
+      "repository": "https://github.com/scto/CodeForgeMobile",
+      "license": "GPL-3.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-31"
+        }
+      ],
+      "builtAt": "2026-12-31",
+      "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.decompiler.code.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     }
   ],

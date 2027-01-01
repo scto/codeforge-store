@@ -7347,23 +7347,31 @@
         "en": "Compose · Untere Navigationsleiste (Projektvorlage)"
       },
       "summary": {
-        "de": "Projektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
-        "en": "Projektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
+        "de": "Projektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
+        "en": "Projektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-bottomnav.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-bottomnav.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-bottomnav.template.zip",
-      "sha256": "d54bf3b3a3c79c4d70de53902577e6e3d5965eeac677827b1953933693352ca0",
-      "size": 50944,
+      "sha256": "2eff89da8165721daf473b1a08f930d3f061afb6954bafc4227e8145d302420d",
+      "size": 55732,
       "published": "2026-11-20",
-      "updated": "2026-12-13",
+      "updated": "2027-01-01",
+      "readme": {
+        "de": "# Compose · Untere Navigationsleiste (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.2.1 · API 2\n\n`com.codeforge.plugin.compose-bottomnav.template`\n\nProjektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Untere Navigationsleiste** – Untere Leiste mit Heute (Fortschritt), Aufgaben (Filter, Abhaken, Hinzufügen) und Profil (Name, Tagesziel); Abzeichen mit offenen Aufgaben (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Untere Navigationsleiste (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-bottomnav.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n",
+        "en": "# Compose · Untere Navigationsleiste (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.2.1 · API 2\n\n`com.codeforge.plugin.compose-bottomnav.template`\n\nProjektvorlage: Jetpack Compose mit NavigationBar und drei Bildschirmen (Heute, Aufgaben, Profil); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Untere Navigationsleiste** – Untere Leiste mit Heute (Fortschritt), Aufgaben (Filter, Abhaken, Hinzufügen) und Profil (Name, Tagesziel); Abzeichen mit offenen Aufgaben (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Untere Navigationsleiste (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-bottomnav.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-13"
@@ -7381,7 +7389,7 @@
           "date": "2026-11-15"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.compose-bottomnav.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -7403,23 +7411,31 @@
         "en": "Compose Clean Architecture (Projektvorlage)"
       },
       "summary": {
-        "de": "Projektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
-        "en": "Projektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
+        "de": "Projektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
+        "en": "Projektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-clean.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-clean.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-clean.template.zip",
-      "sha256": "d5f944893480bcf0c4a7f1ddc235e36170789b5b6c86d1308069877d5b9cfb69",
-      "size": 34285,
+      "sha256": "0f3a5d7410381907ed64b38d96a659e218879805b2bb19a19625532256e5ea6f",
+      "size": 39003,
       "published": "2026-11-20",
-      "updated": "2026-12-13",
+      "updated": "2027-01-01",
+      "readme": {
+        "de": "# Compose Clean Architecture (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.2.1 · API 2\n\n`com.codeforge.plugin.compose-clean.template`\n\nProjektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Clean Architecture** – Mehrere Module (:app, :core:domain, :core:data, :core:resources, :feature:home), MVI, Hilt, Material 3, build-logic, detekt, ktlint (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose Clean Architecture (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-clean.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n",
+        "en": "# Compose Clean Architecture (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.2.1 · API 2\n\n`com.codeforge.plugin.compose-clean.template`\n\nProjektvorlage: Jetpack Compose, MVI mit StateFlow, Hilt und Clean Architecture in mehreren Modulen (:app, :core:domain, :core:data, :feature:home), Version Catalog; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Clean Architecture** – Mehrere Module (:app, :core:domain, :core:data, :core:resources, :feature:home), MVI, Hilt, Material 3, build-logic, detekt, ktlint (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose Clean Architecture (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-clean.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-13"
@@ -7433,7 +7449,7 @@
           "date": "2026-11-15"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.compose-clean.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -7455,23 +7471,31 @@
         "en": "Compose · Navigationsmenü (Drawer) (Projektvorlage)"
       },
       "summary": {
-        "de": "Projektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
-        "en": "Projektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
+        "de": "Projektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
+        "en": "Projektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-drawer.template-1.2.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-drawer.template-1.3.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-drawer.template.zip",
-      "sha256": "c40f6d3208f5087a2701fad9b0b6e3967ee96553f10f23d7d73282f73140b825",
-      "size": 49131,
+      "sha256": "567a433b93374991d3c27506f2398ff8d7ca3566283c058975967dfb7fa9b1e5",
+      "size": 53926,
       "published": "2026-11-20",
-      "updated": "2026-12-13",
+      "updated": "2027-01-01",
+      "readme": {
+        "de": "# Compose · Navigationsmenü (Drawer) (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.2.1 · API 2\n\n`com.codeforge.plugin.compose-drawer.template`\n\nProjektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Navigationsmenü (Drawer)** – Seitliches Menü mit Start, Notizen (Liste, Hinzufügen, Löschen) und Einstellungen (Hell/Dunkel, dynamische Farben); Module :app, :core, :feature (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Navigationsmenü (Drawer) (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-drawer.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n",
+        "en": "# Compose · Navigationsmenü (Drawer) (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.2.1 · API 2\n\n`com.codeforge.plugin.compose-drawer.template`\n\nProjektvorlage: Jetpack Compose mit ModalNavigationDrawer und drei Bildschirmen (Start, Notizen, Einstellungen); MVI mit StateFlow, Hilt, typsichere Navigation, Clean Architecture in mehreren Modulen; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Navigationsmenü (Drawer)** – Seitliches Menü mit Start, Notizen (Liste, Hinzufügen, Löschen) und Einstellungen (Hell/Dunkel, dynamische Farben); Module :app, :core, :feature (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Navigationsmenü (Drawer) (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-drawer.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-13"
@@ -7489,7 +7513,7 @@
           "date": "2026-11-15"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.compose-drawer.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -7555,23 +7579,31 @@
         "en": "Compose · Notizen-App (Projektvorlage)"
       },
       "summary": {
-        "de": "Projektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
-        "en": "Projektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
+        "de": "Projektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
+        "en": "Projektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-notes.template-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-notes.template-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-notes.template.zip",
-      "sha256": "f745605645370559627aa8fcdfd8285ad2d6f69d721442f9945fb322bbafb7b7",
-      "size": 61877,
+      "sha256": "528e6335902710e3e5998d4f6daf4e9cd325104ae0feb18f9b3b9e7a891d53b5",
+      "size": 66797,
       "published": "2026-11-20",
-      "updated": "2026-12-13",
+      "updated": "2027-01-01",
+      "readme": {
+        "de": "# Compose · Notizen-App (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.1.1 · API 2\n\n`com.codeforge.plugin.compose-notes.template`\n\nProjektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Notizen-App (Designsystem)** – Verlaufs-Kopf mit Suche, Notizkarten im Raster, Editor mit Farben und Anheften, Einstellungen mit Theme-Vorschau und Akzentfarben (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Notizen-App (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-notes.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n",
+        "en": "# Compose · Notizen-App (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.1.1 · API 2\n\n`com.codeforge.plugin.compose-notes.template`\n\nProjektvorlage: Notizen-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten), Übersicht mit Suche und Raster, Editor mit Notizfarben, Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Notizen-App (Designsystem)** – Verlaufs-Kopf mit Suche, Notizkarten im Raster, Editor mit Farben und Anheften, Einstellungen mit Theme-Vorschau und Akzentfarben (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Notizen-App (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-notes.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-13"
@@ -7581,7 +7613,7 @@
           "date": "2026-11-16"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.compose-notes.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -7603,23 +7635,31 @@
         "en": "Compose · Podcast-App (Projektvorlage)"
       },
       "summary": {
-        "de": "Projektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
-        "en": "Projektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
+        "de": "Projektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.",
+        "en": "Projektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins (inkl. Release-Signatur app.android.signing), zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37."
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "codeforge",
       "apiVersion": 2,
       "permissions": [],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-podcast.template-1.1.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.compose-podcast.template-1.2.0.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.compose-podcast.template.zip",
-      "sha256": "f5985528c9ac048fc4e7c687f899d68f9a58282ab6b969a81af14f42f62e15fa",
-      "size": 75377,
+      "sha256": "0b9ff34c18ee3f37c8424ed9140657108e5842c6c8f02c9dac1c83e3030ba0d8",
+      "size": 80563,
       "published": "2026-11-20",
-      "updated": "2026-12-13",
+      "updated": "2027-01-01",
+      "readme": {
+        "de": "# Compose · Podcast-App (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.1.1 · API 2\n\n`com.codeforge.plugin.compose-podcast.template`\n\nProjektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Podcast-App (Designsystem)** – Entdecken mit Kategorien und Trends, Bibliothek, Podcast-Seite, Player mit animiertem Cover und Mini-Player, Einstellungen (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Podcast-App (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-podcast.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n",
+        "en": "# Compose · Podcast-App (Projektvorlage)\n\n<!-- Generiert von scripts/generate_plugin_readmes.py – Änderungen in plugin.json oder README.extra.md -->\n\n**Projektvorlage** · Version 1.1.1 · API 2\n\n`com.codeforge.plugin.compose-podcast.template`\n\nProjektvorlage: Podcast-App mit eigenem Designsystem (:core:designsystem – Theme hell/dunkel, Akzentfarben, Formen, Verläufe, Komponenten, eigene Symbole), Entdecken, Bibliothek, Podcast-Seite, Vollbild- und Mini-Player (simulierte Wiedergabe), Einstellungen; Clean Architecture, MVI, typsichere Navigation; build-logic mit Convention-Plugins, zentrales :core:resources (Texte Englisch/Deutsch), Hilt mit KSP, detekt und ktlint, compileSdk 37.\n\n## Bedienung\n\n* **Compose · Podcast-App (Designsystem)** – Entdecken mit Kategorien und Trends, Bibliothek, Podcast-Seite, Player mit animiertem Cover und Mini-Player, Einstellungen (Sprachen: kotlin, Gradle-DSL kts, minSdk 24)\n\nAuswahl im Projekt-Assistenten (**Startseite → Neues Projekt**).\n\n## Installation\n\n* **Store:** in der App unter **Plugins → Store** nach „Compose · Podcast-App (Projektvorlage)“ suchen oder im [Web-Store](https://scto.github.io/codeforge-store/).\n* **Sideload:** Ordner `plugins/project-templates/src/com.codeforge.plugin.compose-podcast.template` als ZIP packen und in der Plugin-Verwaltung mit „+“ installieren.\n"
+      },
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-13"
@@ -7629,7 +7669,7 @@
           "date": "2026-11-16"
         }
       ],
-      "builtAt": "2026-12-13",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.compose-podcast.template.svg",
       "licenseUrl": "https://github.com/scto/CodeForgeMobile/blob/HEAD/LICENSE"
     },
@@ -11305,7 +11345,7 @@
         "de": "Groovy komplett: Groovy Language Server als schneller Rust-Port (Nexus-SvK, im Plugin enthalten, ohne JVM-Start: Diagnosen, Hover, Vervollständigung, Definition, Verwendungen, Umbenennen, Symbole, Signaturhilfe), Groovy 4 für Skripte, Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“.",
         "en": "Groovy komplett: Groovy Language Server als schneller Rust-Port (Nexus-SvK, im Plugin enthalten, ohne JVM-Start: Diagnosen, Hover, Vervollständigung, Definition, Verwendungen, Umbenennen, Symbole, Signaturhilfe), Groovy 4 für Skripte, Tree-sitter-Parser und Queries, TextMate-Grammatik für .groovy und Jenkinsfile (.gradle: Gradle-Suite), Snippets, Befehle für Skripte und Gradle sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.8.0",
+      "version": "1.8.1",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -11313,15 +11353,19 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.8.0.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.groovy-suite-1.8.1.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.groovy-suite.zip",
-      "sha256": "68f29708e09ea7673d77de33db4c2b9c4d3ee7555188d2f5d5f424f35faf7084",
-      "size": 7294113,
+      "sha256": "b1068098b474406acc02d31cdc153a79c19a7cf6ce27c0d04fd5b257cf99fdc5",
+      "size": 7294361,
       "published": "2026-12-15",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-31"
@@ -11339,7 +11383,7 @@
           "date": "2026-12-15"
         }
       ],
-      "builtAt": "2026-12-29",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.groovy-suite.svg",
       "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.groovy-suite/LICENSE.txt"
     },
@@ -11539,7 +11583,7 @@
         "de": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“.",
         "en": "Kotlin komplett: Sprachserver nach Wahl (kmp-lsp, Kotlin Language Server oder Kotlin LSP von JetBrains – die App fragt nach der Installation), Tree-sitter-Parser und Queries, TextMate-Grammatik, Snippets (Compose, MVI, Tests), ktfmt als Formatierer, Befehle für Build, Tests, Lint und Skripte sowie Einstellungen unter „Sprachen“."
       },
-      "version": "1.6.6",
+      "version": "1.7.7",
       "author": "codeforge",
       "apiVersion": 6,
       "permissions": [
@@ -11547,15 +11591,19 @@
         "shell"
       ],
       "homepage": "https://github.com/scto/CodeForgeMobile",
-      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.6.6.zip",
+      "downloadUrl": "https://github.com/scto/codeforge-store/releases/download/packages/com.codeforge.plugin.kotlin-suite-1.7.7.zip",
       "mirrorUrl": "https://scto.github.io/codeforge-store/packages/com.codeforge.plugin.kotlin-suite.zip",
-      "sha256": "9c28d4ff11699bad8cbfc4a3cabc1875a2c3ac27a9b987569e2fb1834ed718e0",
-      "size": 1429695,
+      "sha256": "1295150cb570f027fa59cec3ae32bdd41c703e26b1ad3c3e6b480aa527890409",
+      "size": 1429708,
       "published": "2026-12-13",
-      "updated": "2026-12-27",
+      "updated": "2027-01-01",
       "repository": "https://github.com/scto/CodeForgeMobile",
       "license": "GPL-3.0",
       "versions": [
+        {
+          "version": "1.7.7",
+          "date": "2027-01-01"
+        },
         {
           "version": "1.6.6",
           "date": "2026-12-27"
@@ -11589,7 +11637,7 @@
           "date": "2026-12-13"
         }
       ],
-      "builtAt": "2026-12-27",
+      "builtAt": "2027-01-01",
       "icon": "https://scto.github.io/codeforge-store/icons/com.codeforge.plugin.kotlin-suite.svg",
       "licenseUrl": "https://scto.github.io/codeforge-store/docs/com.codeforge.plugin.kotlin-suite/LICENSE.txt"
     },

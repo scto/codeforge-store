@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2027-01-01T21:28:28Z",
+ "updated": "2027-01-02T01:03:43Z",
  "totals": {
-  "downloads": 4915,
+  "downloads": 4929,
   "ratings": 0
  },
  "items": {
@@ -463,7 +463,7 @@
    "downloads": 2
   },
   "com.codeforge.plugin.taplo.lsp": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.typescript-language-server.lsp": {
    "downloads": 9
@@ -475,7 +475,7 @@
    "downloads": 10
   },
   "com.codeforge.plugin.yaml-language-server.lsp": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.zls.lsp": {
    "downloads": 2
@@ -487,7 +487,7 @@
    "downloads": 9
   },
   "com.codeforge.plugin.android-compose-empty.template": {
-   "downloads": 16
+   "downloads": 17
   },
   "com.codeforge.plugin.android-empty-activity.template": {
    "downloads": 3
@@ -508,22 +508,22 @@
    "downloads": 6
   },
   "com.codeforge.plugin.compose-bottomnav.template": {
-   "downloads": 26
-  },
-  "com.codeforge.plugin.compose-clean.template": {
-   "downloads": 25
-  },
-  "com.codeforge.plugin.compose-drawer.template": {
    "downloads": 27
   },
+  "com.codeforge.plugin.compose-clean.template": {
+   "downloads": 26
+  },
+  "com.codeforge.plugin.compose-drawer.template": {
+   "downloads": 28
+  },
   "com.codeforge.plugin.compose-empty.template": {
-   "downloads": 13
+   "downloads": 14
   },
   "com.codeforge.plugin.compose-notes.template": {
-   "downloads": 32
+   "downloads": 33
   },
   "com.codeforge.plugin.compose-podcast.template": {
-   "downloads": 33
+   "downloads": 34
   },
   "com.codeforge.plugin.flutter-auth-flow.template": {
    "downloads": 15
@@ -550,7 +550,7 @@
    "downloads": 6
   },
   "com.codeforge.plugin.kmp-compose-app.template": {
-   "downloads": 15
+   "downloads": 16
   },
   "com.codeforge.plugin.plugin-agent-tool.template": {
    "downloads": 11
@@ -730,7 +730,7 @@
    "downloads": 5
   },
   "com.codeforge.plugin.groovy-suite": {
-   "downloads": 2
+   "downloads": 3
   },
   "com.codeforge.plugin.html-suite": {
    "downloads": 1
@@ -742,7 +742,7 @@
    "downloads": 4
   },
   "com.codeforge.plugin.kotlin-suite": {
-   "downloads": 44
+   "downloads": 45
   },
   "com.codeforge.plugin.ktlint.tool": {
    "downloads": 14
@@ -895,7 +895,7 @@
    "downloads": 17
   },
   "com.codeforge.plugin.ide-showcase.code": {
-   "downloads": 36
+   "downloads": 37
   },
   "com.codeforge.plugin.image-gallery.code": {
    "downloads": 15
@@ -997,7 +997,7 @@
    "downloads": 14
   },
   "com.codeforge.plugin.web-preview.code": {
-   "downloads": 10
+   "downloads": 11
   },
   "com.codeforge.plugin.composable-map.code": {
    "downloads": 4
